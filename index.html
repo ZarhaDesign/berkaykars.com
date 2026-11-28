@@ -91,6 +91,26 @@ main>div{text-shadow:0 1px 14px #000,0 0 4px #000}
 @media (prefers-reduced-motion:reduce){
  .window{translate:none}
 }
+
+/* below the fold: numbers, record, about */
+.more{position:relative;z-index:2;margin:0 calc(-1*clamp(18px,4vw,40px));padding:clamp(56px,9vh,110px) clamp(18px,4vw,40px);background:color-mix(in srgb,var(--bg,#000) 80%,transparent);-webkit-backdrop-filter:blur(26px);backdrop-filter:blur(26px);border-top:1px solid var(--hair);transition:background-color 2.4s ease}
+.more h2{margin:0 0 28px;font:400 13px/1 Inter,sans-serif;color:var(--mute)}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:0 0 clamp(56px,9vh,110px);padding:0;list-style:none}
+.nums b{display:block;font:300 clamp(48px,6.4vw,104px)/.95 'Inter Tight',Inter,sans-serif;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:10px;max-width:220px;font-size:14px;color:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px clamp(40px,7vw,110px);align-items:start}
+.rec{margin:0;padding:0;list-style:none;border-top:1px solid var(--hair)}
+.rec li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:6px 16px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--hair)}
+.rec time{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.rec b{font:400 17px/1.35 'Inter Tight',Inter,sans-serif}
+.rec span{font-size:13px;color:var(--mute);text-align:right}
+.rec a{border-bottom:1px solid var(--hair)}.rec a:hover{border-color:var(--ink)}
+.about{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:24px;align-items:start}
+.about img{display:block;width:100%;height:auto;border-radius:10px;filter:grayscale(1)}
+.about p{margin:0 0 14px;color:var(--soft)}
+.about p:first-of-type{font:300 clamp(20px,1.9vw,26px)/1.3 'Inter Tight',Inter,sans-serif;letter-spacing:-.01em;color:var(--ink)}
+.about a.pill{margin-top:8px}
+@media (max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}.rec li{grid-template-columns:52px minmax(0,1fr)}.rec span{grid-column:2;text-align:left}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Berkay Kars","honorificSuffix":"Assoc. AIA","jobTitle":"Designer, researcher and author","url":"https://berkaykars.com/","email":"mailto:design@berkaykars.com","address":{"@type":"PostalAddress","addressLocality":"Los Angeles","addressRegion":"CA","addressCountry":"US"},"worksFor":{"@type":"Organization","name":"ZARHA Design","url":"https://zarhadesign.com"}}</script>
@@ -132,6 +152,43 @@ main>div{text-shadow:0 1px 14px #000,0 0 4px #000}
 
 </main>
 
+<section class="more" aria-label="Record and about">
+<ul class="nums">
+<li><b>73</b><span>projects at ZARHA Design since 2017</span></li>
+<li><b>5</b><span>countries of built or designed work</span></li>
+<li><b>44</b><span>pieces in the Yuva furniture collection</span></li>
+<li><b>2028</b><span>planned publication of Bernie’s Dome</span></li>
+</ul>
+<div class="two">
+<div>
+<h2>Record</h2>
+<ol class="rec">
+<li><time>2028</time><b>Bernie’s Dome</b><span>Book, planned</span></li>
+<li><time>2026</time><b>Njaŋ, Makina, The Third House</b><span>Housing concepts</span></li>
+<li><time>2026</time><b>Growing Shield</b><span>Research</span></li>
+<li><time>2019</time><b>Hürrem’s, Mumbai, in <a href="https://www.architecturaldigest.in/content/15-varieties-baklava-beckon-newly-designed-turkish-store-mumbai/">AD India</a>, ELLE Decor India and The Hindu</b><span>Press</span></li>
+<li><time>2019</time><b>Designing a Long-Term Lunar Base</b><span>Paper</span></li>
+<li><time>2019</time><b>Reusable Earth–Moon Transport Networks Using In-Situ Resources</b><span>Paper, co-author</span></li>
+<li><time>2019</time><b>SpaceCom Entrepreneurship: Lunar Refueling Facility</b><span>Finalist</span></li>
+<li><time>2017</time><b>ZARHA Design founded</b><span>Los Angeles, Istanbul</span></li>
+<li><time>2016</time><b>Basecamp EDU Ascent, Hospitality Design Excellence</b><span>Winner</span></li>
+<li><time>2015</time><b>Modular Cat Living Systems, TR2015/10755</b><span>Patent</span></li>
+</ol>
+</div>
+<div>
+<h2>About</h2>
+<div class="about">
+<img src="img/portrait.jpg" alt="Berkay Kars, in glasses, smiling and looking to one side" width="720" height="960" loading="lazy">
+<div>
+<p>Berkay Kars, Assoc. AIA, is a designer, researcher and author in Los Angeles.</p>
+<p>He co-founded ZARHA Design in 2017 and Yuva after it, and is writing a book on Bernard Judge’s Triponent House. He studied architectural design at Santa Monica College and civil engineering at California State University, Northridge, is a LEED Green Associate, and is pursuing licensure in California.</p>
+<a class="pill" href="mailto:design@berkaykars.com?subject=Hello%20from%20berkaykars.com">Get in touch</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
 <footer class="foot">
 <div class="press" aria-label="Press"><span>Work featured in</span>
 <a href="https://www.architecturaldigest.in/content/15-varieties-baklava-beckon-newly-designed-turkish-store-mumbai/">AD India</a>
@@ -160,7 +217,7 @@ function core(j,cx,cy,R,t,src){var c=C[j],k=K[j],x=KX[j],S=k.width,m=MX[j],sc=cv
  m.globalCompositeOperation='source-over';m.clearRect(0,0,S,S);m.globalCompositeOperation='lighter';
  for(var q=0;q<3;q++){var an=t*.00016*(q+1)*.7+c.seed+q*2.1,gx=S*(.5+Math.cos(an)*.1),gy=S*(.5+Math.sin(an*1.3)*.1),gr=S*(.37+.035*Math.sin(t*.00018+q*1.7+c.seed)),g=m.createRadialGradient(gx,gy,0,gx,gy,gr);
   g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.5,'rgba(255,255,255,.9)');g.addColorStop(1,'rgba(255,255,255,0)');m.fillStyle=g;m.fillRect(0,0,S,S)}
- var ux=UX[j],k2=c.mix,ea=k2*k2*(3-2*k2);ux.clearRect(0,0,S,S);ux.globalAlpha=1;if(k2<1)put(ux,S,c.pel);ux.globalAlpha=k2<1?ea:1;put(ux,S,src||c.el);ux.globalAlpha=1;
+ var ux=UX[j],k2=c.mix,ea=k2*k2*(3-2*k2);ux.clearRect(0,0,S,S);ux.globalAlpha=1;if(k2<1)put(ux,S,c.pel);ux.globalAlpha=k2<1?ea:1;put(ux,S,c.el);if(src&&c.vf>0){ux.globalAlpha=c.vf*c.vf*(3-2*c.vf);put(ux,S,src)}ux.globalAlpha=1;
  x.globalCompositeOperation='source-over';x.clearRect(0,0,S,S);x.drawImage(U[j],0,0);x.globalCompositeOperation='destination-in';x.drawImage(MK[j],0,0)}
 function key(k,j){return j===0?imgs[k].src:(SAT[k]||[])[j-1]}
 /* three objects: the project, and two of its other renders. Each is a slowly turning volume of points coloured by the picture. */
@@ -181,12 +238,12 @@ function frame(t){
  var m=Math.min(W,H),lit=win.classList.contains('lit')?1.18:1,v=vids[cur],vd=null;
  if(v&&v.readyState>=2&&v.videoWidth){if(fr%2===0||!v._d){var vw=v.videoWidth,vh=v.videoHeight,q=Math.min(vw,vh);try{vx.drawImage(v,(vw-q)/2,(vh-q)/2,q,q,0,0,G,G);v._d=vx.getImageData(0,0,G,G).data}catch(_){}}vd=v._d}
  for(var j=0;j<3;j++){var c=C[j];c.a+=(c.want-c.a)*.035;if(c.a<.01)continue;if(c.mix<1)c.mix=Math.min(1,c.mix+.013);
-  var cx=(c.x+Math.sin(t*.00008+c.seed)*.012-mx*.02)*W,cy=(c.y+Math.cos(t*.00009+c.seed)*.014-my*.02)*H,R=m*c.R*(1+e*.05),P=c.P,A=(j===0&&vd&&c.mix>=1)?vd:c.A,B=c.B,
+  var cx=(c.x+Math.sin(t*.00008+c.seed)*.012-mx*.02)*W,cy=(c.y+Math.cos(t*.00009+c.seed)*.014-my*.02)*H,R=m*c.R,P=c.P,A=(j===0&&vd&&c.vf>.6)?vd:c.A,B=c.B,
    ang=t*.00007+c.seed-mx*.5,ct=Math.cos(.32+my*.3),sn=Math.sin(.32+my*.3),mo=.5+.5*Math.sin(t*.00016+c.seed),br=c.a*lit,big=j===0&&!small,n=c.n;
-  if(!A)continue;core(j,cx,cy,R,t,j===0&&vd&&c.mix>=1?v:null);
+  if(!A)continue;if(j===0){if(vd&&c.mix>=1)c.vf=Math.min(1,(c.vf||0)+.012);else c.vf=0}core(j,cx,cy,R,t,j===0&&vd&&c.mix>=1?v:null);
   var sw=c.mix<1&&B,m2=c.mix*1.3-.3;
   for(var i=0;i<n;i++){var o=i*6,rn=P[o+3],ph=sw?(m2-rn*.7)*3.4:1,kf=ph>1?1:ph<-1?1:ph<0?-ph:ph,th=P[o]+ang+(1-kf)*(ph<0?-.8:.8),u=P[o+1],s=Math.sqrt(1-u*u),rr=P[o+2],
-    X=s*Math.cos(th),Z=s*Math.sin(th),y1=u*ct-Z*sn,z1=u*sn+Z*ct,w=(rr+e*rn*.12)*(1+(1-kf)*.6)*(P[o+4]+(P[o+5]-P[o+4])*mo),
+    X=s*Math.cos(th),Z=s*Math.sin(th),y1=u*ct-Z*sn,z1=u*sn+Z*ct,w=rr*(1+(1-kf)*.45)*(P[o+4]+(P[o+5]-P[o+4])*mo),
     x=X*w,y=y1*w,px=cx+x*R|0,py=cy+y*R|0;
    if(px<1||py<1||px>=W-1||py>=H-1)continue;
    var gx=((x<-1?-1:x>1?1:x)*.5+.5)*(G-1)|0,gy=((y<-1?-1:y>1?1:y)*.5+.5)*(G-1)|0,k=(gy*G+gx)*4,d=A;
@@ -197,7 +254,7 @@ function frame(t){
    if(big){buf[p+4]+=r*.7;buf[p+5]+=g*.7;buf[p+6]+=b*.7;p+=W*4;buf[p]+=r*.7;buf[p+1]+=g*.7;buf[p+2]+=b*.7}}}
  ctx.putImageData(im,0,0);
  if(!still)requestAnimationFrame(frame)}
-window.dust={go:function(n){if(n===cur)return;cur=n;e=1;load(n);film(n);if(still)setTimeout(function(){requestAnimationFrame(frame)},700)}};
+window.dust={go:function(n){if(n===cur)return;cur=n;C[0].vf=0;load(n);film(n);if(still)setTimeout(function(){requestAnimationFrame(frame)},700)}};
 requestAnimationFrame(frame);
 })();
 </script>
