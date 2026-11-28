@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Berkay Kars — Designer, researcher, author</title>
+<meta name="description" content="Berkay Kars, Assoc. AIA. Designer, researcher and author in Los Angeles: long-term habitation research, housing concepts, a forthcoming book, and a design practice. Full site coming soon.">
+<meta property="og:title" content="Berkay Kars">
+<meta property="og:description" content="Designer, researcher and author in Los Angeles. Full site coming soon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F1EC;--ink:#161615;--mute:#6B6A64;--line:#D8D5CD;--r:#A8472A;--p:#3D5A80;--c:#5B7553;--w:#A07A2C}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:28px clamp(20px,5vw,40px) 48px;min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.name{font:500 17px/1 'Inter Tight',Inter,sans-serif;letter-spacing:-.01em}
+.tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:72px 0}
+h1{margin:0 0 28px;max-width:14ch;font:300 clamp(44px,7vw,104px)/.98 'Inter Tight',Inter,sans-serif;letter-spacing:-.045em}
+.lede{margin:0;max-width:560px;font-size:clamp(17px,1.6vw,19px);color:#3B3A36}
+ul{list-style:none;margin:72px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px}
+li{padding:18px 0 0;border-top:3px solid var(--k)}
+li b{display:block;font:400 22px/1.2 'Inter Tight',Inter,sans-serif;letter-spacing:-.01em;margin-bottom:8px}
+li span{display:block;font-size:14px;color:var(--mute)}
+.soon{display:inline-flex;align-items:center;gap:10px;margin-top:56px;font-size:14px;color:var(--mute)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--c);animation:p 2.4s ease-in-out infinite}
+@keyframes p{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer a{text-decoration:none;border-bottom:1px solid var(--line)}
+footer a:hover{color:var(--ink)}
+@media (max-width:760px){ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}main{padding:48px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><span class="name">Berkay Kars</span><span class="tag">Assoc. AIA · Los Angeles</span></header>
+<main>
+<h1>Designing for whoever lives inside.</h1>
+<p class="lede">I’m a designer, researcher and author. My work asks what a building owes the body it shelters — in a suburban house, a village in the Sahel, a living room shared with animals, or a habitat on the Moon.</p>
+<ul aria-label="Areas of work">
+<li style="--k:var(--r)"><b>Research</b><span>Long-term habitation, and what happens when intelligence moves into the home.</span></li>
+<li style="--k:var(--c)"><b>Concepts</b><span>Vernacular and compact housing, tested against a brief.</span></li>
+<li style="--k:var(--p)"><b>Publication</b><span>A forthcoming book on an experimental Los Angeles house.</span></li>
+<li style="--k:var(--w)"><b>Professional</b><span>ZARHA Design, an architecture and procurement studio, and Yuva, furniture for homes with animals.</span></li>
+</ul>
+<p class="soon"><span class="dot" aria-hidden="true"></span>The full site is on its way.</p>
+</main>
+<footer><span>© 2026 Berkay Kars</span><span><a href="mailto:design@berkaykars.com">design@berkaykars.com</a> &nbsp;·&nbsp; <a href="https://zarhadesign.com">zarhadesign.com</a></span></footer>
+</div>
+</body>
+</html>
