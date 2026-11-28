@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://berkaykars.com/">
-<meta property="og:image" content="https://berkaykars.com/img/professional.jpg">
+<meta property="og:image" content="https://berkaykars.com/img/yuva.jpg">
 <meta property="og:title" content="Berkay Kars">
 <meta property="og:description" content="Designer, researcher and author in Los Angeles. Full site coming soon.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,31 +34,41 @@ header{display:flex;justify-content:space-between;align-items:center;gap:12px;pa
 .pill{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:99px;font-size:14px;color:#000;background:#F1EFE9}
 .pill:hover{background:#fff}
 
-main{flex:1;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(32px,6vw,96px);align-items:center;padding:clamp(32px,5vh,64px) 0}
+main{flex:1;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(32px,6vw,96px);align-items:start;padding:clamp(32px,5vh,64px) 0}
 .eyebrow{margin:0 0 22px;font-size:14px;color:var(--mute)}
 h1{margin:0 0 26px;font:300 clamp(46px,5.9vw,90px)/.96 'Inter Tight',Inter,sans-serif;letter-spacing:-.045em}
 h1 em{font-style:normal;display:block}
 .lede{margin:0;max-width:520px;font-size:clamp(16px,1.35vw,18px);color:var(--soft)}
 
-/* index of the four areas */
+/* index: four areas, each branching into its projects */
 .index{list-style:none;margin:clamp(28px,4vh,44px) 0 0;padding:0;border-top:1px solid var(--hair)}
-.index li{border-bottom:1px solid var(--hair)}
-.row{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:baseline;gap:0 8px;width:100%;padding:13px 4px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.cat{border-bottom:1px solid var(--hair)}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:baseline;width:100%;padding:13px 4px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .row i{font:400 12px/1 Inter,sans-serif;font-style:normal;letter-spacing:.08em;color:var(--mute);font-variant-numeric:tabular-nums}
-.row b{font:400 clamp(22px,2.1vw,28px)/1.1 'Inter Tight',Inter,sans-serif;letter-spacing:-.02em;color:var(--mute);transition:color .5s}
-.row p{grid-column:2/4;margin:0;max-height:0;overflow:hidden;opacity:0;font-size:14px;color:var(--soft);transition:max-height .6s cubic-bezier(.2,.7,.2,1),opacity .5s,margin .6s}
-.row::after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--c);transform:scaleX(0);transform-origin:left}
-.row:hover b{color:var(--ink)}
-.on .row b{color:var(--ink)}.on .row i{color:var(--c)}
-.on .row p{max-height:80px;opacity:1;margin-top:8px}
-.on .row::after{animation:fill 6.5s linear forwards}
-.hold .on .row::after{animation-play-state:paused}
-@keyframes fill{to{transform:scaleX(1)}}
-html:not(.js) .row b{color:var(--ink)}html:not(.js) .row p{max-height:none;opacity:1;margin-top:8px}
+.row b{font:400 clamp(22px,2.1vw,28px)/1.1 'Inter Tight',Inter,sans-serif;letter-spacing:-.02em;color:var(--mute);transition:color .3s}
+.row em{font-style:normal;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+.row:hover b,.open .row b{color:var(--ink)}.open .row i,.open .row em{color:var(--c)}
+.branch{list-style:none;margin:0 0 0 22px;padding:0 0 0 22px;overflow:hidden;max-height:0;opacity:0;transition:max-height .5s cubic-bezier(.2,.7,.2,1),opacity .4s,padding .5s}
+.open .branch{max-height:320px;opacity:1;padding-bottom:14px}
+.branch li{position:relative}
+.branch li::before{content:"";position:absolute;left:-22px;top:0;bottom:0;width:1px;background:var(--hair)}
+.branch li:last-child::before{bottom:calc(100% - 25px)}
+.branch li::after{content:"";position:absolute;left:-22px;top:25px;width:14px;height:1px;background:var(--hair)}
+.proj{position:relative;display:block;width:100%;padding:10px 14px;border:0;border-radius:10px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;overflow:hidden}
+.proj b{display:block;font:400 17px/1.3 'Inter Tight',Inter,sans-serif;color:var(--soft);transition:color .3s}
+.proj span{display:block;font-size:13px;color:var(--mute)}
+.proj::before{content:"";position:absolute;inset:0;border-radius:inherit;opacity:0;transition:opacity .3s;background:radial-gradient(180px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--c) 30%,transparent),transparent 70%),rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 40%,transparent)}
+.proj>*{position:relative}
+button.proj:hover::before,.proj.on::before{opacity:1}
+button.proj:hover b,.proj.on b{color:var(--ink)}
+.branch li:has(.on)::after,.branch li:has(button:hover)::after{background:var(--c)}
+.soon{cursor:default}.soon b{color:var(--mute)}
+html:not(.js) .branch{max-height:none;opacity:1;padding-bottom:14px}
 
 /* the window */
-.window{position:relative;justify-self:end;width:min(100%,460px)}
-.frame{position:relative;padding:12px;border-radius:999px 999px 34px 34px}
+.window{position:sticky;top:24px;justify-self:end;width:min(100%,460px)}
+.frame{position:relative;padding:12px;border-radius:999px 999px 34px 34px;transition:box-shadow .6s,border-color .6s}
+.window.lit .frame{border-color:color-mix(in srgb,var(--k) 55%,transparent);box-shadow:0 0 70px -10px color-mix(in srgb,var(--k) 55%,transparent),inset 0 1px 0 rgba(255,255,255,.16)}
 .arch{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:999px 999px 24px 24px;background:#0B0B0A}
 .arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s ease}
 .arch img.on{opacity:1}
@@ -75,12 +85,11 @@ html:not(.js) .row b{color:var(--ink)}html:not(.js) .row p{max-height:none;opaci
 
 @media (max-width:900px){
  main{grid-template-columns:1fr;gap:36px;padding:36px 0 44px}
- .window{order:-1;justify-self:center;width:min(78vw,340px)}
+ .window{position:relative;top:0;order:-1;justify-self:center;width:min(78vw,340px)}
  .name small{display:none}
 }
 @media (prefers-reduced-motion:reduce){
  .arch img{transition:opacity .3s;transform:none!important}
- .on .row::after{animation:none;transform:scaleX(1)}
 }
 </style>
 <script>document.documentElement.classList.add('js')</script>
@@ -97,22 +106,25 @@ html:not(.js) .row b{color:var(--ink)}html:not(.js) .row p{max-height:none;opaci
 <p class="lede">My work asks what a building owes the body it shelters: in a suburban house, a village in the Sahel, a living room shared with animals, or a habitat on the Moon.</p>
 
 <ul class="index" id="index" aria-label="Areas of work">
-<li class="on" style="--c:#D0694A"><button class="row" type="button" data-i="0"><i>01</i><b>Research</b><p>Long-term habitation, and what happens when intelligence moves into the home.</p></button></li>
-<li style="--c:#8DAA83"><button class="row" type="button" data-i="1"><i>02</i><b>Concepts</b><p>Vernacular and compact housing, tested against a brief.</p></button></li>
-<li style="--c:#7D9BC4"><button class="row" type="button" data-i="2"><i>03</i><b>Publication</b><p>A forthcoming book on an experimental Los Angeles house.</p></button></li>
-<li style="--c:#C9A15A"><button class="row" type="button" data-i="3"><i>04</i><b>Professional</b><p>Co-founder of ZARHA Design, an architecture and procurement studio in Los Angeles and Istanbul, and of Yuva, furniture for homes with animals.</p></button></li>
+<li class="cat open" style="--c:#D0694A"><button class="row" type="button" aria-expanded="true"><i>01</i><b>Research</b><em>3</em></button><ul class="branch"><li><button class="proj" type="button" data-p="0" data-cap="Growing Shield · render"><b>Growing Shield</b><span>A lunar habitat whose regolith shield grows while crews live inside.</span></button></li><li><button class="proj" type="button" data-p="1" data-cap="The Symbiotic Vessel · Figure 0"><b>The Symbiotic Vessel</b><span>A paper on what happens when intelligence moves into the home.</span></button></li><li><button class="proj" type="button" data-p="2" data-cap="The Third House · render"><b>The Third House</b><span>A rammed-earth and timber house for the suburbs.</span></button></li></ul></li>
+<li class="cat" style="--c:#8DAA83"><button class="row" type="button" aria-expanded="false"><i>02</i><b>Concepts</b><em>2</em></button><ul class="branch"><li><button class="proj" type="button" data-p="3" data-cap="Makina · render"><b>Makina</b><span>Compact housing that stands above the flood.</span></button></li><li><span class="proj soon"><b>Vernacular housing</b><span>A second concept, shown here from 15 December.</span></span></li></ul></li>
+<li class="cat" style="--c:#7D9BC4"><button class="row" type="button" aria-expanded="false"><i>03</i><b>Publication</b><em>1</em></button><ul class="branch"><li><button class="proj" type="button" data-p="4" data-cap="Bernie’s Dome · drawing"><b>Bernie’s Dome</b><span>A forthcoming book on an experimental Los Angeles house.</span></button></li></ul></li>
+<li class="cat" style="--c:#C9A15A"><button class="row" type="button" aria-expanded="false"><i>04</i><b>Professional</b><em>2</em></button><ul class="branch"><li><button class="proj" type="button" data-p="5" data-cap="Hürrem’s, Mumbai · interiors by ZARHA"><b>ZARHA Design</b><span>Architecture and procurement studio, Los Angeles and Istanbul.</span></button></li><li><button class="proj" type="button" data-p="6" data-cap="Yuva · walnut crate, detail"><b>Yuva</b><span>Furniture for homes with animals.</span></button></li></ul></li>
 </ul>
 </div>
 
 <figure class="window" style="margin:0">
 <div class="frame glass">
 <div class="arch" id="arch">
-<img class="on" src="img/research.jpg" alt="A rammed-earth wall in low sun, banded ochre soil above tall grass" width="960" height="1200">
-<img src="img/concepts.jpg" alt="A compact timber-clad house raised on stilts above floodwater, lightning behind it" width="960" height="1200">
-<img src="img/publication.svg" alt="Line drawing of a geodesic dome on a hill above the lights of a city at night" width="800" height="1000">
-<img src="img/professional.jpg" alt="Close-up of a walnut dog crate: round vents and a stitched leather tab" width="960" height="1200">
+<img src="img/shield.jpg" alt="Growing Shield: a geodesic frame on the Moon, half covered in shield panels" width="960" height="1200" class="on">
+<img src="img/vessel.jpg" alt="An older man in a wheelchair and a humanoid robot tending a plant by a library window" width="960" height="1200">
+<img src="img/thirdhouse.jpg" alt="A rammed-earth wall in low sun, banded ochre soil above tall grass" width="960" height="1200">
+<img src="img/makina.jpg" alt="A compact timber-clad house raised above floodwater, lightning behind it" width="960" height="1200">
+<img src="img/dome.svg" alt="Line drawing of a geodesic dome on a hill above the lights of a city at night" width="960" height="1200">
+<img src="img/zarha.jpg" alt="Diners around a glass table on red banquettes in front of a carved teal screen" width="960" height="1200">
+<img src="img/yuva.jpg" alt="Close-up of a walnut dog crate: round vents and a stitched leather tab" width="960" height="1200">
 <span id="kind" hidden></span>
-<figcaption class="cap"><span id="cap">Rammed earth, up close</span><span id="num">01 / 04</span></figcaption>
+<figcaption class="cap"><span id="cap">Growing Shield · render</span><span id="num"></span></figcaption>
 </div>
 </div>
 </figure>
@@ -128,17 +140,25 @@ html:not(.js) .row b{color:var(--ink)}html:not(.js) .row p{max-height:none;opaci
 </div>
 <script>
 (function(){
-var D=[['Rammed earth, up close','Close-up','#D0694A'],['Makina, compact housing, in a storm','Render','#8DAA83'],['A dome above Los Angeles','Drawing','#7D9BC4'],['Walnut and saddle leather, Yuva','Close-up','#C9A15A']];
-var list=document.getElementById('index'),lis=list.children,imgs=document.getElementById('arch').querySelectorAll('img'),
-cap=document.getElementById('cap'),kind=document.getElementById('kind'),num=document.getElementById('num'),cur=0;
-function show(n){cur=(n+4)%4;for(var i=0;i<4;i++){lis[i].classList.toggle('on',i===cur);imgs[i].classList.toggle('on',i===cur);lis[i].firstChild.setAttribute('aria-pressed',i===cur)}
- cap.textContent=D[cur][0];kind.textContent=D[cur][1];num.textContent='0'+(cur+1)+' / 04';document.documentElement.style.setProperty('--k',D[cur][2])}
-list.addEventListener('animationend',function(e){if(e.target.classList.contains('row'))show(cur+1)});
-[].forEach.call(list.querySelectorAll('.row'),function(b){var i=+b.dataset.i;
- b.addEventListener('click',function(){show(i)});b.addEventListener('mouseenter',function(){if(i!==cur)show(i)});b.addEventListener('focus',function(){if(i!==cur)show(i)})});
-list.addEventListener('mouseenter',function(){list.classList.add('hold')});list.addEventListener('mouseleave',function(){list.classList.remove('hold')});
-show(0);
+var list=document.getElementById('index'),cats=list.querySelectorAll('.cat'),projs=list.querySelectorAll('button.proj'),
+win=document.querySelector('.window'),imgs=document.getElementById('arch').querySelectorAll('img'),cap=document.getElementById('cap'),num=document.getElementById('num');
+function show(b){var n=+b.dataset.p;[].forEach.call(projs,function(p){p.classList.toggle('on',p===b)});
+ [].forEach.call(imgs,function(im,i){im.classList.toggle('on',i===n)});cap.textContent=b.dataset.cap;
+ num.textContent='0'+(n+1)+' / 0'+projs.length;
+ document.documentElement.style.setProperty('--k',getComputedStyle(b).getPropertyValue('--c'))}
+function open(c,pick){[].forEach.call(cats,function(x){var o=x===c;x.classList.toggle('open',o);x.querySelector('.row').setAttribute('aria-expanded',o)});
+ if(pick){var f=c.querySelector('button.proj');if(f)show(f)}}
+[].forEach.call(cats,function(c){var r=c.querySelector('.row');
+ r.addEventListener('click',function(){open(c,true)});
+ r.addEventListener('mouseenter',function(){if(!c.classList.contains('open'))open(c,true)})});
+[].forEach.call(projs,function(b){
+ b.addEventListener('mouseenter',function(){show(b);win.classList.add('lit')});
+ b.addEventListener('mouseleave',function(){win.classList.remove('lit')});
+ b.addEventListener('focus',function(){show(b)});b.addEventListener('click',function(){show(b)});
+ b.addEventListener('mousemove',function(e){var q=b.getBoundingClientRect();b.style.setProperty('--mx',(e.clientX-q.left)+'px');b.style.setProperty('--my',(e.clientY-q.top)+'px')})});
+show(projs[0]);
 })();
 </script>
+
 </body>
 </html>
