@@ -34,18 +34,18 @@ header{display:flex;justify-content:space-between;align-items:center;gap:12px;pa
 .pill{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:99px;font-size:14px;color:#000;background:#F1EFE9}
 .pill:hover{background:#fff}
 
-main{flex:1;display:grid;grid-template-columns:minmax(0,580px) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start;padding:clamp(32px,5vh,64px) 0}
+main{flex:1;display:grid;grid-template-columns:minmax(0,530px) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start;padding:clamp(32px,5vh,64px) 0}
 .eyebrow{margin:0 0 22px;font-size:14px;color:var(--mute)}
-h1{margin:0 0 26px;font:300 clamp(44px,5.9vw,92px)/.96 'Inter Tight',Inter,sans-serif;letter-spacing:-.045em}
+h1{margin:0 0 26px;font:300 clamp(42px,5.2vw,80px)/.96 'Inter Tight',Inter,sans-serif;letter-spacing:-.045em}
 h1 em{font-style:normal;display:block}
-.lede{margin:0;max-width:540px;font-size:clamp(17px,1.45vw,20px);color:var(--soft)}
+.lede{margin:0;max-width:540px;font-size:clamp(16px,1.3vw,18px);color:var(--soft)}
 
 /* index: four areas, each branching into its projects */
 .index{list-style:none;margin:clamp(28px,4vh,44px) 0 0;padding:0;border-top:1px solid var(--hair)}
 .cat{border-bottom:1px solid var(--hair)}
 .row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:baseline;width:100%;padding:13px 4px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .row i{font:400 12px/1 Inter,sans-serif;font-style:normal;letter-spacing:.08em;color:var(--mute);font-variant-numeric:tabular-nums}
-.row b{font:400 clamp(24px,2.4vw,34px)/1.1 'Inter Tight',Inter,sans-serif;letter-spacing:-.02em;color:var(--mute);transition:color .3s}
+.row b{font:400 clamp(22px,2.1vw,29px)/1.1 'Inter Tight',Inter,sans-serif;letter-spacing:-.02em;color:var(--mute);transition:color .3s}
 .row em{font-style:normal;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
 .row:hover b,.open .row b{color:var(--ink)}.open .row i,.open .row em{color:var(--c)}
 .branch{list-style:none;margin:0 0 0 22px;padding:0 0 0 22px;overflow:hidden;max-height:0;opacity:0;transition:max-height .5s cubic-bezier(.2,.7,.2,1),opacity .4s,padding .5s}
@@ -55,7 +55,7 @@ h1 em{font-style:normal;display:block}
 .branch li:last-child::before{bottom:calc(100% - 25px)}
 .branch li::after{content:"";position:absolute;left:-22px;top:25px;width:14px;height:1px;background:var(--hair)}
 .proj{position:relative;display:block;width:100%;padding:10px 14px;border:0;border-radius:10px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;overflow:hidden}
-.proj b{display:block;font:400 19px/1.3 'Inter Tight',Inter,sans-serif;color:var(--soft);transition:color .3s}
+.proj b{display:block;font:400 18px/1.3 'Inter Tight',Inter,sans-serif;color:var(--soft);transition:color .3s}
 .proj span{display:block;font-size:14px;color:var(--mute)}
 .proj::before{content:"";position:absolute;inset:0;border-radius:inherit;opacity:0;transition:opacity .3s;background:radial-gradient(180px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--c) 30%,transparent),transparent 70%),rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 40%,transparent)}
 .proj>*{position:relative}
