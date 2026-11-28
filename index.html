@@ -10,6 +10,7 @@
 <meta name="theme-color" content="#F3F1EC">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://berkaykars.com/">
+<meta property="og:image" content="https://berkaykars.com/img/professional.jpg">
 <meta property="og:title" content="Berkay Kars">
 <meta property="og:description" content="Designer, researcher and author in Los Angeles. Full site coming soon.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,7 +28,16 @@ main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:72
 h1{margin:0 0 28px;max-width:14ch;font:300 clamp(44px,7vw,104px)/.98 'Inter Tight',Inter,sans-serif;letter-spacing:-.045em}
 .lede{margin:0;max-width:560px;font-size:clamp(17px,1.6vw,19px);color:#3B3A36}
 ul{list-style:none;margin:72px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px}
-li{padding:18px 0 0;border-top:3px solid var(--k)}
+li{min-width:0}
+.shot{position:relative;display:block;margin:0 0 18px;aspect-ratio:3/2;overflow:hidden;border-radius:3px;background:#E4E0D7}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.02);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+li:hover .shot img{transform:scale(1.12)}
+.shot::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06);border-radius:3px}
+.loupe{position:absolute;left:10px;top:10px;display:inline-flex;align-items:center;gap:6px;padding:4px 8px 4px 6px;border-radius:99px;background:rgba(243,241,236,.88);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);backdrop-filter:blur(4px)}
+.loupe svg{width:11px;height:11px}
+.cap{display:block;margin:-10px 0 14px;font-size:12px;color:var(--mute)}
+.rule{padding-top:16px;border-top:3px solid var(--k)}
+@media (prefers-reduced-motion:reduce){.shot img{transition:none}li:hover .shot img{transform:scale(1.02)}}
 li b{display:block;font:400 22px/1.2 'Inter Tight',Inter,sans-serif;letter-spacing:-.01em;margin-bottom:8px}
 li span{display:block;font-size:14px;color:var(--mute)}
 .soon{display:inline-flex;align-items:center;gap:10px;margin-top:56px;font-size:14px;color:var(--mute)}
@@ -56,12 +66,7 @@ footer a:hover{color:var(--ink)}
 <main>
 <h1>Designing for whoever lives inside.</h1>
 <p class="lede">I’m a designer, researcher and author. My work asks what a building owes the body it shelters — in a suburban house, a village in the Sahel, a living room shared with animals, or a habitat on the Moon.</p>
-<ul aria-label="Areas of work">
-<li style="--k:var(--r)"><b>Research</b><span>Long-term habitation, and what happens when intelligence moves into the home.</span></li>
-<li style="--k:var(--c)"><b>Concepts</b><span>Vernacular and compact housing, tested against a brief.</span></li>
-<li style="--k:var(--p)"><b>Publication</b><span>A forthcoming book on an experimental Los Angeles house.</span></li>
-<li style="--k:var(--w)"><b>Professional</b><span>Co-founder of ZARHA Design, an architecture and procurement studio in Los Angeles and Istanbul, and of Yuva, furniture for homes with animals.</span></li>
-</ul>
+<ul aria-label="Areas of work"><li style="--k:var(--r)"><figure class="shot" style="margin:0 0 18px"><img src="img/research.jpg" alt="Close-up of a rammed-earth wall: horizontal bands of compacted ochre soil in low sun" width="720" height="480" loading="lazy"><span class="loupe"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="5" cy="5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M7.7 7.7 11 11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Close-up</span></figure><span class="cap">Rammed earth, up close</span><div class="rule"><b>Research</b><span>Long-term habitation, and what happens when intelligence moves into the home.</span></div></li><li style="--k:var(--c)"><figure class="shot" style="margin:0 0 18px"><img src="img/concepts.jpg" alt="Close-up of a compact-house drawing: solar panels, skylights and colored service lines on the roof" width="720" height="480" loading="lazy"><span class="loupe"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="5" cy="5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M7.7 7.7 11 11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Close-up</span></figure><span class="cap">Drawn down to the pipe runs</span><div class="rule"><b>Concepts</b><span>Vernacular and compact housing, tested against a brief.</span></div></li><li style="--k:var(--p)"><figure class="shot" style="margin:0 0 18px"><img src="img/publication.jpg" alt="Close-up of a geodesic dome frame against the night lights of Los Angeles" width="720" height="480" loading="lazy"><span class="loupe"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="5" cy="5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M7.7 7.7 11 11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Close-up</span></figure><span class="cap">A dome over the city lights</span><div class="rule"><b>Publication</b><span>A forthcoming book on an experimental Los Angeles house.</span></div></li><li style="--k:var(--w)"><figure class="shot" style="margin:0 0 18px"><img src="img/professional.jpg" alt="Close-up of a walnut dog crate: round vents and a stitched leather tab" width="720" height="480" loading="lazy"><span class="loupe"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="5" cy="5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M7.7 7.7 11 11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Close-up</span></figure><span class="cap">Walnut and saddle leather, Yuva</span><div class="rule"><b>Professional</b><span>Co-founder of ZARHA Design, an architecture and procurement studio in Los Angeles and Istanbul, and of Yuva, furniture for homes with animals.</span></div></li></ul>
 <p class="press" aria-label="Press"><span>Work featured in</span>
 <a href="https://www.architecturaldigest.in/content/15-varieties-baklava-beckon-newly-designed-turkish-store-mumbai/"><b>AD India</b></a>
 <a href="https://elledecor.in/indulge-in-a-melting-pot-of-flavours-ingredients-and-sugary-goodness-at-the-new-turkish-boutique-cafe-hurrems/"><b>ELLE Decor India</b></a>
