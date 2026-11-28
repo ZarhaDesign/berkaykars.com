@@ -1,14 +1,140 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
-<title>Growing Shield — Berkay Kars</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<style>:root{--c:#D0694A}*{box-sizing:border-box}body{margin:0;background:#000;color:#F1EFE9;font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit}
-.w{max-width:1100px;margin:0 auto;padding:24px clamp(18px,4vw,40px) 64px}
-nav{display:flex;justify-content:space-between;font-size:14px;color:#8F8C85;padding-bottom:40px}nav a{text-decoration:none}nav a:hover{color:#fff}
-.k{margin:0 0 10px;font-size:13px;color:var(--c)}h1{margin:0 0 14px;font:300 clamp(40px,6vw,84px)/1 'Inter Tight',Inter,sans-serif;letter-spacing:-.04em}
-.l{margin:0 0 40px;max-width:560px;font-size:18px;color:#C4C1B9}
-video,img{display:block;width:100%;height:auto;border-radius:10px;background:#111}figure{margin:0 0 28px}figcaption{padding-top:8px;font-size:13px;color:#8F8C85}
-.n{display:flex;justify-content:space-between;gap:16px;margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:15px}.n a{text-decoration:none}.n a:hover{color:var(--c)}</style></head><body><div class="w">
-<nav><a href="../">← Berkay Kars</a><span>Preview · not yet public</span></nav>
-<p class="k">Research</p><h1>Growing Shield</h1><p class="l">NASA NIAC proposal: a lunar habitat whose regolith shield grows while crews live inside.</p>
-<figure><video src="m/growing-shield.mp4" poster="m/growing-shield-poster.jpg" controls playsinline preload="metadata"></video><figcaption>Film</figcaption></figure><figure><img src="m/growing-shield-1.jpg" alt="Growing Shield: The shield, three metres of regolith, built up around the habitat" loading="lazy"><figcaption>The shield, three metres of regolith, built up around the habitat</figcaption></figure><figure><img src="m/growing-shield-2.jpg" alt="Growing Shield: Four stages: crown raised, frame jacked up, panels laid, shell closed" loading="lazy"><figcaption>Four stages: crown raised, frame jacked up, panels laid, shell closed</figcaption></figure>
-<div class="n"><a href="yuva.html">← Yuva</a><a href="symbiotic-vessel.html">The Symbiotic Vessel →</a></div>
-</div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Growing Shield — Berkay Kars</title>
+<meta name="description" content="Growing Shield: a lunar habitat concept. Robots clad a geodesic frame shipped from Earth with local regolith, and the shield keeps thickening while crews live inside.">
+<link rel="canonical" href="https://berkaykars.com/w/growing-shield.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E%3Cpath d='M9 26V15a7 7 0 0 1 14 0v11' fill='none' stroke='%23ECEAE4' stroke-width='2.4'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://berkaykars.com/w/growing-shield.html">
+<meta property="og:image" content="https://berkaykars.com/w/m/growing-shield-poster.jpg">
+<meta property="og:title" content="Growing Shield — Berkay Kars">
+<meta property="og:description" content="A lunar habitat whose regolith shield grows while crews live inside.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#F1EFE9;--soft:#C4C1B9;--mute:#8F8C85;--hair:rgba(255,255,255,.12);--k:#D0694A}
+*{box-sizing:border-box}
+html{background:#000}
+body{margin:0;background:#000;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--k);outline-offset:4px;border-radius:6px}
+.glass{background:rgba(255,255,255,.05);border:1px solid var(--hair);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 30px 80px -30px rgba(0,0,0,.9);-webkit-backdrop-filter:blur(24px) saturate(150%);backdrop-filter:blur(24px) saturate(150%)}
+.wrap{max-width:1240px;margin:0 auto;padding:20px clamp(18px,4vw,40px) 36px}
+header{position:sticky;top:12px;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 8px 8px 20px;border-radius:99px}
+.name{font:500 16px/1 'Inter Tight',Inter,sans-serif;letter-spacing:-.01em}
+.name small{margin-left:12px;font:400 11px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.pill{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:99px;font-size:14px;color:#000;background:#F1EFE9}
+.pill:hover{background:#fff}
+.back{font-size:14px;color:var(--mute)}.back:hover{color:var(--ink)}
+
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(28px,5vw,80px);align-items:end;padding:clamp(40px,7vh,84px) 0 clamp(24px,4vh,40px)}
+.eyebrow{margin:0 0 18px;font-size:14px;color:var(--mute)}.eyebrow b{font-weight:400;color:var(--k)}
+h1{margin:0;font:300 clamp(48px,6.4vw,96px)/.95 'Inter Tight',Inter,sans-serif;letter-spacing:-.045em}
+.lede{margin:0;font-size:clamp(16px,1.35vw,19px);color:var(--soft)}
+
+.film{position:relative;margin:0;border-radius:18px;overflow:hidden;background:#0B0B0A;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 40px 100px -50px var(--k)}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.figcap{display:flex;justify-content:space-between;gap:12px;margin:10px 4px 0;font-size:13px;color:var(--mute)}
+
+h2{margin:0 0 14px;font:400 clamp(26px,2.6vw,36px)/1.1 'Inter Tight',Inter,sans-serif;letter-spacing:-.02em}
+section{padding:clamp(48px,8vh,96px) 0 0}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);border-top:1px solid var(--hair);padding-top:26px}
+.cols h3{margin:0 0 8px;font:400 13px/1.3 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--k)}
+.cols p{margin:0;color:var(--soft);font-size:15px}
+
+.nums{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--hair)}
+.nums li{padding:22px 18px 22px 0;border-bottom:1px solid var(--hair)}
+.nums b{display:block;font:300 clamp(30px,3.2vw,46px)/1 'Inter Tight',Inter,sans-serif;letter-spacing:-.03em}
+.nums span{display:block;margin-top:8px;font-size:13px;color:var(--mute)}
+.note{margin:14px 0 0;font-size:13px;color:var(--mute)}
+
+.simhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:18px}
+.simhead p{margin:0;max-width:640px;color:var(--soft)}
+.ghost{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:99px;font-size:14px;border:1px solid var(--hair);background:rgba(255,255,255,.04)}
+.ghost:hover{background:rgba(255,255,255,.12)}
+.sim{position:relative;border-radius:18px;overflow:hidden;background:#0b0d10;box-shadow:0 0 0 1px rgba(255,255,255,.12);height:min(880px,88vh);min-height:560px}
+.sim iframe{display:block;width:100%;height:100%;border:0}
+.launch{position:absolute;inset:0;display:grid;place-items:center;border:0;padding:0;cursor:pointer;background:#000 center/cover no-repeat;color:var(--ink);font:inherit}
+.launch::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.72),rgba(0,0,0,.35))}
+.launch span{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:99px;background:#F1EFE9;color:#000;font-size:15px}
+.launch small{position:absolute;left:0;right:0;bottom:22px;font-size:13px;color:var(--soft)}
+.launch:hover span{background:#fff}
+
+.plate{margin:0 0 28px}.plate img{display:block;width:100%;height:auto;border-radius:14px;background:#111}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px;margin-top:clamp(56px,9vh,100px);padding-top:18px;border-top:1px solid var(--hair);font-size:13px;color:var(--mute)}
+.foot a{border-bottom:1px solid var(--hair)}.foot a:hover{color:var(--ink)}
+
+@media (max-width:900px){
+ .intro{grid-template-columns:1fr;align-items:start}
+ .cols{grid-template-columns:1fr}
+ .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .name small{display:none}
+ .sim{height:auto;aspect-ratio:4/5;min-height:0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="glass"><a class="name" href="../">Berkay Kars<small>Assoc. AIA · Los Angeles</small></a><span><span class="back">Preview · not yet public</span>&nbsp;&nbsp;&nbsp;<a class="pill" href="mailto:design@berkaykars.com?subject=Growing%20Shield">Get in touch</a></span></header>
+
+<div class="intro">
+<div><p class="eyebrow"><b>01 Research</b> · Concept study, 2026</p><h1>Growing Shield</h1></div>
+<p class="lede">A lunar habitat whose shield is built from the Moon itself. Only the frame is shipped from Earth; robots clad it with local regolith, close it thin, and keep thickening it while crews live inside.</p>
+</div>
+
+<figure class="film">
+<video src="m/growing-shield.mp4" poster="m/growing-shield-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Construction sequence of the Growing Shield dome, followed by scenes from the dose simulator"></video>
+</figure>
+<div class="figcap"><span>Overview, 47 s. Renders from the parametric model at true scale; dose scenes from the simulator below.</span><span>Silent</span></div>
+
+<section>
+<div class="cols">
+<div><h3>Problem</h3><p>Long stays on the lunar surface are limited by galactic cosmic rays, micrometeorites, extreme temperature swings, and the cost of hauling shielding mass from Earth.</p></div>
+<div><h3>Idea</h3><p>Deliver the structure, not the mass. A light geodesic frame goes up crown-first at ground level; flat-packed honeycomb panels are filled with regolith on site, weighed, and craned into place in 0.5 m layers, with joints staggered so none runs straight through the wall.</p></div>
+<div><h3>Growth</h3><p>The shell closes at 1.5 m, the crew move in, and construction continues until dosimeters inside show the dose the mission needs: 3 m and beyond, toward 6 m for permanent settlement. The same shell gives micrometeoroid protection and thermal mass.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Drawings</h2>
+<figure class="plate"><img src="m/growing-shield-2.jpg" alt="Four stages: crown raised, frame jacked up, panels laid, shell closed" loading="lazy"><figcaption class="figcap">Four stages: crown raised, frame jacked up, panels laid, shell closed.</figcaption></figure>
+<figure class="plate"><img src="m/growing-shield-1.jpg" alt="The shield, three meters of regolith, built up around the habitat" loading="lazy"><figcaption class="figcap">The shield, three meters of regolith, built up around the habitat.</figcaption></figure>
+</section>
+
+<section>
+<h2>First-order numbers</h2>
+<ul class="nums">
+<li><b>30 m</b><span>clear span, sheltering landed habitat modules</span></li>
+<li><b>~4,200 t</b><span>local regolith to close the shell at 1.5 m</span></li>
+<li><b>~9,300 t</b><span>regolith at 3 m (about 540 g/cm²)</span></li>
+<li><b>22–55 t</b><span>hardware shipped from Earth</span></li>
+</ul>
+<p class="note">Estimates from the concept model (technology readiness 1–2). Dose behind thick regolith has not been measured, so the dose figures carry wide uncertainty.</p>
+</section>
+
+<section id="simulator">
+<div class="simhead">
+<div><h2>Dose simulator</h2><p>An interactive model of the dome on the lunar surface. Change the regolith thickness, add a magnetic shielding layer, and see the dose inside. Particles are traced through each coil's field; the regolith part uses a first-order dose-versus-depth model, not a transport code.</p></div>
+<a class="ghost" href="growing-shield-simulator.html" target="_blank" rel="noopener">Open full screen ↗</a>
+</div>
+<div class="sim" id="sim">
+<button class="launch" type="button" id="launch" style="background-image:url(m/growing-shield-sim.jpg)"><span>▶ Launch the simulator</span><small>Runs in your browser with WebGL. Best on a desktop.</small></button>
+</div>
+</section>
+
+<footer class="foot"><a href="yuva.html">← Yuva</a><span>© 2026 Berkay Kars · <a href="mailto:design@berkaykars.com">design@berkaykars.com</a></span><a href="symbiotic-vessel.html">The Symbiotic Vessel →</a></footer>
+</div>
+<script>
+document.getElementById('launch').addEventListener('click',function(){
+ var f=document.createElement('iframe');f.src='growing-shield-simulator.html';f.title='Growing Shield dose simulator';f.setAttribute('allow','fullscreen');
+ var s=document.getElementById('sim');s.innerHTML='';s.appendChild(f);
+});
+</script>
+</body>
+</html>
