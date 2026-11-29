@@ -95,7 +95,7 @@ main>div{text-shadow:0 1px 14px #000,0 0 4px #000}
 /* below the fold: numbers, record, about */
 .more{position:relative;z-index:2;margin:0 calc(-1*clamp(18px,9.4vw,190px));padding:clamp(56px,9vh,110px) clamp(18px,9.4vw,190px);background:color-mix(in srgb,var(--bg,#000) 80%,transparent);-webkit-backdrop-filter:blur(26px);backdrop-filter:blur(26px);border-top:1px solid var(--hair);transition:background-color 2.4s ease}
 .more h2{margin:0 0 28px;font:400 13px/1 Inter,sans-serif;color:var(--mute)}
-.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:0 0 clamp(56px,9vh,110px);padding:0;list-style:none}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:clamp(56px,9vh,110px) 0;padding:0;list-style:none}
 .nums b{display:block;font:300 clamp(48px,6.4vw,104px)/.95 'Inter Tight',Inter,sans-serif;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
 .nums span{display:block;margin-top:10px;max-width:220px;font-size:14px;color:var(--soft)}
 .nums,.two{max-width:1500px}
@@ -111,6 +111,15 @@ main>div{text-shadow:0 1px 14px #000,0 0 4px #000}
 .about p{margin:0 0 14px;color:var(--soft)}
 .about p:first-of-type{font:300 clamp(20px,1.9vw,26px)/1.3 'Inter Tight',Inter,sans-serif;letter-spacing:-.01em;color:var(--ink)}
 .about a.pill{margin-top:8px}
+.who{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:32px clamp(36px,6vw,96px);align-items:start;max-width:1300px}
+.who img{display:block;width:100%;height:auto;border-radius:12px;filter:grayscale(1)}
+.who p{margin:0 0 16px;max-width:640px;font-size:17px;color:var(--soft)}
+.who .say{margin-bottom:26px;max-width:760px;font:300 clamp(26px,3vw,44px)/1.15 'Inter Tight',Inter,sans-serif;letter-spacing:-.025em;color:var(--ink)}
+.cred{margin:28px 0;max-width:640px;border-top:1px solid var(--hair)}
+.cred div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--hair);font-size:14px}
+.cred dt{color:var(--mute)}.cred dd{margin:0}
+.rec{max-width:1100px}
+@media (max-width:900px){.who{grid-template-columns:1fr}.who img{max-width:260px}}
 @media (max-width:900px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}.rec li{grid-template-columns:52px minmax(0,1fr)}.rec span{grid-column:2;text-align:left}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
@@ -153,15 +162,30 @@ main>div{text-shadow:0 1px 14px #000,0 0 4px #000}
 
 </main>
 
-<section class="more" aria-label="Record and about">
+<section class="more" aria-label="About and record">
+<div class="who">
+<img src="img/portrait.jpg" alt="Berkay Kars, in glasses, smiling and looking to one side" width="720" height="960" loading="lazy">
+<div>
+<h2>About</h2>
+<p class="say">I work on where people live, at every scale I can reach: a dog’s bed, a suburban house, a street that floods, a habitat on the Moon.</p>
+<p>I co-founded ZARHA Design in 2017. The studio draws in Los Angeles and sources and builds through workshops in Turkey. Yuva, a furniture line for homes with animals, grew out of it.</p>
+<p>Alongside practice I research long-term habitation, on Earth and off it, and I’m writing a book on Bernard Judge’s Triponent House, planned for 2028.</p>
+<dl class="cred">
+<div><dt>Affiliation</dt><dd>Associate AIA</dd></div>
+<div><dt>Credential</dt><dd>LEED Green Associate</dd></div>
+<div><dt>Studied</dt><dd>Architectural design, Santa Monica College · Civil engineering, California State University, Northridge</dd></div>
+<div><dt>Licensure</dt><dd>In progress, California</dd></div>
+<div><dt>Based</dt><dd>Los Angeles</dd></div>
+</dl>
+<a class="pill" href="mailto:design@berkaykars.com?subject=Hello%20from%20berkaykars.com">Get in touch</a>
+</div>
+</div>
 <ul class="nums">
 <li><b>73</b><span>projects at ZARHA Design since 2017</span></li>
 <li><b>5</b><span>countries of built or designed work</span></li>
 <li><b>44</b><span>pieces in the Yuva furniture collection</span></li>
 <li><b>2028</b><span>planned publication of Bernie’s Dome</span></li>
 </ul>
-<div class="two">
-<div>
 <h2>Record</h2>
 <ol class="rec">
 <li><time>2028</time><b>Bernie’s Dome</b><span>Book, planned</span></li>
@@ -175,19 +199,6 @@ main>div{text-shadow:0 1px 14px #000,0 0 4px #000}
 <li><time>2016</time><b>Basecamp EDU Ascent, Hospitality Design Excellence</b><span>Winner</span></li>
 <li><time>2015</time><b>Modular Cat Living Systems, TR2015/10755</b><span>Patent</span></li>
 </ol>
-</div>
-<div>
-<h2>About</h2>
-<div class="about">
-<img src="img/portrait.jpg" alt="Berkay Kars, in glasses, smiling and looking to one side" width="720" height="960" loading="lazy">
-<div>
-<p>Berkay Kars, Assoc. AIA, is a designer, researcher and author in Los Angeles.</p>
-<p>He co-founded ZARHA Design in 2017 and Yuva after it, and is writing a book on Bernard Judge’s Triponent House. He studied architectural design at Santa Monica College and civil engineering at California State University, Northridge, is a LEED Green Associate, and is pursuing licensure in California.</p>
-<a class="pill" href="mailto:design@berkaykars.com?subject=Hello%20from%20berkaykars.com">Get in touch</a>
-</div>
-</div>
-</div>
-</div>
 </section>
 
 <footer class="foot">
