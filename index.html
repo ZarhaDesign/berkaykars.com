@@ -15,12 +15,12 @@
 <meta property="og:description" content="Exploring the limits of living space. Designer, researcher and author in Los Angeles.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--ink:#F1EFE9;--soft:#C4C1B9;--mute:#8F8C85;--hair:rgba(255,255,255,.12);--k:#D0694A}
 *{box-sizing:border-box}
 
-body{margin:0;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:2px solid var(--k);outline-offset:4px;border-radius:6px}
 
@@ -29,15 +29,16 @@ a{color:inherit;text-decoration:none}
 
 .wrap{position:relative;z-index:1;max-width:none;margin:0;padding:20px clamp(18px,9.4vw,190px) 36px;min-height:100vh;display:flex;flex-direction:column}
 header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 8px 8px 20px;border-radius:99px}
-.name{font:500 16px/1 'Inter Tight',Inter,sans-serif;letter-spacing:-.01em}
-.name small{margin-left:12px;font:400 11px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;margin:-20px calc(-1*clamp(18px,9.4vw,190px)) 0;padding:18px clamp(18px,9.4vw,190px);border-radius:0;border-bottom:1px solid transparent;background:linear-gradient(to bottom,color-mix(in srgb,var(--bg,#000) 70%,transparent),transparent);transition:background-color .5s,border-color .5s}.bar.stuck{background-image:none;background-color:color-mix(in srgb,var(--bg,#000) 72%,transparent);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-bottom-color:var(--hair)}.brand{display:inline-flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font:500 16px/1 'Inter Tight',Inter,sans-serif;letter-spacing:-.01em}.mk{width:auto;height:22px;display:block}.nav{display:flex;align-items:center;gap:clamp(18px,2.6vw,36px);font:400 14px/1 Inter,sans-serif}.nav a{position:relative;padding:12px 0;color:var(--soft);text-shadow:0 1px 12px rgba(0,0,0,.8);text-decoration:none;transition:color .25s}.nav a::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s ease}.nav a:hover,.nav a:focus-visible{color:var(--ink)}.nav a:hover::after,.nav a:focus-visible::after{transform:scaleX(1)}.nav .cta{color:var(--ink)}.nav .cta span{margin-left:4px;font-size:12px}html{scroll-behavior:smooth}#about{scroll-margin-top:80px}#work{scroll-margin-top:90px}@media (max-width:900px){.brand span{font-size:15px}.nav{gap:16px;font-size:13px}}
+.name{font:500 16px/1 Jost,sans-serif;letter-spacing:-.01em}
+.name small{margin-left:12px;font:400 11px/1 Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;margin:-20px calc(-1*clamp(18px,9.4vw,190px)) 0;padding:18px clamp(18px,9.4vw,190px);border-radius:0;border-bottom:1px solid transparent;background:linear-gradient(to bottom,color-mix(in srgb,var(--bg,#000) 70%,transparent),transparent);transition:background-color .5s,border-color .5s}.bar.stuck{background-image:none;background-color:color-mix(in srgb,var(--bg,#000) 72%,transparent);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-bottom-color:var(--hair)}.brand{display:inline-flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font:500 16px/1 Jost,sans-serif;letter-spacing:-.01em}.mk{width:auto;height:22px;display:block}.nav{display:flex;align-items:center;gap:clamp(18px,2.6vw,36px);font:400 14px/1 Jost,sans-serif}.nav a{position:relative;padding:12px 0;color:var(--soft);text-shadow:0 1px 12px rgba(0,0,0,.8);text-decoration:none;transition:color .25s}.nav a::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s ease}.nav a:hover,.nav a:focus-visible{color:var(--ink)}.nav a:hover::after,.nav a:focus-visible::after{transform:scaleX(1)}.nav .cta{color:var(--ink)}.nav .cta span{margin-left:4px;font-size:12px}html{scroll-behavior:smooth}#about{scroll-margin-top:80px}#work{scroll-margin-top:90px}@media (max-width:900px){.brand span{font-size:15px}.nav{gap:16px;font-size:13px}}
 .pill{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:99px;font-size:14px;color:#000;background:#F1EFE9}
 .pill:hover{background:#fff}
 
 main{flex:1;display:grid;grid-template-columns:minmax(0,530px) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start;padding:clamp(32px,5vh,64px) 0}
+h1{position:relative;z-index:3;width:min(80vw,1220px);margin:0 0 34px;font:300 clamp(48px,8.6vw,138px)/.92 Jost,sans-serif;letter-spacing:-.03em}h1 b{font-weight:600}.lede{font-size:clamp(16px,1.35vw,19px)!important;line-height:1.6}@media (max-width:900px){h1{width:auto;font-size:clamp(44px,12vw,64px)}}
 .eyebrow{margin:0 0 22px;font-size:14px;color:var(--mute)}
-h1{margin:0 0 26px;font:300 clamp(42px,5.2vw,80px)/.96 'Inter Tight',Inter,sans-serif;letter-spacing:-.045em}
+
 h1 em{font-style:normal;display:block}
 .lede{margin:0;max-width:540px;font-size:clamp(16px,1.3vw,18px);color:var(--soft)}
 
@@ -45,8 +46,8 @@ h1 em{font-style:normal;display:block}
 .index{list-style:none;margin:clamp(28px,4vh,44px) 0 0;padding:0;border-top:1px solid var(--hair)}
 .cat{border-bottom:1px solid var(--hair)}
 .row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:baseline;width:100%;padding:13px 4px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
-.row i{font:400 12px/1 Inter,sans-serif;font-style:normal;letter-spacing:.08em;color:var(--mute);font-variant-numeric:tabular-nums}
-.row b{font:400 clamp(22px,2.1vw,29px)/1.1 'Inter Tight',Inter,sans-serif;letter-spacing:-.02em;color:var(--mute);transition:color .3s}
+.row i{font:400 12px/1 Jost,sans-serif;font-style:normal;letter-spacing:.08em;color:var(--mute);font-variant-numeric:tabular-nums}
+.row b{font:400 clamp(22px,2.1vw,29px)/1.1 Jost,sans-serif;letter-spacing:-.02em;color:var(--mute);transition:color .3s}
 .row em{font-style:normal;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
 .row:hover b,.open .row b{color:var(--ink)}.open .row i,.open .row em{color:var(--c)}
 .branch{list-style:none;margin:0 0 0 22px;padding:0 0 0 22px;overflow:hidden;max-height:0;opacity:0;transition:max-height .5s cubic-bezier(.2,.7,.2,1),opacity .4s,padding .5s}
@@ -56,7 +57,7 @@ h1 em{font-style:normal;display:block}
 .branch li:last-child::before{bottom:calc(100% - 25px)}
 .branch li::after{content:"";position:absolute;left:-22px;top:25px;width:14px;height:1px;background:var(--hair)}
 .proj{position:relative;display:block;width:100%;padding:10px 14px;border:0;border-radius:10px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;overflow:hidden}
-.proj b{display:block;font:400 18px/1.3 'Inter Tight',Inter,sans-serif;color:var(--soft);transition:color .3s}
+.proj b{display:block;font:400 18px/1.3 Jost,sans-serif;color:var(--soft);transition:color .3s}
 .proj span{display:block;font-size:14px;color:var(--mute)}
 .proj::before{content:"";position:absolute;inset:0;border-radius:inherit;opacity:0;transition:opacity .3s;background:radial-gradient(180px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--c) 30%,transparent),transparent 70%),rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 40%,transparent)}
 .proj>*{position:relative}
@@ -74,7 +75,7 @@ html,body{background-color:var(--bg,#000);transition:background-color 2.4s ease}
 .core{position:absolute;translate:-50% -50%;opacity:0;mix-blend-mode:screen}
 .orb{display:none}
 .cap{position:fixed;z-index:0;margin:0;pointer-events:none;left:69%;translate:-50% 0;bottom:30px;width:360px;display:flex;flex-wrap:wrap;justify-content:center;gap:2px 14px;align-items:baseline;font-size:13px;color:var(--soft);text-shadow:0 1px 14px #000,0 0 4px #000}
-#desc{flex:1 0 100%;text-align:center;font:300 19px/1.3 'Inter Tight',Inter,sans-serif;letter-spacing:-.01em;color:var(--ink);margin-bottom:6px}
+#desc{flex:1 0 100%;text-align:center;font:300 19px/1.3 Jost,sans-serif;letter-spacing:-.01em;color:var(--ink);margin-bottom:6px}
 .cap span:last-child{font-size:11px;letter-spacing:.1em;color:var(--mute);font-variant-numeric:tabular-nums}
 main>div{text-shadow:0 1px 14px #000,0 0 4px #000}
 
@@ -95,27 +96,27 @@ main>div{text-shadow:0 1px 14px #000,0 0 4px #000}
 
 /* below the fold: numbers, record, about */
 .more{position:relative;z-index:2;margin:0 calc(-1*clamp(18px,9.4vw,190px));padding:clamp(56px,9vh,110px) clamp(18px,9.4vw,190px);background:color-mix(in srgb,var(--bg,#000) 80%,transparent);-webkit-backdrop-filter:blur(26px);backdrop-filter:blur(26px);border-top:1px solid var(--hair);transition:background-color 2.4s ease}
-.more h2{margin:0 0 28px;font:400 13px/1 Inter,sans-serif;color:var(--mute)}
+.more h2{margin:0 0 28px;font:400 13px/1 Jost,sans-serif;color:var(--mute)}
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:clamp(56px,9vh,110px) 0;padding:0;list-style:none}
-.nums b{display:block;font:300 clamp(48px,6.4vw,104px)/.95 'Inter Tight',Inter,sans-serif;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.nums b{display:block;font:300 clamp(48px,6.4vw,104px)/.95 Jost,sans-serif;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
 .nums span{display:block;margin-top:10px;max-width:220px;font-size:14px;color:var(--soft)}
 .nums,.two{max-width:1500px}
 .two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px clamp(40px,7vw,110px);align-items:start}
 .rec{margin:0;padding:0;list-style:none;border-top:1px solid var(--hair)}
 .rec li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:6px 16px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--hair)}
 .rec time{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
-.rec b{font:400 17px/1.35 'Inter Tight',Inter,sans-serif}
+.rec b{font:400 17px/1.35 Jost,sans-serif}
 .rec span{font-size:13px;color:var(--mute);text-align:right}
 .rec a{border-bottom:1px solid var(--hair)}.rec a:hover{border-color:var(--ink)}
 .about{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:24px;align-items:start}
 .about img{display:block;width:100%;height:auto;border-radius:10px;filter:grayscale(1)}
 .about p{margin:0 0 14px;color:var(--soft)}
-.about p:first-of-type{font:300 clamp(20px,1.9vw,26px)/1.3 'Inter Tight',Inter,sans-serif;letter-spacing:-.01em;color:var(--ink)}
+.about p:first-of-type{font:300 clamp(20px,1.9vw,26px)/1.3 Jost,sans-serif;letter-spacing:-.01em;color:var(--ink)}
 .about a.pill{margin-top:8px}
 .who{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:32px clamp(36px,6vw,96px);align-items:start;max-width:1300px}
 .who img{display:block;width:100%;height:auto;border-radius:12px;filter:grayscale(1)}
 .who p{margin:0 0 16px;max-width:640px;font-size:17px;color:var(--soft)}
-.who .say{margin-bottom:26px;max-width:760px;font:300 clamp(26px,3vw,44px)/1.15 'Inter Tight',Inter,sans-serif;letter-spacing:-.025em;color:var(--ink)}
+.who .say{margin-bottom:26px;max-width:760px;font:300 clamp(26px,3vw,44px)/1.15 Jost,sans-serif;letter-spacing:-.025em;color:var(--ink)}
 .cred{margin:28px 0;max-width:640px;border-top:1px solid var(--hair)}
 .cred div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--hair);font-size:14px}
 .cred dt{color:var(--mute)}.cred dd{margin:0}
@@ -149,12 +150,12 @@ main>div{text-shadow:0 1px 14px #000,0 0 4px #000}
 <main>
 <div>
 <p class="eyebrow">Designer, researcher, author. Full site coming soon.</p>
-<h1>Exploring the limits of living space.</h1>
+<h1>Exploring the limits of<br><b>living space.</b></h1>
 <p class="lede">Seventy-three projects across five countries since 2017, through ZARHA Design. The research pushes the same questions further: streets that flood, homes with intelligence built in, habitats on the Moon. The work has appeared in Architectural Digest India and in two lunar science papers, and a book follows in 2028.</p>
 
 <span id="work"></span><ul class="index" id="index" aria-label="Areas of work">
 <li class="cat open" style="--c:#C9A15A"><button class="row" type="button" aria-expanded="true"><i>01</i><b>Professional</b><em>2</em></button><ul class="branch"><li><button class="proj" data-go="w/zarha-design.html" type="button" data-p="6" data-bg="#1d190f" data-cap="ZARHA Design · rendering"><svg class="logo" viewBox="0 0 300 222" aria-hidden="true"><path fill="#D9C9B0" d="M0 0H240L132 115ZM172 105 300 222H55Z"/></svg><b>ZARHA Design</b><span>Architecture and procurement studio, Los Angeles and Istanbul.</span></button></li><li><button class="proj" data-go="w/yuva.html" type="button" data-p="7" data-bg="#28130f" data-cap="Yuva · Den sideboard"><svg viewBox="170 84 156 50" class="logo wide" aria-hidden="true"><path d="M178 93 L191 110 L204 93 M191 110 V125" fill="none" stroke="#ECEAE4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M216 93 V111 A13 13 0 0 0 242 111 V93" fill="none" stroke="#ECEAE4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M254 93 L268 125 L282 93" fill="none" stroke="#ECEAE4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M290 125 L304 93 L318 125" fill="none" stroke="#ECEAE4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="229" cy="111" r="4.6" fill="#B5694A"/></svg><b>Yuva</b><span>Furniture for homes with animals.</span></button></li></ul></li>
-<li class="cat open" style="--c:#D0694A"><button class="row" type="button" aria-expanded="true"><i>02</i><b>Research</b><em>3</em></button><ul class="branch"><li><button class="proj" data-go="w/growing-shield.html" type="button" data-p="0" data-bg="#0d1219" data-cap="Growing Shield · render"><b>Growing Shield</b><span>A lunar habitat whose regolith shield grows while crews live inside.</span></button></li><li><button class="proj" data-go="w/symbiotic-vessel.html" type="button" data-p="1" data-bg="#0f1a17" data-cap="The Symbiotic Vessel · Figure 0, ink"><b>The Symbiotic Vessel</b><span>A paper on what happens when intelligence moves into the home.</span></button></li><li><button class="proj" type="button" data-p="8" data-bg="#0c0e12" data-cap="L3 Station · animation still, 2019"><b>L3 Station</b><span>A lunar landing and launch station, developed with Firehawk.</span></button></li></ul></li>
+<li class="cat open" style="--c:#D0694A"><button class="row" type="button" aria-expanded="true"><i>02</i><b>Research</b><em>3</em></button><ul class="branch"><li><button class="proj" data-go="w/growing-shield.html" type="button" data-p="0" data-bg="#0d1219" data-cap="Growing Shield · render"><b>Growing Shield</b><span>Lunar habitat proposal for NASA NIAC: long-term human habitation in inhospitable environments beyond Earth, starting with the Moon.</span></button></li><li><button class="proj" data-go="w/symbiotic-vessel.html" type="button" data-p="1" data-bg="#0f1a17" data-cap="The Symbiotic Vessel · Figure 0, ink"><b>The Symbiotic Vessel</b><span>A postphenomenological analysis of AI-driven intelligent houses.</span></button></li><li><button class="proj" type="button" data-p="8" data-bg="#0c0e12" data-cap="L3 Station · animation still, 2019"><b>L3 Station</b><span>A lunar landing and launch station, developed with Firehawk.</span></button></li></ul></li>
 <li class="cat open" style="--c:#8DAA83"><button class="row" type="button" aria-expanded="true"><i>03</i><b>Concepts</b><em>3</em></button><ul class="branch"><li><span class="proj soon"><b>Vernacular housing</b><span>In competition. Shown here once results are announced.</span></span></li><li><button class="proj" data-go="w/makina.html" type="button" data-p="3" data-bg="#121b1d" data-cap="Makina · render"><b>Makina</b><span>Compact housing that stands above the flood.</span></button></li><li><button class="proj" data-go="w/the-third-house.html" type="button" data-p="4" data-bg="#271a08" data-cap="The Third House · render"><b>The Third House</b><span>A rammed-earth and timber house for the suburbs.</span></button></li></ul></li>
 <li class="cat open" style="--c:#7D9BC4"><button class="row" type="button" aria-expanded="true"><i>04</i><b>Publication</b><em>1</em></button><ul class="branch"><li><button class="proj" data-go="w/bernies-dome.html" type="button" data-p="5" data-bg="#0c1526" data-cap="Bernie’s Dome · cover"><b>Bernie’s Dome</b><span>A forthcoming book on an experimental Los Angeles house.</span></button></li></ul></li>
 </ul>
