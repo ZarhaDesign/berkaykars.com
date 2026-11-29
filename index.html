@@ -242,13 +242,13 @@ C.forEach(function(c,j){c.n0=c.n;c.a=j?0:1;c.A=null;c.B=null;c.mix=1;c.want=j?0:
   P[o+4]=1+.13*Math.sin(3*th+c.seed)+.09*Math.sin(4*u+c.seed*2);P[o+5]=1+.13*Math.sin(2*th+1.7+c.seed)+.1*Math.cos(5*u-c.seed)}});
 function size(){var r=cv.getBoundingClientRect(),k=small?1:Math.min(1,1500/r.width);W=Math.max(2,r.width*k|0);H=Math.max(2,r.height*k|0);cv.width=W;cv.height=H;im=ctx.createImageData(W,H);buf=im.data;u32=new Uint32Array(buf.buffer)}
 size();addEventListener('resize',size);
-addEventListener('mousemove',function(v){tx=v.clientX/innerWidth-.5;ty=v.clientY/innerHeight-.5});
+var qx=-9999,qy=-9999,qtx=-9999,qty=-9999,qs=0,qw=0;addEventListener('mousemove',function(v){tx=v.clientX/innerWidth-.5;ty=v.clientY/innerHeight-.5;var r=cv.getBoundingClientRect();qtx=(v.clientX-r.left)/r.width*W;qty=(v.clientY-r.top)/r.height*H;if(qx<-999){qx=qtx;qy=qty}qw=1});document.addEventListener('mouseleave',function(){qw=0});
 function film(k){var s=VID[k];if(!s)return null;var v=vids[k];if(!v){v=vids[k]=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.preload='auto';v.src=s}
  for(var q in vids)if(+q!==k)vids[q].pause();var p=v.play();if(p&&p.catch)p.catch(function(){});return v}
 function load(k){C.forEach(function(c,j){var s=key(k,j);c.want=s?1:0;if(!s)return;var sx=SN[j].getContext('2d');sx.clearRect(0,0,SN[j].width,SN[j].height);sx.drawImage(U[j],0,0);c.pel=SN[j];c.el=j?el(s):imgs[k];sample(j?s:imgs[k],function(d){if(k!==cur)return;c.B=c.A;c.A=d;c.mix=0})})}
 function frame(t){
  var dt=last?Math.min(60,t-last):16;if(last){acc+=t-last;if(++cnt===30){if(acc/30>30)C.forEach(function(c){c.n=Math.max(c.n0*.3|0,c.n*.75|0)});acc=0;cnt=0}}last=t;fr++;
- u32.fill(0xff000000);mx+=(tx-mx)*.03;my+=(ty-my)*.03;e*=.975;
+ u32.fill(0xff000000);mx+=(tx-mx)*.03;my+=(ty-my)*.03;qx+=(qtx-qx)*.14;qy+=(qty-qy)*.14;qs+=(qw-qs)*.05;var qr=Math.min(W,H)*.15,qr2=qr*qr,qon=qs>.02&&!small;e*=.975;
  var m=Math.min(W,H),lit=win.classList.contains('lit')?1.18:1,v=vids[cur],vd=null;
  if(v&&v.readyState>=2&&v.videoWidth){if(fr%2===0||!v._d){var vw=v.videoWidth,vh=v.videoHeight,q=Math.min(vw,vh);try{vx.drawImage(v,(vw-q)/2,(vh-q)/2,q,q,0,0,G,G);v._d=vx.getImageData(0,0,G,G).data}catch(_){}}vd=v._d}
  for(var j=0;j<3;j++){var c=C[j];c.a+=(c.want-c.a)*.035;if(c.a<.01)continue;if(c.mix<1)c.mix=Math.min(1,c.mix+dt/750);
@@ -259,11 +259,12 @@ function frame(t){
   for(var i=0;i<n;i++){var o=i*6,rn=P[o+3],th=P[o]+ang+sp*(rn-.5)*4.2,u=P[o+1],s=Math.sqrt(1-u*u),rr=P[o+2],
     X=s*Math.cos(th),Z=s*Math.sin(th),y1=u*ct-Z*sn,z1=u*sn+Z*ct,w=rr*(1+sp*(P[o+5]-1)*.9)*(P[o+4]+(P[o+5]-P[o+4])*mo),
     x=X*w,y=y1*w,px=cx+x*R|0,py=cy+y*R|0;
+   var qb=1;if(qon){var ex=px-qx,ey=py-qy,e2=ex*ex+ey*ey;if(e2<qr2){var ef=1-e2/qr2;qb=1+ef*3.2*qs;ef=ef*ef*qs*(.5+rn)*.9;px=px+ex*ef|0;py=py+ey*ef|0}}
    if(px<1||py<1||px>=W-1||py>=H-1)continue;
    var gx=((x<-1?-1:x>1?1:x)*.5+.5)*(G-1)|0,gy=((y<-1?-1:y>1?1:y)*.5+.5)*(G-1)|0,k=(gy*G+gx)*4,d=A;
    if(sw&&rn>mm)d=B;
    var lf=px/W,f=(small?1:lf<.3?.16:lf<.52?.16+(lf-.3)*3.82:1)*(.3+.7*(z1*.5+.5))*(rr>1?Math.max(0,1-(rr-1)/.42):1)*(.5+rn*.6)*br*bo*(rr<.86?.6+bell*.4:1),p=(py*W+px)*4,
-    r=d[k]*f,g=d[k+1]*f,b=d[k+2]*f;
+    r=d[k]*f*qb,g=d[k+1]*f*qb,b=d[k+2]*f*qb;
    buf[p]+=r;buf[p+1]+=g;buf[p+2]+=b;
    if(big){buf[p+4]+=r*.7;buf[p+5]+=g*.7;buf[p+6]+=b*.7;p+=W*4;buf[p]+=r*.7;buf[p+1]+=g*.7;buf[p+2]+=b*.7}}}
  ctx.putImageData(im,0,0);
