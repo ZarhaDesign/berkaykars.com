@@ -6,7 +6,7 @@
 <title>Berkay Kars — Designer, researcher, author</title>
 <meta name="description" content="Berkay Kars, Assoc. AIA. Designer, researcher and author in Los Angeles: long-term habitation research, housing concepts, a forthcoming book, and a design practice. Full site coming soon.">
 <link rel="canonical" href="https://berkaykars.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E%3Cpath d='M9 26V15a7 7 0 0 1 14 0v11' fill='none' stroke='%23ECEAE4' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=2"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://berkaykars.com/">
@@ -94,7 +94,6 @@ main>div{text-shadow:0 1px 14px #000,0 0 4px #000}
 
 /* below the fold: numbers, record, about */
 .more{position:relative;z-index:2;margin:0 calc(-1*clamp(18px,9.4vw,190px));padding:clamp(56px,9vh,110px) clamp(18px,9.4vw,190px);background:color-mix(in srgb,var(--bg,#000) 80%,transparent);-webkit-backdrop-filter:blur(26px);backdrop-filter:blur(26px);border-top:1px solid var(--hair);transition:background-color 2.4s ease}
-.sel{margin:0 0 clamp(56px,9vh,110px)}.selg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.selg figure{margin:0}.selg img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:#111}.selg figcaption{display:flex;flex-direction:column;gap:3px;padding:10px 2px 8px;font:400 14px/1.3 Inter,sans-serif}.selg b{font-weight:500;color:var(--ink)}.selg span{color:var(--mute);font-size:12.5px}@media (max-width:900px){.selg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .more h2{margin:0 0 28px;font:400 13px/1 Inter,sans-serif;color:var(--mute)}
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:clamp(56px,9vh,110px) 0;padding:0;list-style:none}
 .nums b{display:block;font:300 clamp(48px,6.4vw,104px)/.95 'Inter Tight',Inter,sans-serif;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
@@ -164,7 +163,6 @@ main>div{text-shadow:0 1px 14px #000,0 0 4px #000}
 </main>
 
 <section class="more" aria-label="About and record">
-<div class="sel"><h2>Selected work</h2><div class="selg"><figure><img src="img/zarha.jpg?v=3" alt="" loading="lazy"><figcaption><b>ZARHA Design</b><span>Built work, since 2017</span></figcaption></figure><figure><img src="img/yuva.jpg?v=3" alt="" loading="lazy"><figcaption><b>Yuva</b><span>Furniture for homes with animals</span></figcaption></figure><figure><img src="img/shield.jpg" alt="" loading="lazy"><figcaption><b>Growing Shield</b><span>Research</span></figcaption></figure><figure><img src="img/vessel.jpg?v=3" alt="" loading="lazy"><figcaption><b>The Symbiotic Vessel</b><span>Research</span></figcaption></figure><figure><img src="img/l3.jpg?v=2" alt="" loading="lazy"><figcaption><b>L3 Station</b><span>Research, with Firehawk</span></figcaption></figure><figure><img src="img/makina.jpg" alt="" loading="lazy"><figcaption><b>Makina</b><span>Concept</span></figcaption></figure><figure><img src="img/thirdhouse.jpg?v=3" alt="" loading="lazy"><figcaption><b>The Third House</b><span>Concept</span></figcaption></figure><figure><img src="img/book.jpg" alt="" loading="lazy"><figcaption><b>Bernie’s Dome</b><span>Book, 2028</span></figcaption></figure></div></div>
 <div class="who">
 <img src="img/portrait.jpg" alt="Berkay Kars, in glasses, smiling and looking to one side" width="720" height="960" loading="lazy">
 <div>
@@ -219,17 +217,18 @@ SAT=[['w/m/growing-shield-poster.jpg','w/m/growing-shield-sim.jpg'],['w/m/symbio
 VID={0:'w/m/growing-shield.mp4',3:'w/m/makina-teaser.mp4',6:'w/m/zarha-design.mp4'},vids={},vc=document.createElement('canvas'),vx,
 small=innerWidth<900,still=matchMedia('(prefers-reduced-motion:reduce)').matches,cur=-1,e=0,W=0,H=0,mx=0,my=0,tx=0,ty=0,store={},im=null,buf=null,u32=null,fr=0,last=0,acc=0,cnt=0;
 vc.width=vc.height=G;vx=vc.getContext('2d',{willReadFrequently:true});
+var AX=small?1:1.34;function crop(w,h){var cw=Math.min(w,h*AX),ch=cw/AX;return[(w-cw)/2,(h-ch)/2,cw,ch]}
 function sample(src,cb){var id=typeof src==='string'?src:src.src;if(store[id]){cb(store[id]);return}if(store[id]===0){setTimeout(function(){sample(src,cb)},150);return}store[id]=0;var el=typeof src==='string'?new Image():src;
- function done(){try{var c=document.createElement('canvas');c.width=c.height=G;var x=c.getContext('2d'),w=el.naturalWidth,h=el.naturalHeight,m=Math.min(w,h);
-  x.drawImage(el,(w-m)/2,(h-m)/2,m,m,0,0,G,G);store[id]=x.getImageData(0,0,G,G).data;cb(store[id])}catch(_){store[id]=undefined}}
+ function done(){try{var c=document.createElement('canvas');c.width=c.height=G;var x=c.getContext('2d'),w=el.naturalWidth,h=el.naturalHeight,q=crop(w,h);
+  x.drawImage(el,q[0],q[1],q[2],q[3],0,0,G,G);store[id]=x.getImageData(0,0,G,G).data;cb(store[id])}catch(_){store[id]=undefined}}
  if(typeof src==='string'){el.onload=done;el.src=src}else if(el.complete&&el.naturalWidth)done();else el.addEventListener('load',done)}
 var K=[].slice.call(win.querySelectorAll('.core')),KX=K.map(function(k){return k.getContext('2d')}),MK=K.map(function(k){var m=document.createElement('canvas');m.width=m.height=k.width;return m}),MX=MK.map(function(m){return m.getContext('2d')}),els={},U=K.map(function(k){var m=document.createElement('canvas');m.width=m.height=k.width;return m}),UX=U.map(function(m){return m.getContext('2d')}),SN=K.map(function(k){var m=document.createElement('canvas');m.width=m.height=k.width;return m});
 function el(s){return els[s]||(els[s]=(function(){var i=new Image();i.src=s;return i})())}
-function put(x,S,e){if(!e)return;var w=e.videoWidth||e.naturalWidth||e.width,h=e.videoHeight||e.naturalHeight||e.height;if(!w)return;var q=Math.min(w,h);try{x.drawImage(e,(w-q)/2,(h-q)/2,q,q,0,0,S,S)}catch(_){}}
+function put(x,S,e){if(!e)return;var w=e.videoWidth||e.naturalWidth||e.width,h=e.videoHeight||e.naturalHeight||e.height;if(!w)return;var q=crop(w,h);try{x.drawImage(e,q[0],q[1],q[2],q[3],0,0,S,S)}catch(_){}}
 function core(j,cx,cy,R,t,src){var c=C[j],k=K[j],x=KX[j],S=k.width,m=MX[j],sc=cv.clientWidth/W,st=k.style,d=(R*2*sc)+'px';
- st.left=(cx*sc)+'px';st.top=(cy*sc)+'px';st.width=d;st.height=d;var mq=c.mix,op=mq>=1?1:mq<.3?1-mq/.3:mq>.7?(mq-.7)/.3:0;st.opacity=.7*c.a*op*op*(3-2*op);
+ st.left=(cx*sc)+'px';st.top=(cy*sc)+'px';st.width=(R*2*sc*AX)+'px';st.height=d;var mq=c.mix,op=mq>=1?1:mq<.3?1-mq/.3:mq>.7?(mq-.7)/.3:0;st.opacity=.7*c.a*op*op*(3-2*op);
  m.globalCompositeOperation='source-over';m.clearRect(0,0,S,S);m.globalCompositeOperation='lighter';
- for(var q=0;q<3;q++){var an=t*.00016*(q+1)*.7+c.seed+q*2.1,gx=S*(.5+Math.cos(an)*.1),gy=S*(.5+Math.sin(an*1.3)*.1),gr=S*(.37+.035*Math.sin(t*.00018+q*1.7+c.seed)),g=m.createRadialGradient(gx,gy,0,gx,gy,gr);
+ for(var q=0;q<3;q++){var an=t*.00016*(q+1)*.7+c.seed+q*2.1,gx=S*(.5+Math.cos(an)*.13),gy=S*(.5+Math.sin(an*1.3)*.1),gr=S*(.37+.035*Math.sin(t*.00018+q*1.7+c.seed)),g=m.createRadialGradient(gx,gy,0,gx,gy,gr);
   g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.5,'rgba(255,255,255,.9)');g.addColorStop(1,'rgba(255,255,255,0)');m.fillStyle=g;m.fillRect(0,0,S,S)}
  var ux=UX[j],k2=c.mix,ea=k2*k2*(3-2*k2);ux.clearRect(0,0,S,S);ux.globalAlpha=1;put(ux,S,k2<.5?c.pel:c.el);if(src&&c.vf>0){ux.globalAlpha=c.vf*c.vf*(3-2*c.vf);put(ux,S,src)}ux.globalAlpha=1;
  x.globalCompositeOperation='source-over';x.clearRect(0,0,S,S);x.drawImage(U[j],0,0);x.globalCompositeOperation='destination-in';x.drawImage(MK[j],0,0)}
@@ -248,9 +247,9 @@ function film(k){var s=VID[k];if(!s)return null;var v=vids[k];if(!v){v=vids[k]=d
 function load(k){C.forEach(function(c,j){var s=key(k,j);c.want=s?1:0;if(!s)return;var sx=SN[j].getContext('2d');sx.clearRect(0,0,SN[j].width,SN[j].height);sx.drawImage(U[j],0,0);c.pel=SN[j];c.el=j?el(s):imgs[k];sample(j?s:imgs[k],function(d){if(k!==cur)return;c.B=c.A;c.A=d;c.mix=0})})}
 function frame(t){
  var dt=last?Math.min(60,t-last):16;if(last){acc+=t-last;if(++cnt===30){if(acc/30>30)C.forEach(function(c){c.n=Math.max(c.n0*.3|0,c.n*.75|0)});acc=0;cnt=0}}last=t;fr++;
- u32.fill(0xff000000);mx+=(tx-mx)*.03;my+=(ty-my)*.03;qx+=(qtx-qx)*.14;qy+=(qty-qy)*.14;qs+=(qw-qs)*.05;var qr=Math.min(W,H)*.15,qr2=qr*qr,qon=qs>.02&&!small;e*=.975;
+ u32.fill(0xff000000);mx+=(tx-mx)*.03;my+=(ty-my)*.03;qx+=(qtx-qx)*.14;qy+=(qty-qy)*.14;qs+=(qw-qs)*.05;var qr=Math.min(W,H)*.12,qr2=qr*qr,qon=qs>.02&&!small;e*=.975;
  var m=Math.min(W,H),lit=win.classList.contains('lit')?1.18:1,v=vids[cur],vd=null;
- if(v&&v.readyState>=2&&v.videoWidth){if(fr%2===0||!v._d){var vw=v.videoWidth,vh=v.videoHeight,q=Math.min(vw,vh);try{vx.drawImage(v,(vw-q)/2,(vh-q)/2,q,q,0,0,G,G);v._d=vx.getImageData(0,0,G,G).data}catch(_){}}vd=v._d}
+ if(v&&v.readyState>=2&&v.videoWidth){if(fr%2===0||!v._d){var vw=v.videoWidth,vh=v.videoHeight,q=crop(vw,vh);try{vx.drawImage(v,q[0],q[1],q[2],q[3],0,0,G,G);v._d=vx.getImageData(0,0,G,G).data}catch(_){}}vd=v._d}
  for(var j=0;j<3;j++){var c=C[j];c.a+=(c.want-c.a)*.035;if(c.a<.01)continue;if(c.mix<1)c.mix=Math.min(1,c.mix+dt/750);
   var cx=(c.x+Math.sin(t*.00008+c.seed)*.012-mx*.02)*W,cy=(c.y+Math.cos(t*.00009+c.seed)*.014-my*.02)*H,R=m*c.R,P=c.P,A=(j===0&&vd&&c.vf>.6)?vd:c.A,B=c.B,
    ang=t*.00007+c.seed-mx*.5,ct=Math.cos(.32+my*.3),sn=Math.sin(.32+my*.3),mo=.5+.5*Math.sin(t*.00016+c.seed),br=c.a*lit,big=j===0&&!small,n=c.n;
@@ -258,8 +257,8 @@ function frame(t){
   var sw=c.mix<1&&B,mm=c.mix,bell=sw?Math.sin(3.1416*mm):0,bo=1+bell*2.4,sp=bell*bell;
   for(var i=0;i<n;i++){var o=i*6,rn=P[o+3],th=P[o]+ang+sp*(rn-.5)*4.2,u=P[o+1],s=Math.sqrt(1-u*u),rr=P[o+2],
     X=s*Math.cos(th),Z=s*Math.sin(th),y1=u*ct-Z*sn,z1=u*sn+Z*ct,w=rr*(1+sp*(P[o+5]-1)*.9)*(P[o+4]+(P[o+5]-P[o+4])*mo),
-    x=X*w,y=y1*w,px=cx+x*R|0,py=cy+y*R|0;
-   var qb=1;if(qon){var ex=px-qx,ey=py-qy,e2=ex*ex+ey*ey;if(e2<qr2){var ef=1-e2/qr2;qb=1+ef*3.2*qs;ef=ef*ef*qs*(.5+rn)*.9;px=px+ex*ef|0;py=py+ey*ef|0}}
+    x=X*w,y=y1*w,px=cx+x*R*AX|0,py=cy+y*R|0;
+   var qb=1;if(qon){var ex=px-qx,ey=py-qy,e2=ex*ex+ey*ey;if(e2<qr2){var ef=1-e2/qr2;qb=1+ef*1.5*qs;ef=ef*ef*qs*(.5+rn)*.5;px=px+ex*ef|0;py=py+ey*ef|0}}
    if(px<1||py<1||px>=W-1||py>=H-1)continue;
    var gx=((x<-1?-1:x>1?1:x)*.5+.5)*(G-1)|0,gy=((y<-1?-1:y>1?1:y)*.5+.5)*(G-1)|0,k=(gy*G+gx)*4,d=A;
    if(sw&&rn>mm)d=B;
