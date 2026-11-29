@@ -248,7 +248,7 @@ function film(k){var s=VID[k];if(!s)return null;var v=vids[k];if(!v){v=vids[k]=d
 function load(k){C.forEach(function(c,j){var s=key(k,j);c.want=s?1:0;if(!s)return;var sx=SN[j].getContext('2d');sx.clearRect(0,0,SN[j].width,SN[j].height);sx.drawImage(U[j],0,0);c.pel=SN[j];c.el=j?el(s):imgs[k];sample(j?s:imgs[k],function(d){if(k!==cur)return;c.B=c.A;c.A=d;c.mix=0})})}
 function frame(t){
  var dt=last?Math.min(60,t-last):16;if(last){acc+=t-last;if(++cnt===30){if(acc/30>30)C.forEach(function(c){c.n=Math.max(c.n0*.3|0,c.n*.75|0)});acc=0;cnt=0}}last=t;fr++;
- u32.fill(0xff000000);mx+=(tx-mx)*.03;my+=(ty-my)*.03;qx+=(qtx-qx)*.14;qy+=(qty-qy)*.14;qs+=(qw-qs)*.05;var qr=Math.min(W,H)*.12,qr2=qr*qr,qon=qs>.02&&!small;e*=.975;
+ u32.fill(0xff000000);mx+=(tx-mx)*.03;my+=(ty-my)*.03;qx+=(qtx-qx)*.14;qy+=(qty-qy)*.14;qs+=(qw-qs)*.05;var qr=Math.min(W,H)*.1,qr2=qr*qr,qon=qs>.02&&!small;e*=.975;
  var m=Math.min(W,H),lit=win.classList.contains('lit')?1.18:1,v=vids[cur],vd=null;
  if(v&&v.readyState>=2&&v.videoWidth){if(fr%2===0||!v._d){var vw=v.videoWidth,vh=v.videoHeight,q=crop(vw,vh);try{vx.drawImage(v,q[0],q[1],q[2],q[3],0,0,G,G);v._d=vx.getImageData(0,0,G,G).data}catch(_){}}vd=v._d}
  for(var j=0;j<3;j++){var c=C[j];c.a+=(c.want-c.a)*.035;if(c.a<.01)continue;if(c.mix<1)c.mix=Math.min(1,c.mix+dt/750);
@@ -259,7 +259,7 @@ function frame(t){
   for(var i=0;i<n;i++){var o=i*6,rn=P[o+3],th=P[o]+ang+sp*(rn-.5)*4.2,u=P[o+1],s=Math.sqrt(1-u*u),rr=P[o+2],
     X=s*Math.cos(th),Z=s*Math.sin(th),y1=u*ct-Z*sn,z1=u*sn+Z*ct,w=rr*(1+sp*(P[o+5]-1)*.9)*(P[o+4]+(P[o+5]-P[o+4])*mo),
     x=X*w,y=y1*w,px=cx+x*R*AX|0,py=cy+y*R|0;
-   var qb=1;if(qon){var ex=px-qx,ey=py-qy,e2=ex*ex+ey*ey;if(e2<qr2){var ef=1-e2/qr2;qb=1+ef*1.5*qs;ef=ef*ef*qs*(.5+rn)*.5;px=px+ex*ef|0;py=py+ey*ef|0}}
+   var qb=1;if(qon){var ex=px-qx,ey=py-qy,e2=ex*ex+ey*ey;if(e2<qr2){var ef=1-e2/qr2;qb=1+ef*.7*qs;ef=ef*ef*qs*(.5+rn)*.28;px=px+ex*ef|0;py=py+ey*ef|0}}
    if(px<1||py<1||px>=W-1||py>=H-1)continue;
    var gx=((x<-1?-1:x>1?1:x)*.5+.5)*(G-1)|0,gy=((y<-1?-1:y>1?1:y)*.5+.5)*(G-1)|0,k=(gy*G+gx)*4,d=A;
    if(sw&&rn>mm)d=B;
