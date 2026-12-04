@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
-<title>Yuva · Berkay Kars</title><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=8">
+<title>Yuva · Berkay Kars</title><meta property="og:title" content="Yuva · Berkay Kars"><meta property="og:type" content="article"><meta property="og:image" content="https://berkaykars.com/img/yuva.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=8">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>:root{--c:#D98A5F;--b:#28130f}
 *{box-sizing:border-box}
@@ -59,6 +59,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .pv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s}
 .pv .no{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:var(--mute);font-size:16px}
 .pv h3{margin:16px 0 4px;font:300 clamp(26px,3vw,38px)/1.1 Jost,sans-serif}.pv p{margin:0;color:var(--soft);font-size:16px}
+#dim{display:none;width:100%;max-width:340px;height:auto;margin-top:14px}
 .pv .fam{color:var(--c);font-size:15px;margin-bottom:2px}
 #list{margin:14px 0 0;padding:0;list-style:none;border-top:1px solid var(--hair)}
 #list li{border-bottom:1px solid var(--hair)}
@@ -87,7 +88,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 <section class="w sec rv" aria-labelledby="ch"><h2 id="ch">The whole <b>range</b></h2>
 <p class="t">Pick a family, then run down the list. Pieces with a dot have been photographed.</p>
 <div class="chips" id="fams" role="group" aria-label="Family" style="margin-top:8px"></div>
-<div class="ex"><div class="pv" aria-live="polite"><div class="im"><img id="pim" alt="" hidden><div class="no" id="pno"></div></div><div><p class="fam" id="pf"></p><h3 id="pn"></h3><p id="pi"></p></div></div>
+<div class="ex"><div class="pv" aria-live="polite"><div class="im"><img id="pim" alt="" hidden><div class="no" id="pno"></div></div><div><p class="fam" id="pf"></p><h3 id="pn"></h3><p id="pi"></p><svg id="dim" viewBox="0 0 340 170" role="img" aria-label="The piece drawn to scale beside a cat"></svg></div></div>
 <div><ul id="list"></ul><p id="cnt"></p></div></div>
 </section>
 
@@ -101,7 +102,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 <script>(function(){var b=document.getElementById("bar");function f(){b.classList.toggle("stuck",scrollY>24)}addEventListener("scroll",f,{passive:true});f();
 var lb=document.getElementById("lb"),li=lb.firstChild;document.querySelectorAll(".g figure").forEach(function(x){x.addEventListener("click",function(){var s=x.querySelector("img");li.src=s.getAttribute("data-full")||s.src;li.alt=s.alt;lb.classList.add("on")})});
 lb.addEventListener("click",function(){lb.classList.remove("on")});
-addEventListener("keydown",function(e){if(e.target.matches("input,textarea,select"))return;if(e.key==="Escape")lb.classList.remove("on")});
+addEventListener("keydown",function(e){if(e.target.matches("input,textarea,select"))return;if(e.key==="Escape")lb.classList.remove("on");if(e.target.closest&&e.target.closest("button,[role=button],a,video,iframe,.pano,.strip"))return;var f=document.querySelectorAll(".foot a");if(e.key==="ArrowLeft"&&!e.metaKey&&!e.altKey)location.href=f[0].href;if(e.key==="ArrowRight"&&!e.metaKey&&!e.altKey)location.href=f[1].href});
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});document.querySelectorAll(".rv").forEach(function(x){io.observe(x)})}else{document.querySelectorAll(".rv").forEach(function(x){x.classList.add("in")})}
 })();</script>
 <script>
@@ -112,6 +113,12 @@ var FN={Litter:"Litter",Climb:"Climbing",Feed:"Feeding",Dog:"Dog beds and dens",
 var fams=["All"];D.forEach(function(d){if(fams.indexOf(d[1])<0)fams.push(d[1])});
 var fb=document.getElementById("fams"),ul=document.getElementById("list"),cnt=document.getElementById("cnt"),pim=document.getElementById("pim"),pno=document.getElementById("pno"),pf=document.getElementById("pf"),pn=document.getElementById("pn"),pi=document.getElementById("pi"),rows=[],cur="All";
 function show(d,b){rows.forEach(function(r){r.setAttribute("aria-pressed",r===b)});pf.textContent=FN[d[1]];pn.textContent=d[2];pi.textContent=d[3].split(" · ").slice(1).join(" · ");
+ var dm=document.getElementById("dim"),mm=d[3].match(/(\d+)\s*×\s*(\d+)\s*×\s*(\d+)\s*mm/),rd=d[3].match(/Ø(\d+)\s*×\s*(\d+)\s*mm/),Wm=mm?+mm[1]:rd?+rd[1]:0,Hm=mm?+mm[3]:rd?+rd[2]:0;
+ if(Wm&&Hm&&innerWidth>820){var k=Math.min(.1,215/Wm,120/Hm),w=Wm*k,h=Hm*k,gy=140,x0=20,cx=x0+w+34,cl=460*k,ch=250*k;
+  dm.innerHTML='<path d="M0 '+gy+'H340" stroke="#F1ECE3" stroke-opacity=".25"/><rect x="'+x0+'" y="'+(gy-h)+'" width="'+w+'" height="'+h+'" fill="rgba(217,138,95,.16)" stroke="#D98A5F" stroke-width="1.4"/>'
+  +'<text x="'+(x0+w/2)+'" y="'+(gy+17)+'" text-anchor="middle" fill="#F1ECE3" opacity=".7" font-size="12" font-family="Jost,sans-serif">'+Wm+' mm</text><text x="'+(x0+w+6)+'" y="'+(gy-h+11)+'" fill="#F1ECE3" opacity=".7" font-size="12" font-family="Jost,sans-serif">'+Hm+'</text>'
+  +'<g fill="#F1ECE3" opacity=".8"><ellipse cx="'+(cx+cl*.42)+'" cy="'+(gy-ch*.36)+'" rx="'+(cl*.42)+'" ry="'+(ch*.36)+'"/><circle cx="'+(cx+cl*.86)+'" cy="'+(gy-ch*.74)+'" r="'+(ch*.24)+'"/><path d="M'+(cx+cl*.74)+' '+(gy-ch*.9)+'l'+(ch*.06)+' '+(-ch*.2)+'l'+(ch*.12)+' '+(ch*.14)+'zM'+(cx+cl*.9)+' '+(gy-ch*.94)+'l'+(ch*.1)+' '+(-ch*.18)+'l'+(ch*.08)+' '+(ch*.2)+'z"/></g>'
+  +'<text x="'+(cx+cl*.45)+'" y="'+(gy+17)+'" text-anchor="middle" fill="#F1ECE3" opacity=".5" font-size="12" font-family="Jost,sans-serif">a cat, to scale</text>';dm.style.display="block"}else dm.style.display="none";
  if(d[4]){pim.style.opacity=0;pim.onload=function(){pim.style.opacity=1};pim.src="m/yv-"+d[4]+".jpg";pim.alt=d[2];pim.hidden=false;pno.hidden=true}else{pim.hidden=true;pno.hidden=false;pno.textContent="Modelled and dimensioned. Not yet photographed."}}
 function list(){ul.innerHTML="";rows=[];var n=0,first;D.forEach(function(d){if(cur!=="All"&&d[1]!==cur)return;n++;var li=document.createElement("li"),b=document.createElement("button");b.type="button";b.innerHTML="<span"+(d[4]?' class="ph"':"")+">"+d[2]+"</span><small>"+FN[d[1]]+"</small>";
   b.addEventListener("click",function(){show(d,b)});b.addEventListener("mouseenter",function(){if(matchMedia("(hover:hover)").matches)show(d,b)});li.appendChild(b);ul.appendChild(li);rows.push(b);if(!first&&d[4])first=[d,b]});

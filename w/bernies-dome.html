@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
-<title>Bernie’s Dome · Berkay Kars</title><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=8">
+<title>Bernie’s Dome · Berkay Kars</title><meta property="og:title" content="Bernie’s Dome · Berkay Kars"><meta property="og:type" content="article"><meta property="og:image" content="https://berkaykars.com/img/book.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=8">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>:root{--c:#7D9BC4;--b:#0c1526}
 *{box-sizing:border-box}
@@ -104,7 +104,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 <script>(function(){var b=document.getElementById("bar");function f(){b.classList.toggle("stuck",scrollY>24)}addEventListener("scroll",f,{passive:true});f();
 var lb=document.getElementById("lb"),li=lb.firstChild;document.querySelectorAll(".g figure").forEach(function(x){x.addEventListener("click",function(){var s=x.querySelector("img");li.src=s.getAttribute("data-full")||s.src;li.alt=s.alt;lb.classList.add("on")})});
 lb.addEventListener("click",function(){lb.classList.remove("on")});
-addEventListener("keydown",function(e){if(e.target.matches("input,textarea,select"))return;if(e.key==="Escape")lb.classList.remove("on")});
+addEventListener("keydown",function(e){if(e.target.matches("input,textarea,select"))return;if(e.key==="Escape")lb.classList.remove("on");if(e.target.closest&&e.target.closest("button,[role=button],a,video,iframe,.pano,.strip"))return;var f=document.querySelectorAll(".foot a");if(e.key==="ArrowLeft"&&!e.metaKey&&!e.altKey)location.href=f[0].href;if(e.key==="ArrowRight"&&!e.metaKey&&!e.altKey)location.href=f[1].href});
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});document.querySelectorAll(".rv").forEach(function(x){io.observe(x)})}else{document.querySelectorAll(".rv").forEach(function(x){x.classList.add("in")})}
 })();</script>
 <script>
