@@ -70,7 +70,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .press a{display:block;padding:22px 20px 24px;border:1px solid var(--hair);border-radius:12px;transition:border-color .3s,background-color .3s}
 .press a:hover{border-color:var(--c);background:color-mix(in srgb,var(--c) 8%,transparent)}
 .press b{display:block;font:400 24px/1.1 Jost,sans-serif;margin-bottom:10px}.press span{display:block;color:var(--soft);font-size:15.5px}.press small{display:block;margin-top:12px;color:var(--mute);font-size:14px}
-.reel{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:28px clamp(28px,6vw,90px);align-items:center}
+.fnd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(28px,6vw,90px);align-items:center}.fnd figure{margin:0}.fnd img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:12px}.onsite{margin:34px 0 0;display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:20px;align-items:end}.onsite img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:60% 30%;border-radius:12px}.onsite figcaption{color:var(--mute);font-size:15px;padding-bottom:6px}@media (max-width:820px){.fnd,.onsite{grid-template-columns:1fr}}.reel{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:28px clamp(28px,6vw,90px);align-items:center}
 .reel video{display:block;width:100%;aspect-ratio:4/5;border-radius:12px;background:#000}
 @media (max-width:820px){.flow{grid-template-columns:repeat(3,1fr)}.flow::before{display:none}.flow button{border-bottom:1px solid var(--hair);padding:12px 8px 12px 0}.work{grid-template-columns:1fr 1fr;gap:22px 12px}.press{grid-template-columns:1fr}.reel{grid-template-columns:1fr}}
 </style></head><body>
@@ -86,6 +86,11 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 <dl class="f"><div><dt>Role</dt><dd>Co-founder, design</dd></div><div><dt>Co-founder</dt><dd>Özlem Kulaç</dd></div><div><dt>Founded</dt><dd>2017</dd></div><div><dt>Offices</dt><dd>Los Angeles, Istanbul</dd></div><div><dt>Site</dt><dd><a href="https://zarhadesign.com" rel="noopener" style="border-bottom:1px solid var(--hair)">zarhadesign.com ↗</a></dd></div></dl>
 </div></section>
 
+<section class="w sec rv"><div class="fnd">
+<figure><img src="m/zarha-founders.jpg" alt="Berkay Kars and Özlem Kulaç laughing together in front of the Hollywood sign" loading="lazy"></figure>
+<div><h2>Two founders, <b>two cities</b></h2><p class="t">Özlem Kulaç founded the studio in Istanbul. Berkay Kars runs design from Los Angeles. They are mother and son, and the studio works across both cities.</p></div>
+</div></section>
+
 <section class="w sec rv" aria-labelledby="dh"><h2 id="dh">Seventy-three <b>projects</b></h2>
 <p class="t">One dot each. Sort them three ways.</p>
 <div class="chips" role="group" aria-label="Sort projects" style="margin-top:8px"><button class="chip" type="button" data-v="0" aria-pressed="true">By sector</button><button class="chip" type="button" data-v="1" aria-pressed="false">By country</button><button class="chip" type="button" data-v="2" aria-pressed="false">By service</button></div>
@@ -95,6 +100,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 <section class="w sec rv" aria-labelledby="fh"><h2 id="fh">From site scan to <b>site walk</b></h2>
 <p class="t">One workflow, six steps. The same model carries a project from the first survey to the last revision on site.</p>
 <div class="flow" id="flow"></div><p id="ft" aria-live="polite"></p>
+<figure class="onsite"><img src="m/zarha-drafting.jpg" alt="Berkay Kars bent over a floor plan, marking it up by hand in an empty room with leaded windows" loading="lazy"><figcaption>Marking up plans on site. Windsor Square, Los Angeles.</figcaption></figure>
 </section>
 
 <section class="w sec rv" aria-labelledby="wh"><h2 id="wh">Selected <b>work</b></h2>
