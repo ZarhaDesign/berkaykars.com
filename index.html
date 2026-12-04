@@ -272,12 +272,13 @@ function show(b){var n=+b.dataset.p;[].forEach.call(projs,function(p){p.classLis
  b.addEventListener('focus',function(){show(b)});b.addEventListener('click',function(){show(b)});
  b.addEventListener('mousemove',function(e){var q=b.getBoundingClientRect();b.style.setProperty('--mx',(e.clientX-q.left)+'px');b.style.setProperty('--my',(e.clientY-q.top)+'px')})});
 addEventListener('mousemove',function(e){win.style.setProperty('--px',((e.clientX/innerWidth-.5)*26)+'px');win.style.setProperty('--py',((e.clientY/innerHeight-.5)*26)+'px')});
-[].forEach.call(projs,function(b){var c=0,t;b.addEventListener('click',function(){c++;clearTimeout(t);t=setTimeout(function(){c=0},2500);if(c>=5&&b.dataset.go)location.href=b.dataset.go})});
+[].forEach.call(projs,function(b){var c=0,t;b.addEventListener('click',function(){c++;clearTimeout(t);t=setTimeout(function(){c=0},2500);if(c>=5&&b.dataset.go){ev('open/'+b.dataset.go.replace(/^w\/|\.html$/g,''));var g=b.dataset.go;setTimeout(function(){location.href=g},180)}});var lt;function look(){clearTimeout(lt);if(!b.dataset.go)return;lt=setTimeout(function(){ev('look/'+b.dataset.go.replace(/^w\/|\.html$/g,''))},2500)}b.addEventListener('mouseenter',look);b.addEventListener('mouseleave',function(){clearTimeout(lt)})});function ev(n){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:n,title:n,event:true})}catch(_){}}
 show(projs[0]);
 })();
 </script>
 
 <script>(function(){var b=document.getElementById("bar");function f(){b.classList.toggle("stuck",scrollY>30)}addEventListener("scroll",f,{passive:true});f()})();</script>
 <script>(function(){var w=document.getElementById("tl2");if(!w)return;var im=document.getElementById("tlimg"),tx=document.getElementById("tlt"),ds=w.querySelectorAll(".td");function show(b){ds.forEach(function(x){x.classList.toggle("on",x===b)});tx.innerHTML=b.querySelector(".tdx").innerHTML;var s=b.getAttribute("data-img");if(s){im.src=s;im.hidden=false}else{im.hidden=true}}ds.forEach(function(b){b.addEventListener("mouseenter",function(){show(b)});b.addEventListener("focus",function(){show(b)});b.addEventListener("click",function(){show(b)})});show(w.querySelector(".td.on")||ds[0])})();</script>
+<script data-goatcounter="https://berkaykars.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
