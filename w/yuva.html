@@ -1,43 +1,127 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
-<title>Yuva — Berkay Kars</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<style>:root{--c:#C9A15A;--b:#28130f}*{box-sizing:border-box}html{background:var(--b);scroll-behavior:smooth}body{margin:0;background:var(--b);color:#F1EFE9;font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}
+<title>Yuva · Berkay Kars</title><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c:#D98A5F;--b:#28130f}
+*{box-sizing:border-box}
+html{background:var(--b);scroll-behavior:smooth}
+body{margin:0;background:var(--b);color:var(--ink);font:400 17px/1.6 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+:root{--ink:#F1ECE3;--soft:rgba(241,236,227,.74);--mute:rgba(241,236,227,.5);--hair:rgba(241,236,227,.15);--pad:clamp(18px,5vw,72px)}
+a{color:inherit;text-decoration:none}img,video,canvas,svg{max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px solid var(--c);outline-offset:3px}
-.bar{position:fixed;z-index:5;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(18px,4vw,40px);font-size:14px;background:linear-gradient(#000a,#0000)}
-.bar a:hover{color:var(--c)}.bar span{color:#B9B6AE;font-size:12px}
-.hero{position:relative;height:min(92vh,900px);min-height:480px;overflow:hidden;background:#0B0B0A}
-.hero video,.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--b) 0,color-mix(in srgb,var(--b) 55%,transparent) 28%,transparent 60%)}
-.hero div{position:absolute;z-index:1;left:0;right:0;bottom:0;max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px) 44px}
-.k{margin:0 0 12px;font-size:13px;color:var(--c)}
-h1{margin:0;font:300 clamp(44px,8vw,120px)/.95 'Inter Tight',Inter,sans-serif;letter-spacing:-.045em}
-.w{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
-.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px clamp(40px,7vw,110px);padding-top:64px;padding-bottom:88px}
-.l{margin:0 0 24px;font:300 clamp(24px,2.8vw,38px)/1.2 'Inter Tight',Inter,sans-serif;letter-spacing:-.02em}
-.intro p{margin:0 0 16px;max-width:620px;font-size:17px;color:#C4C1B9}
-dl{margin:0;border-top:1px solid #ffffff1f}dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid #ffffff1f;font-size:14px}dt{color:#8F8C85}dd{margin:0}
-h2{margin:0 0 20px;font:400 13px/1 Inter,sans-serif;color:#8F8C85}
-.teaser{margin:0 0 72px}.slot{display:flex;align-items:center;gap:12px;padding:18px 20px;border:1px solid #ffffff1f;border-radius:10px;color:#8F8C85;font-size:14px}.slot::before{content:"";width:0;height:0;border-left:9px solid var(--c);border-top:6px solid transparent;border-bottom:6px solid transparent}
-.teaser video{display:block;width:100%;border-radius:10px;background:#111}.teaser.tall video{max-width:460px;aspect-ratio:4/5;height:auto;object-fit:contain}
-.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding-bottom:96px}
-.g figure{margin:0;position:relative;overflow:hidden;border-radius:10px;background:#111;cursor:zoom-in}.g figure:nth-child(3n+1){grid-column:1/-1}
-.g img{display:block;width:100%;height:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.g figure:nth-child(3n+1) img{aspect-ratio:16/8}
-.g figure:hover img{transform:scale(1.03)}
+.bar{position:fixed;z-index:20;left:0;right:0;top:0;background-image:linear-gradient(rgba(0,0,0,.5),transparent);text-shadow:0 1px 10px rgba(0,0,0,.6);display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px var(--pad);font-size:15px;transition:background-color .4s,border-color .4s;border-bottom:1px solid transparent}
+.bar.stuck{background-image:none;text-shadow:none;background-color:color-mix(in srgb,var(--b) 78%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom-color:var(--hair)}
+.brand{display:inline-flex;align-items:center;gap:11px;font-weight:500}.mk{height:21px;width:auto;display:block}
+.bar nav{display:flex;gap:clamp(14px,2.4vw,30px);color:var(--soft)}.bar nav a{padding:8px 0}.bar nav a:hover{color:var(--ink)}
+.w{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.kick{margin:0 0 14px;font-size:15px;color:var(--c)}
+h1{margin:0;font:300 clamp(46px,9vw,136px)/.92 Jost,sans-serif;letter-spacing:-.03em}h1 b{font-weight:600}
+h2{margin:0 0 18px;font:300 clamp(30px,4.2vw,58px)/1.02 Jost,sans-serif;letter-spacing:-.02em}h2 b{font-weight:600}
+h3{margin:0 0 8px;font:500 19px/1.3 Jost,sans-serif}
+.lead{margin:0 0 22px;font:300 clamp(22px,2.5vw,34px)/1.25 Jost,sans-serif;letter-spacing:-.01em}
+p{margin:0 0 16px}.t{color:var(--soft);max-width:640px}.sm{font-size:14.5px;color:var(--mute)}
+.sec{padding-top:clamp(64px,10vw,130px)}
+.two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px clamp(36px,7vw,110px);align-items:start}
+dl.f{margin:0;border-top:1px solid var(--hair)}dl.f div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--hair);font-size:15.5px}dl.f dt{color:var(--mute)}dl.f dd{margin:0}
+.chip{padding:9px 16px;border:1px solid var(--hair);border-radius:999px;background:none;font-size:15px;color:var(--soft);transition:background-color .25s,color .25s,border-color .25s}
+.chip:hover{color:var(--ink);border-color:var(--mute)}.chip[aria-pressed=true],.chip.on{background:var(--ink);color:var(--b);border-color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:none;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:var(--hair)}
+input[type=range]::-moz-range-track{height:2px;background:var(--hair)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-10px;border-radius:50%;background:var(--c);border:0}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--c);border:0}
+.film{position:relative;border-radius:12px;overflow:hidden;background:#000}.film video{display:block;width:100%}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.g figure{margin:0;position:relative;overflow:hidden;border-radius:10px;background:#111;cursor:zoom-in}.g .wide{grid-column:1/-1}
+.g img{display:block;width:100%;height:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.g figure:hover img{transform:scale(1.03)}
 .g .d{background:#F4F2EC}.g .d img{object-fit:contain}.g .d figcaption{background:none;color:#333}
-.g figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;font-size:13px;background:linear-gradient(0deg,#000b,#0000)}
-.next{position:relative;display:block;height:min(60vh,520px);overflow:hidden;background:#0B0B0A}
-.next img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;transition:opacity .5s,transform 1.2s cubic-bezier(.2,.7,.2,1)}.next:hover img{opacity:.8;transform:scale(1.03)}
-.next div{position:absolute;left:0;right:0;bottom:0;max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px) 40px}
-.next small{display:block;margin-bottom:8px;font-size:13px;color:#C4C1B9}.next b{font:300 clamp(36px,6vw,84px)/1 'Inter Tight',Inter,sans-serif;letter-spacing:-.04em}
-.lb{position:fixed;inset:0;z-index:9;display:none;align-items:center;justify-content:center;padding:3vmin;background:#000e;cursor:zoom-out}.lb.on{display:flex}.lb img{max-width:100%;max-height:100%;border-radius:6px}
-@media (max-width:820px){.intro{grid-template-columns:1fr;padding-top:40px;padding-bottom:56px}.g{grid-template-columns:1fr}.g img,.g figure:nth-child(3n+1) img{aspect-ratio:3/2}.bar span{display:none}}</style></head><body>
-<nav class="bar"><a href="../">← Berkay Kars</a><span>Preview · not yet public</span><a href="growing-shield.html">Next: Growing Shield →</a></nav>
-<header class="hero"><img src="m/yuva-1.jpg" alt=""><div><p class="k">Professional</p><h1>Yuva</h1></div></header>
-<main class="w">
-<section class="intro"><div><p class="l">Walnut furniture for homes with animals in them.</p><p>44 pieces in nine families, from a sideboard with a dog den inside to a sofa-arm scratcher that never touches the floor. Each one takes a hard part of living with an animal, the litter box, the food, the scratching, the bed, and turns it into furniture you would keep anyway.</p><p>Drawn in Los Angeles, made with workshops in Türkiye.</p></div><dl><div><dt>Role</dt><dd>Co-founder, design and 3D models</dd></div><div><dt>Co-founder</dt><dd>Özlem Kulaç</dd></div><div><dt>Range</dt><dd>44 pieces, nine families</dd></div><div><dt>Status</dt><dd>In development</dd></div></dl></section>
-<section class="teaser" id="teaser"><h2>Teaser</h2><div class="slot">Teaser film coming soon</div></section>
-<section><h2>Images</h2><div class="g"><figure><img src="m/yuva-2.jpg" alt="Yuva: Tunnel side table" loading="lazy"><figcaption>Tunnel side table</figcaption></figure><figure><img src="m/yuva-3.jpg" alt="Yuva: Daybed with curved back" loading="lazy"><figcaption>Daybed with curved back</figcaption></figure><figure><img src="m/yuva-4.jpg" alt="Yuva: Nightstand with cat cubby" loading="lazy"><figcaption>Nightstand with cat cubby</figcaption></figure><figure><img src="m/yuva-5.jpg" alt="Yuva: Sedir floor bed" loading="lazy"><figcaption>Sedir floor bed</figcaption></figure><figure><img src="m/yuva-6.jpg" alt="Yuva: Staircase cube tower" loading="lazy"><figcaption>Staircase cube tower</figcaption></figure><figure><img src="m/yuva-7.jpg" alt="Yuva: Low litter cabinet" loading="lazy"><figcaption>Low litter cabinet</figcaption></figure><figure><img src="m/yuva-8.jpg" alt="Yuva: Sofa-arm scratcher" loading="lazy"><figcaption>Sofa-arm scratcher</figcaption></figure></div></section>
+.g figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;font-size:14px;background:linear-gradient(0deg,#000b,#0000)}
+.lb{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;padding:3vmin;background:#000e;cursor:zoom-out}.lb.on{display:flex}.lb img{max-width:100%;max-height:100%;border-radius:6px}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.foot{margin-top:clamp(80px,12vw,150px);border-top:1px solid var(--hair)}
+.foot .w{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.foot a{display:block;padding:34px 0 40px;transition:color .25s}.foot a+a{text-align:right;border-left:1px solid var(--hair);padding-left:24px}
+.foot small{display:block;font-size:14px;color:var(--mute);margin-bottom:6px}.foot b{font:300 clamp(24px,3.6vw,48px)/1.05 Jost,sans-serif;letter-spacing:-.02em}
+.foot a:hover b{color:var(--c)}
+.end{padding:18px var(--pad) 28px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute);border-top:1px solid var(--hair)}.end a:hover{color:var(--ink)}
+@media (max-width:820px){body{font-size:16px}.two{grid-template-columns:1fr}.g{grid-template-columns:1fr}.bar nav .hide{display:none}.foot b{font-size:22px}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:min(96vh,940px);align-items:stretch}
+.hero .tx{display:flex;flex-direction:column;justify-content:flex-end;padding:140px clamp(24px,4vw,64px) 56px var(--pad)}
+.hero .ph{position:relative;overflow:hidden;background:#1b0c09}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s}.hero .ph img.on{opacity:1}
+.hero .lead{margin-top:22px;max-width:17ch}
+.ex{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px clamp(28px,5vw,72px);margin-top:26px;align-items:start}
+.pv{position:sticky;top:84px}
+.pv .im{position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:rgba(241,236,227,.06);border:1px solid var(--hair)}
+.pv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.pv .no{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:var(--mute);font-size:16px}
+.pv h3{margin:16px 0 4px;font:300 clamp(26px,3vw,38px)/1.1 Jost,sans-serif}.pv p{margin:0;color:var(--soft);font-size:16px}
+.pv .fam{color:var(--c);font-size:15px;margin-bottom:2px}
+#list{margin:14px 0 0;padding:0;list-style:none;border-top:1px solid var(--hair)}
+#list li{border-bottom:1px solid var(--hair)}
+#list button{display:flex;justify-content:space-between;align-items:baseline;gap:14px;width:100%;padding:11px 4px;background:none;border:0;text-align:left;color:var(--soft);font-size:18px;transition:color .2s,padding .25s}
+#list button small{flex:none;font-size:14px;color:var(--mute)}
+#list button:hover,#list button[aria-pressed=true]{color:var(--ink);padding-left:12px}
+#list button[aria-pressed=true]{box-shadow:inset 3px 0 0 var(--c)}
+#list .ph::after{content:"";display:inline-block;width:6px;height:6px;margin-left:9px;border-radius:50%;background:var(--c);vertical-align:middle}
+#cnt{margin:14px 0 0;color:var(--mute);font-size:15px}
+.strip{margin-top:26px;display:flex;gap:14px;overflow-x:auto;cursor:grab;scrollbar-width:none;padding:0 var(--pad)}.strip::-webkit-scrollbar{display:none}.strip.drag{cursor:grabbing}
+.strip img{flex:none;height:min(56vh,440px);width:auto;border-radius:12px;user-select:none;-webkit-user-drag:none}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.hero .ph{order:-1;height:56vh}.hero .tx{padding:28px var(--pad) 20px}.ex{grid-template-columns:1fr}.pv{top:58px;z-index:3;background:var(--b);padding:8px 0 10px;display:grid;grid-template-columns:128px 1fr;gap:12px;align-items:center}.pv .im{aspect-ratio:1/1}.pv h3{margin:0 0 2px;font-size:21px}.pv p{font-size:14px}.pv .no{font-size:12px;padding:8px}#list button{font-size:16.5px}}
+</style></head><body>
+<header class="bar" id="bar"><a class="brand" href="../" aria-label="Berkay Kars, home"><svg class="mk" viewBox="0 0 92 100" aria-hidden="true"><defs><clipPath id="mkc"><rect x="30.3" y="0" width="100" height="100"/></clipPath></defs><g fill="none" stroke="currentColor" stroke-width="9"><path d="M4.5 0V100"/><path d="M4.5 4.5H24A21.25 21.25 0 0 1 24 47H4.5"/><path d="M4.5 47H27A24.25 24.25 0 0 1 27 95.5H4.5"/><path clip-path="url(#mkc)" d="M89.3 -8L39.3 47L93.3 108"/></g></svg><span>Berkay Kars</span></a><nav aria-label="Pages"><a class="hide" href="../#work">All work</a><a href="symbiotic-vessel.html">Next: The Symbiotic Vessel →</a></nav></header>
+<main>
+<section class="hero"><div class="tx"><p class="kick">Professional · furniture</p><h1>Yu<b>va</b></h1><p class="lead">Walnut furniture for homes with animals in them.</p></div>
+<div class="ph" id="hph"><img class="on" src="m/yuva-1.jpg" alt="A walnut sideboard with a dog den built into one end; a golden retriever asleep inside"><img src="m/yuva-3.jpg" alt="A daybed with a curved walnut back; a Bernese mountain dog lying on it" loading="lazy"><img src="m/yuva-4.jpg" alt="A walnut nightstand with a round cat cubby; a cat curled inside" loading="lazy"><img src="m/yuva-8.jpg" alt="A scratcher fitted over a sofa arm; a cat stretching against it" loading="lazy"></div></section>
+
+<section class="w sec"><div class="two">
+<div><p class="lead">Each piece takes a hard part of living with an animal and turns it into furniture you would keep anyway.</p>
+<p class="t">The litter box, the food, the scratching, the bed. Forty-four pieces in nine families, from a sideboard with a dog den inside to a sofa-arm scratcher that never touches the floor.</p>
+<p class="t">Drawn in Los Angeles, made with workshops in Türkiye.</p></div>
+<dl class="f"><div><dt>Role</dt><dd>Founder, lead designer</dd></div><div><dt>Range</dt><dd>44 pieces, nine families</dd></div><div><dt>Material</dt><dd>Walnut</dd></div><div><dt>Status</dt><dd>In development</dd></div></dl>
+</div></section>
+
+<section class="w sec rv" aria-labelledby="ch"><h2 id="ch">The whole <b>range</b></h2>
+<p class="t">Pick a family, then run down the list. Pieces with a dot have been photographed.</p>
+<div class="chips" id="fams" role="group" aria-label="Family" style="margin-top:8px"></div>
+<div class="ex"><div class="pv" aria-live="polite"><div class="im"><img id="pim" alt="" hidden><div class="no" id="pno"></div></div><div><p class="fam" id="pf"></p><h3 id="pn"></h3><p id="pi"></p></div></div>
+<div><ul id="list"></ul><p id="cnt"></p></div></div>
+</section>
+
+<section class="sec rv"><div class="w"><h2>At <b>home</b></h2></div>
+<div class="strip" id="strip" tabindex="0" aria-label="Photographs; scroll or drag sideways">
+<img src="m/yuva-1.jpg" alt="Den sideboard" loading="lazy" draggable="false"><img src="m/yuva-2.jpg" alt="Tunnel side table with a cat inside" loading="lazy" draggable="false"><img src="m/yuva-3.jpg" alt="Daybed with curved back" loading="lazy" draggable="false"><img src="m/yuva-4.jpg" alt="Nightstand with cat cubby" loading="lazy" draggable="false"><img src="m/yuva-5.jpg" alt="Sedir floor bed with a retriever asleep" loading="lazy" draggable="false"><img src="m/yuva-6.jpg" alt="Staircase cube tower with a cat" loading="lazy" draggable="false"><img src="m/yuva-7.jpg" alt="Low litter cabinet with its drawer pulled out" loading="lazy" draggable="false"><img src="m/yuva-8.jpg" alt="Sofa-arm scratcher" loading="lazy" draggable="false"></div></section>
 </main>
-<a class="next" href="growing-shield.html"><img src="m/growing-shield-poster.jpg" alt="" loading="lazy"><div><small>Next · Research</small><b>Growing Shield →</b></div></a>
+<footer class="foot"><div class="w"><a href="zarha-design.html"><small>← Professional</small><b>ZARHA Design</b></a><a href="symbiotic-vessel.html"><small>Research →</small><b>The Symbiotic Vessel</b></a></div>
+<div class="end"><span>© 2026 Berkay Kars</span><span><a href="mailto:design@berkaykars.com?subject=Yuva">design@berkaykars.com</a></span></div></footer>
 <div class="lb" id="lb"><img alt=""></div>
-<script>(function(){var lb=document.getElementById('lb'),im=lb.firstChild;[].forEach.call(document.querySelectorAll('.g figure'),function(f){f.addEventListener('click',function(){var s=f.querySelector('img');im.src=s.src;im.alt=s.alt;lb.classList.add('on')})});lb.addEventListener('click',function(){lb.classList.remove('on')});addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight')location.href='growing-shield.html';if(e.key==='ArrowLeft')location.href='zarha-design.html'})})();</script>
+<script>(function(){var b=document.getElementById("bar");function f(){b.classList.toggle("stuck",scrollY>24)}addEventListener("scroll",f,{passive:true});f();
+var lb=document.getElementById("lb"),li=lb.firstChild;document.querySelectorAll(".g figure").forEach(function(x){x.addEventListener("click",function(){var s=x.querySelector("img");li.src=s.getAttribute("data-full")||s.src;li.alt=s.alt;lb.classList.add("on")})});
+lb.addEventListener("click",function(){lb.classList.remove("on")});
+addEventListener("keydown",function(e){if(e.target.matches("input,textarea,select"))return;if(e.key==="Escape")lb.classList.remove("on")});
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});document.querySelectorAll(".rv").forEach(function(x){io.observe(x)})}else{document.querySelectorAll(".rv").forEach(function(x){x.classList.add("in")})}
+})();</script>
+<script>
+(function(){
+var D=[["C","Litter","Robot credenza","Credenza · 1160 × 740 × 920 mm · Litter-Robot 3/4/5, Petkit Max",""],["B","Litter","Compact robot cabinet","Compact · 800 × 760 × 920 mm · mat 600 × 450 · step sold separately",""],["T1","Climb","Staircase cube tower","Staircase tower · stack 930 × 400 × 1120 mm on a 1170 × 660 × 40 base turned 8° · 3 identical cube dens + floor cupboard and narrow cupboard for storage + sisal column · tops at 40 / 76 / 112 cm · wall strap required","T-hero"],["F1","Feed","Feeding cabinet","Feeding cabinet · 780 × 470 × 540 mm · 34 mm walnut wrap with R45 corner rails · floor-level bowl drawer, bowls hang in a slatted deck over a lift-out drip pan · storage drawer above","F1-use"],["D1","Dog","Honeycomb crate","Honeycomb crate · 920 × 640 × 740 mm · Ø30 vents · for dogs up to ~20 kg","D1-use"],["D2","Dog","Bed-height step bed","Step bed · 1000 × 760 × 520 mm frame (580 to the cushion top) · deck at 44 cm · four posts, back, two side frames, deck, apron · two-step stair 700 × 600 × 290 slides under the deck",""],["D3","Dog","Low tray bed, leather straps","Tray bed · 1050 × 720 × 232 mm · low 90 mm walnut tray, deep ticking cushion, buckled straps",""],["D4","Dog","Low divan bed","Divan bed · 2000 × 900 × 500 mm · 60 mm walnut platform on a shadow plinth · 180 mm bouclé mattress · full-length Ø230 bolster","D4-use"],["K1","Climb","Felt pouf cat cave","Felt pouf · Ø644 × 420 mm · six ash posts between a walnut plinth and a ply top ring · felt tube on a flexi-ply liner · two Ø200 walnut-lined entries · lid seats an adult · ships assembled in one carton","K1-use"],["D5","Dog","Folding bed ramp","Folding ramp · 1360 × 420 mm · reaches 560 mm at 24° · ribbed felt tread · folds in half to 690 × 430 × 110 mm",""],["D6","Dog","Rush puppy pen","Puppy pen · sold in packs of 4 panels + 4 posts · one 650 mm panel throughout, pins drop into shared posts · 2 packs = 1300 × 1300 × 480 mm · gate is the same panel with a latch",""],["K2","Cat","Round low bed","Round bed · Ø944 × 140 mm · turned walnut tray holds the cushion in a recess · bouclé cushion",""],["K3","Scratch","Sofa-arm scratcher","Sofa-arm scratcher · 620 long × 500 drop × 180–320 mm wide · hangs over the arm on felt, no floor contact · sliding inner board fits arms 150–290 mm · sisal cartridge, two faces","K3-use"],["K4","Climb","Floor-to-ceiling pole","Tension pole · ceilings 2300–2800 mm · twist collar jacks the ceiling pad, like a shower rod · 3 sections under 820 mm · trays on split clamp collars at any height",""],["K5","Wall","Leather-strap shelves","Strap shelves · 440 × 230 × 36 mm each · set of 4 · hidden steel brackets carry the load, leather slings and pegs are trim",""],["K6","Wall","Door bridge + step pods","Door bridge · 1460 × 270 mm · 50 mm walnut shelf · 12 mm felt pad · bronze rail on the front edge · two Ø340 step pods",""],["K7","Wall","Clamp-on desk perch","Desk perch · Ø494 mm walnut perch · felt cushion · steel C-clamp for desktops 15–60 mm · rated 8 kg",""],["K8","Wall","Cat feeding shelf","Feeding shelf · 960 × 260 × 44 mm, soft rounded ends · two Ø200 stoneware bowls set into the wood · two 300 × 250 × 64 mm wall steps",""],["F2","Feed","Bowl stools","Bowl stools · Ø340 × 215 mm, pair · 62 mm turned walnut top · three splayed legs wedged through the top · stoneware bowls",""],["F3","Feed","Terracotta bowls on a tray","Bowl tray · 640 × 270 × 96 mm · thick walnut top running into end legs · two Ø220 × 50 terracotta bowls in 6 mm routed seats",""],["D7","Dog","Slatted gate","Slatted gate · 1620 × 818 mm, two hinged frames · freestanding on walnut feet 240 × 440 mm · folds flat to 810 × 820 × 90 mm",""],["K9","Scratch","Loom-frame wall scratcher","Wall scratcher · frame 420 × 1150 × 54 mm, top ledge 520 × 224 mm · sisal panel slides up and out · hangs on a French cleat",""],["D8","Dog","Credenza with fold-down bed","Bed credenza · 1900 × 520 × 820 mm · open bed rests on the floor (stays only assist folding) · brass piano hinge in a hardwood rail","D8-use"],["K10","Scratch","Sisal scratching post","Scratching post · Ø500 base × 904 mm · Ø150 sisal-wrapped post · felt-topped cap · 8 kg steel ballast plate (19 kg total, holds a 45 N pull at the top)",""],["K11","Scratch","Wall-corner scratch guard","Corner guard · 2 × 230 mm faces × 1036 mm · sisal on an L-frame · fixes with two screws or removable strips",""],["K12","Scratch","Sofa-corner scratch wrap","Sofa-corner wrap · 150 + 280 mm faces × 500 mm · sisal on a bent-ply sleeve · leather binding · strap under the seat cushion","K12-use"],["K13","Scratch","Door-hung scratcher","Door scratcher · 330 × 1150 mm · sisal in a walnut frame · leather straps on felt-lined over-door hooks (never on the lever) · felt bumpers",""],["K14","Wall","Wall step pods, set of 4","Step pods · 340 × 170 × 43 mm each · set of 4 · solid walnut, felt tops · hidden steel cleats",""],["F4","Feed","Walnut bowl risers, pair","Bowl risers · Ø300 × 90 mm, pair · segmented solid walnut · stoneware bowls",""],["F5","Feed","Named stoneware bowls on a tray","Named bowls · tray 600 × 280 × 36 mm · two Ø264 stoneware bowls, name blasted into the fired surface",""],["P1","Door","Door portal, felt flap","Door portal · 370 × 456 mm frame · 290 × 376 opening · fits doors 35–45 mm","P1-use"],["F6","Feed","Kibble tower","Kibble tower · 440 × 560 base, 964 mm high · gravity-fed · about 20 litres (a 7–9 kg bag) · every food-contact part (welded translucent PP hopper, HDPE gate block, PP chute) lifts out of the top to wash; no food touches wood · stainless shut-off gate at the front · steel spill dish, ballasted base, wall strap required · stoneware bowl · 2 cartons, base fixes with 4 bolts",""],["K15","Scratch","Leaning scratcher with shelf","Leaning scratcher · 560 wide × 1595 high, leans 340 mm · sisal cartridge 496 × 980 from 120 mm above the floor, two faces · perch at 1.16 m · strapped to the wall at the top",""],["K16","Cat","Nightstand with cat cubby","Nightstand · 532 × 432 × 604 mm (portal ring stands 11 mm proud) · drawer over a felt-fronted cat cubby with a Ø240 portal · cushion inside · ships assembled","K16-hero"],["D9","Dog","Console with dog bed","Console · 1300 × 440 × 760 mm · dog bed platform under the top, 1220 × 400 cushion · back stretcher · flat-packed",""],["K17","Cat","Window sill perch","Sill perch · 640 × 350 tray at sill height · hooks over the sill, curved bracket screws to the wall below · felt pad with a brass-nailed edge",""],["D10","Dog","Bolster tray bed","Bolster tray bed · 1150 × 800 × 300 mm · walnut tray, bouclé mattress, three-sided Ø170 bolster","D10-hero"],["D11","Dog","Daybed with curved back","Daybed · 1300 × 800 × 566 mm · turned legs, coopered walnut back wrapping both ends, felt lining, felt mattress","D11-hero"],["D12","Dog","Sedir floor bed","Sedir floor bed · 1200 × 800 × 160 mm (bolster to 380) · walnut plinth tray, channel-quilted bouclé mattress, kilim bolster","D12-hero"],["K18","Cat","Tunnel side table","Tunnel side table · Ø580 × 560 mm · coopered walnut drum with a felt-lined tunnel through it · ships assembled","K18-hero"],["D13","Dog","Den sideboard","Den sideboard · 1600 × 450 × 644 mm · open dog den with cushion, storage bay behind two sliding rush doors","D13-hero"],["E1","Entry","Leash board","Leash board · 1000 × 280 × 30 mm · three wedged walnut pegs, stitched felt pocket · French cleat","E1-hero"],["P2","Door","No-cut door holder","Door holder · 150 mm (cats) or 110 mm (homes with small dogs) · steel-cored strap can’t pull shut · no drilling",""],["A","Litter","Low litter cabinet","Low cabinet · 1100 × 560 × 580 mm · fits boxes up to 590 × 430 × 180","A-use"]];
+var hi=document.querySelectorAll("#hph img"),hc=0;setInterval(function(){hi[hc].classList.remove("on");hc=(hc+1)%hi.length;hi[hc].classList.add("on")},4500);
+var FN={Litter:"Litter",Climb:"Climbing",Feed:"Feeding",Dog:"Dog beds and dens",Cat:"Cat beds",Scratch:"Scratching",Wall:"On the wall",Door:"Doors",Entry:"Entry"};
+var fams=["All"];D.forEach(function(d){if(fams.indexOf(d[1])<0)fams.push(d[1])});
+var fb=document.getElementById("fams"),ul=document.getElementById("list"),cnt=document.getElementById("cnt"),pim=document.getElementById("pim"),pno=document.getElementById("pno"),pf=document.getElementById("pf"),pn=document.getElementById("pn"),pi=document.getElementById("pi"),rows=[],cur="All";
+function show(d,b){rows.forEach(function(r){r.setAttribute("aria-pressed",r===b)});pf.textContent=FN[d[1]];pn.textContent=d[2];pi.textContent=d[3].split(" · ").slice(1).join(" · ");
+ if(d[4]){pim.style.opacity=0;pim.onload=function(){pim.style.opacity=1};pim.src="m/yv-"+d[4]+".jpg";pim.alt=d[2];pim.hidden=false;pno.hidden=true}else{pim.hidden=true;pno.hidden=false;pno.textContent="Modelled and dimensioned. Not yet photographed."}}
+function list(){ul.innerHTML="";rows=[];var n=0,first;D.forEach(function(d){if(cur!=="All"&&d[1]!==cur)return;n++;var li=document.createElement("li"),b=document.createElement("button");b.type="button";b.innerHTML="<span"+(d[4]?' class="ph"':"")+">"+d[2]+"</span><small>"+FN[d[1]]+"</small>";
+  b.addEventListener("click",function(){show(d,b)});b.addEventListener("mouseenter",function(){if(matchMedia("(hover:hover)").matches)show(d,b)});li.appendChild(b);ul.appendChild(li);rows.push(b);if(!first&&d[4])first=[d,b]});
+ if(!first){first=[D.filter(function(d){return cur==="All"||d[1]===cur})[0],rows[0]]}show(first[0],first[1]);cnt.textContent=n+(n===1?" piece":" pieces")+(cur==="All"?" in nine families":"")}
+fams.forEach(function(f){var b=document.createElement("button");b.className="chip";b.type="button";b.textContent=f==="All"?"All 44":FN[f];b.setAttribute("aria-pressed",f==="All");b.addEventListener("click",function(){cur=f;fb.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});list()});fb.appendChild(b)});
+list();
+var p=document.getElementById("strip"),dn=false,sx0,sl;
+p.addEventListener("pointerdown",function(e){if(e.pointerType==="touch")return;dn=true;sx0=e.clientX;sl=p.scrollLeft;p.classList.add("drag");p.setPointerCapture(e.pointerId)});
+p.addEventListener("pointermove",function(e){if(dn)p.scrollLeft=sl-(e.clientX-sx0)});
+["pointerup","pointercancel"].forEach(function(n){p.addEventListener(n,function(){dn=false;p.classList.remove("drag")})});
+})();
+</script>
 </body></html>

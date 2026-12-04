@@ -1,43 +1,134 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
-<title>Bernie’s Dome — Berkay Kars</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<style>:root{--c:#7D9BC4;--b:#0c1526}*{box-sizing:border-box}html{background:var(--b);scroll-behavior:smooth}body{margin:0;background:var(--b);color:#F1EFE9;font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}
+<title>Bernie’s Dome · Berkay Kars</title><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c:#7D9BC4;--b:#0c1526}
+*{box-sizing:border-box}
+html{background:var(--b);scroll-behavior:smooth}
+body{margin:0;background:var(--b);color:var(--ink);font:400 17px/1.6 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+:root{--ink:#F1ECE3;--soft:rgba(241,236,227,.74);--mute:rgba(241,236,227,.5);--hair:rgba(241,236,227,.15);--pad:clamp(18px,5vw,72px)}
+a{color:inherit;text-decoration:none}img,video,canvas,svg{max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px solid var(--c);outline-offset:3px}
-.bar{position:fixed;z-index:5;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(18px,4vw,40px);font-size:14px;background:linear-gradient(#000a,#0000)}
-.bar a:hover{color:var(--c)}.bar span{color:#B9B6AE;font-size:12px}
-.hero{position:relative;height:min(92vh,900px);min-height:480px;overflow:hidden;background:#0B0B0A}
-.hero video,.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--b) 0,color-mix(in srgb,var(--b) 55%,transparent) 28%,transparent 60%)}
-.hero div{position:absolute;z-index:1;left:0;right:0;bottom:0;max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px) 44px}
-.k{margin:0 0 12px;font-size:13px;color:var(--c)}
-h1{margin:0;font:300 clamp(44px,8vw,120px)/.95 'Inter Tight',Inter,sans-serif;letter-spacing:-.045em}
-.w{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
-.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px clamp(40px,7vw,110px);padding-top:64px;padding-bottom:88px}
-.l{margin:0 0 24px;font:300 clamp(24px,2.8vw,38px)/1.2 'Inter Tight',Inter,sans-serif;letter-spacing:-.02em}
-.intro p{margin:0 0 16px;max-width:620px;font-size:17px;color:#C4C1B9}
-dl{margin:0;border-top:1px solid #ffffff1f}dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid #ffffff1f;font-size:14px}dt{color:#8F8C85}dd{margin:0}
-h2{margin:0 0 20px;font:400 13px/1 Inter,sans-serif;color:#8F8C85}
-.teaser{margin:0 0 72px}.slot{display:flex;align-items:center;gap:12px;padding:18px 20px;border:1px solid #ffffff1f;border-radius:10px;color:#8F8C85;font-size:14px}.slot::before{content:"";width:0;height:0;border-left:9px solid var(--c);border-top:6px solid transparent;border-bottom:6px solid transparent}
-.teaser video{display:block;width:100%;border-radius:10px;background:#111}.teaser.tall video{max-width:460px;aspect-ratio:4/5;height:auto;object-fit:contain}
-.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding-bottom:96px}
-.g figure{margin:0;position:relative;overflow:hidden;border-radius:10px;background:#111;cursor:zoom-in}.g figure:nth-child(3n+1){grid-column:1/-1}
-.g img{display:block;width:100%;height:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.g figure:nth-child(3n+1) img{aspect-ratio:16/8}
-.g figure:hover img{transform:scale(1.03)}
+.bar{position:fixed;z-index:20;left:0;right:0;top:0;background-image:linear-gradient(rgba(0,0,0,.5),transparent);text-shadow:0 1px 10px rgba(0,0,0,.6);display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px var(--pad);font-size:15px;transition:background-color .4s,border-color .4s;border-bottom:1px solid transparent}
+.bar.stuck{background-image:none;text-shadow:none;background-color:color-mix(in srgb,var(--b) 78%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom-color:var(--hair)}
+.brand{display:inline-flex;align-items:center;gap:11px;font-weight:500}.mk{height:21px;width:auto;display:block}
+.bar nav{display:flex;gap:clamp(14px,2.4vw,30px);color:var(--soft)}.bar nav a{padding:8px 0}.bar nav a:hover{color:var(--ink)}
+.w{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.kick{margin:0 0 14px;font-size:15px;color:var(--c)}
+h1{margin:0;font:300 clamp(46px,9vw,136px)/.92 Jost,sans-serif;letter-spacing:-.03em}h1 b{font-weight:600}
+h2{margin:0 0 18px;font:300 clamp(30px,4.2vw,58px)/1.02 Jost,sans-serif;letter-spacing:-.02em}h2 b{font-weight:600}
+h3{margin:0 0 8px;font:500 19px/1.3 Jost,sans-serif}
+.lead{margin:0 0 22px;font:300 clamp(22px,2.5vw,34px)/1.25 Jost,sans-serif;letter-spacing:-.01em}
+p{margin:0 0 16px}.t{color:var(--soft);max-width:640px}.sm{font-size:14.5px;color:var(--mute)}
+.sec{padding-top:clamp(64px,10vw,130px)}
+.two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px clamp(36px,7vw,110px);align-items:start}
+dl.f{margin:0;border-top:1px solid var(--hair)}dl.f div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--hair);font-size:15.5px}dl.f dt{color:var(--mute)}dl.f dd{margin:0}
+.chip{padding:9px 16px;border:1px solid var(--hair);border-radius:999px;background:none;font-size:15px;color:var(--soft);transition:background-color .25s,color .25s,border-color .25s}
+.chip:hover{color:var(--ink);border-color:var(--mute)}.chip[aria-pressed=true],.chip.on{background:var(--ink);color:var(--b);border-color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:none;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:var(--hair)}
+input[type=range]::-moz-range-track{height:2px;background:var(--hair)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-10px;border-radius:50%;background:var(--c);border:0}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--c);border:0}
+.film{position:relative;border-radius:12px;overflow:hidden;background:#000}.film video{display:block;width:100%}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.g figure{margin:0;position:relative;overflow:hidden;border-radius:10px;background:#111;cursor:zoom-in}.g .wide{grid-column:1/-1}
+.g img{display:block;width:100%;height:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.g figure:hover img{transform:scale(1.03)}
 .g .d{background:#F4F2EC}.g .d img{object-fit:contain}.g .d figcaption{background:none;color:#333}
-.g figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;font-size:13px;background:linear-gradient(0deg,#000b,#0000)}
-.next{position:relative;display:block;height:min(60vh,520px);overflow:hidden;background:#0B0B0A}
-.next img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;transition:opacity .5s,transform 1.2s cubic-bezier(.2,.7,.2,1)}.next:hover img{opacity:.8;transform:scale(1.03)}
-.next div{position:absolute;left:0;right:0;bottom:0;max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px) 40px}
-.next small{display:block;margin-bottom:8px;font-size:13px;color:#C4C1B9}.next b{font:300 clamp(36px,6vw,84px)/1 'Inter Tight',Inter,sans-serif;letter-spacing:-.04em}
-.lb{position:fixed;inset:0;z-index:9;display:none;align-items:center;justify-content:center;padding:3vmin;background:#000e;cursor:zoom-out}.lb.on{display:flex}.lb img{max-width:100%;max-height:100%;border-radius:6px}
-@media (max-width:820px){.intro{grid-template-columns:1fr;padding-top:40px;padding-bottom:56px}.g{grid-template-columns:1fr}.g img,.g figure:nth-child(3n+1) img{aspect-ratio:3/2}.bar span{display:none}}</style></head><body>
-<nav class="bar"><a href="../">← Berkay Kars</a><span>Preview · not yet public</span><a href="zarha-design.html">Next: ZARHA Design →</a></nav>
-<header class="hero"><img src="m/bernies-dome-1.jpg" alt=""><div><p class="k">Publication</p><h1>Bernie’s Dome</h1></div></header>
-<main class="w">
-<section class="intro"><div><p class="l">A forthcoming book on an experimental Los Angeles house.</p><p>Rebuilt from archives, permits, original drawings and a 3D reconstruction, the book returns the house to the record, beside the Case Study houses.</p><p>A geodesic dome is a list of struts and the order they go up in. The reconstruction rebuilds that list from the drawings and photographs.</p></div><dl><div><dt>Author</dt><dd>Berkay Kars</dd></div><div><dt>Format</dt><dd>Hardcover, about 200 pp</dd></div><div><dt>Planned</dt><dd>2028</dd></div><div><dt>Status</dt><dd>Manuscript in progress</dd></div></dl></section>
-<section class="teaser" id="teaser"><h2>Teaser</h2><div class="slot">Teaser film coming soon</div></section>
-<section><h2>Images</h2><div class="g"><figure><img src="m/bernies-dome-2.jpg" alt="Bernie’s Dome: Drone footage of the site, 2024" loading="lazy"><figcaption>Drone footage of the site, 2024</figcaption></figure></div></section>
+.g figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;font-size:14px;background:linear-gradient(0deg,#000b,#0000)}
+.lb{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;padding:3vmin;background:#000e;cursor:zoom-out}.lb.on{display:flex}.lb img{max-width:100%;max-height:100%;border-radius:6px}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.foot{margin-top:clamp(80px,12vw,150px);border-top:1px solid var(--hair)}
+.foot .w{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.foot a{display:block;padding:34px 0 40px;transition:color .25s}.foot a+a{text-align:right;border-left:1px solid var(--hair);padding-left:24px}
+.foot small{display:block;font-size:14px;color:var(--mute);margin-bottom:6px}.foot b{font:300 clamp(24px,3.6vw,48px)/1.05 Jost,sans-serif;letter-spacing:-.02em}
+.foot a:hover b{color:var(--c)}
+.end{padding:18px var(--pad) 28px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute);border-top:1px solid var(--hair)}.end a:hover{color:var(--ink)}
+@media (max-width:820px){body{font-size:16px}.two{grid-template-columns:1fr}.g{grid-template-columns:1fr}.bar nav .hide{display:none}.foot b{font-size:22px}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.hero{position:relative;height:100vh;min-height:600px;max-height:1000px;overflow:hidden}
+#dome{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}#dome.drag{cursor:grabbing}
+.hero .w{position:absolute;left:0;right:0;bottom:0;padding-bottom:40px;pointer-events:none}
+.hero .w>*{pointer-events:auto}
+.ctl{display:grid;grid-template-columns:auto minmax(120px,260px) auto;gap:10px 18px;align-items:center;margin-top:24px;max-width:720px}
+.ctl label{color:var(--soft)}.ctl button{padding:10px 18px;border-radius:999px;border:1px solid var(--hair);background:rgba(12,21,38,.5)}.ctl button:hover{border-color:var(--ink)}
+#cnt{grid-column:1/-1;margin:0;font:300 clamp(20px,2.4vw,30px)/1.25 Jost,sans-serif}#cnt b{font-weight:500;color:var(--c)}
+.book{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:30px clamp(30px,7vw,110px);align-items:center}
+.book img{display:block;width:100%;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.5);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.book figure{margin:0;perspective:1200px}.book figure:hover img{transform:rotateY(-7deg) rotateX(2deg)}
+.cta{display:inline-block;margin-top:10px;padding:14px 24px;border-radius:999px;background:var(--ink);color:var(--b);font-weight:500}.cta:hover{background:var(--c)}
+@media (max-width:820px){.book{grid-template-columns:1fr}.ctl{grid-template-columns:auto 1fr}.ctl button{grid-column:1/-1;justify-self:start}}
+</style></head><body>
+<header class="bar" id="bar"><a class="brand" href="../" aria-label="Berkay Kars, home"><svg class="mk" viewBox="0 0 92 100" aria-hidden="true"><defs><clipPath id="mkc"><rect x="30.3" y="0" width="100" height="100"/></clipPath></defs><g fill="none" stroke="currentColor" stroke-width="9"><path d="M4.5 0V100"/><path d="M4.5 4.5H24A21.25 21.25 0 0 1 24 47H4.5"/><path d="M4.5 47H27A24.25 24.25 0 0 1 27 95.5H4.5"/><path clip-path="url(#mkc)" d="M89.3 -8L39.3 47L93.3 108"/></g></svg><span>Berkay Kars</span></a><nav aria-label="Pages"><a class="hide" href="../#work">All work</a><a href="zarha-design.html">Next: ZARHA Design →</a></nav></header>
+<main>
+<section class="hero"><canvas id="dome" role="img" aria-label="A wireframe geodesic dome you can rotate"></canvas>
+<div class="w"><p class="kick">Publication · due 2028</p><h1>Bernie’s <b>Dome</b></h1>
+<div class="ctl"><label for="fq">Frequency</label><input type="range" id="fq" min="1" max="6" step="1" value="3"><button type="button" id="bld">Build it</button>
+<p id="cnt" aria-live="polite"></p></div></div></section>
+
+<section class="w sec"><div class="two">
+<div><p class="lead">A geodesic dome is a list of struts and the order they go up in.</p>
+<p class="t">Bernie’s Dome is an archival study of Bernard Judge’s Triponent House, an experimental dome house completed in the Hollywood Hills in 1962. The book rebuilds that list from the drawings and photographs.</p>
+<p class="t">Rebuilt from archives, permits, original drawings and a 3D reconstruction, it returns the house to the record, beside the Case Study houses.</p>
+<p class="sm">The dome above is a generic geodesic you can play with, not the Triponent House’s exact geometry. Drag it to turn it. Raise the frequency to split each triangle into smaller ones.</p></div>
+<dl class="f"><div><dt>Author</dt><dd>Berkay Kars</dd></div><div><dt>Subject</dt><dd>Bernard Judge’s Triponent House, 1962</dd></div><div><dt>Format</dt><dd>Hardcover, about 200 pp</dd></div><div><dt>Planned</dt><dd>2028</dd></div><div><dt>Status</dt><dd>Manuscript in progress</dd></div></dl>
+</div></section>
+
+<section class="w sec rv"><div class="book">
+<figure><img src="m/bernies-dome-1.jpg" alt="Mockup of the book cover: Bernie’s Dome, several copies on a wooden table" loading="lazy"></figure>
+<div><h2>The <b>book</b></h2>
+<p class="t">The cover is a working mockup. The manuscript is in progress, with publication planned for 2028.</p>
+<a class="cta" href="mailto:design@berkaykars.com?subject=Bernie%27s%20Dome%3A%20tell%20me%20when%20it%27s%20out">Tell me when it’s out</a></div>
+</div></section>
+
+<section class="w sec rv"><h2>The site, <b>today</b></h2>
+<div class="g"><figure class="wide"><img src="m/bernies-dome-site.jpg" alt="Drone view of the hillside site on Durand Drive, 2024" loading="lazy" style="aspect-ratio:21/9"><figcaption>Drone footage of the site, 2024</figcaption></figure></div></section>
 </main>
-<a class="next" href="zarha-design.html"><img src="m/zarha-design-poster.jpg" alt="" loading="lazy"><div><small>Next · Professional</small><b>ZARHA Design →</b></div></a>
+<footer class="foot"><div class="w"><a href="makina.html"><small>← Concepts</small><b>Makina</b></a><a href="zarha-design.html"><small>Professional →</small><b>ZARHA Design</b></a></div>
+<div class="end"><span>© 2026 Berkay Kars</span><span><a href="mailto:design@berkaykars.com?subject=Bernie%27s%20Dome">design@berkaykars.com</a></span></div></footer>
 <div class="lb" id="lb"><img alt=""></div>
-<script>(function(){var lb=document.getElementById('lb'),im=lb.firstChild;[].forEach.call(document.querySelectorAll('.g figure'),function(f){f.addEventListener('click',function(){var s=f.querySelector('img');im.src=s.src;im.alt=s.alt;lb.classList.add('on')})});lb.addEventListener('click',function(){lb.classList.remove('on')});addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight')location.href='zarha-design.html';if(e.key==='ArrowLeft')location.href='the-third-house.html'})})();</script>
+<script>(function(){var b=document.getElementById("bar");function f(){b.classList.toggle("stuck",scrollY>24)}addEventListener("scroll",f,{passive:true});f();
+var lb=document.getElementById("lb"),li=lb.firstChild;document.querySelectorAll(".g figure").forEach(function(x){x.addEventListener("click",function(){var s=x.querySelector("img");li.src=s.getAttribute("data-full")||s.src;li.alt=s.alt;lb.classList.add("on")})});
+lb.addEventListener("click",function(){lb.classList.remove("on")});
+addEventListener("keydown",function(e){if(e.target.matches("input,textarea,select"))return;if(e.key==="Escape")lb.classList.remove("on")});
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});document.querySelectorAll(".rv").forEach(function(x){io.observe(x)})}else{document.querySelectorAll(".rv").forEach(function(x){x.classList.add("in")})}
+})();</script>
+<script>
+(function(){
+var cv=document.getElementById("dome"),x=cv.getContext("2d"),fq=document.getElementById("fq"),cnt=document.getElementById("cnt"),bld=document.getElementById("bld");
+var V=[],E=[],yaw=.6,vy=.0025,drag=false,lx=0,shown=1e9,t0=0,W,H,dpr;
+function gen(f){var t=(1+Math.sqrt(5))/2,b=[[-1,t,0],[1,t,0],[-1,-t,0],[1,-t,0],[0,-1,t],[0,1,t],[0,-1,-t],[0,1,-t],[t,0,-1],[t,0,1],[-t,0,-1],[-t,0,1]];
+ var F=[[0,11,5],[0,5,1],[0,1,7],[0,7,10],[0,10,11],[1,5,9],[5,11,4],[11,10,2],[10,7,6],[7,1,8],[3,9,4],[3,4,2],[3,2,6],[3,6,8],[3,8,9],[4,9,5],[2,4,11],[6,2,10],[8,6,7],[9,8,1]];
+ // rotate so a vertex is the crown
+ var a=Math.atan2(1,t),ca=Math.cos(a),sa=Math.sin(a);b=b.map(function(p){return[p[0]*ca-p[1]*sa,p[0]*sa+p[1]*ca,p[2]]});
+ var map={},vs=[],es={};
+ function vid(p){var l=Math.hypot(p[0],p[1],p[2]),q=[p[0]/l,p[1]/l,p[2]/l],k=q.map(function(n){return Math.round(n*1e4)}).join(",");if(map[k]===undefined){map[k]=vs.length;vs.push(q)}return map[k]}
+ function edge(i,j){if(i===j)return;var k=i<j?i+"_"+j:j+"_"+i;es[k]=[i,j]}
+ F.forEach(function(fc){var A=b[fc[0]],B=b[fc[1]],C=b[fc[2]],g=[];
+  for(var i=0;i<=f;i++){g[i]=[];for(var j=0;j<=f-i;j++){var k=f-i-j;g[i][j]=vid([(A[0]*i+B[0]*j+C[0]*k)/f,(A[1]*i+B[1]*j+C[1]*k)/f,(A[2]*i+B[2]*j+C[2]*k)/f])}}
+  for(i=0;i<=f;i++)for(j=0;j<=f-i;j++){if(i<f&&j<=f-i-1){edge(g[i][j],g[i+1][j])}if(j<f-i){edge(g[i][j],g[i][j+1])}if(i<f&&j>0){edge(g[i][j],g[i+1][j-1])}}});
+ var keep={};vs.forEach(function(p,i){if(p[1]>-.08)keep[i]=1});
+ V=vs;E=Object.keys(es).map(function(k){return es[k]}).filter(function(e){return keep[e[0]]&&keep[e[1]]});
+ E.sort(function(p,q){return Math.max(V[p[0]][1],V[p[1]][1])-Math.max(V[q[0]][1],V[q[1]][1])});
+ var hubs={};E.forEach(function(e){hubs[e[0]]=hubs[e[1]]=1});
+ cnt.innerHTML="<b>"+E.length+"</b> struts meeting at <b>"+Object.keys(hubs).length+"</b> hubs."}
+function size(){dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr}
+function frame(now){if(!drag)yaw+=vy;x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,W,H);
+ var big=W>900,s=big?Math.min(W*.3,H*.46):Math.min(W*.42,H*.3),cx=big?W*.66:W*.5,cy=big?H*.44:H*.3,cyw=Math.cos(yaw),syw=Math.sin(yaw),tl=.34,ct=Math.cos(tl),stl=Math.sin(tl);
+ var P=V.map(function(p){var X=p[0]*cyw+p[2]*syw,Z=-p[0]*syw+p[2]*cyw,Y=p[1]*ct-Z*stl,Z2=p[1]*stl+Z*ct;return[cx+X*s,cy-Y*s+s*.3,Z2]});
+ var n=shown>=E.length?E.length:Math.floor(shown);
+ for(var i=0;i<n;i++){var e=E[i],a=P[e[0]],b=P[e[1]],z=(a[2]+b[2])/2,o=.16+.6*(z+1)/2;x.strokeStyle="rgba(241,236,227,"+o.toFixed(2)+")";x.lineWidth=z>0?1.5:1;x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(b[0],b[1]);x.stroke()}
+ if(n<E.length&&n>0){var l=E[n-1];x.strokeStyle="#7D9BC4";x.lineWidth=3;x.beginPath();x.moveTo(P[l[0]][0],P[l[0]][1]);x.lineTo(P[l[1]][0],P[l[1]][1]);x.stroke()}
+ if(shown<E.length){shown=(now-t0)/1000*Math.max(18,E.length/7);cnt.innerHTML="Strut <b>"+Math.min(E.length,Math.floor(shown)+1)+"</b> of <b>"+E.length+"</b>, from the ground up.";if(shown>=E.length){shown=1e9;gen(+fq.value)}}
+ requestAnimationFrame(frame)}
+fq.addEventListener("input",function(){shown=1e9;gen(+fq.value)});
+bld.addEventListener("click",function(){shown=0;t0=performance.now()});
+cv.addEventListener("pointerdown",function(e){drag=true;lx=e.clientX;cv.classList.add("drag")});
+addEventListener("pointermove",function(e){if(drag){var d=e.clientX-lx;yaw+=d*.006;vy=Math.max(-.02,Math.min(.02,d*.0006))||vy;lx=e.clientX}});
+addEventListener("pointerup",function(){drag=false;cv.classList.remove("drag");if(Math.abs(vy)<.0012)vy=vy<0?-.0025:.0025});
+addEventListener("resize",size);size();gen(3);requestAnimationFrame(frame);
+})();
+</script>
 </body></html>

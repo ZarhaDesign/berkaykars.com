@@ -1,43 +1,161 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
-<title>The Symbiotic Vessel — Berkay Kars</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<style>:root{--c:#D0694A;--b:#0f1a17}*{box-sizing:border-box}html{background:var(--b);scroll-behavior:smooth}body{margin:0;background:var(--b);color:#F1EFE9;font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}
+<title>The Symbiotic Vessel · Berkay Kars</title><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c:#6FB7A8;--b:#0f1a17}
+*{box-sizing:border-box}
+html{background:var(--b);scroll-behavior:smooth}
+body{margin:0;background:var(--b);color:var(--ink);font:400 17px/1.6 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+:root{--ink:#F1ECE3;--soft:rgba(241,236,227,.74);--mute:rgba(241,236,227,.5);--hair:rgba(241,236,227,.15);--pad:clamp(18px,5vw,72px)}
+a{color:inherit;text-decoration:none}img,video,canvas,svg{max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px solid var(--c);outline-offset:3px}
-.bar{position:fixed;z-index:5;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(18px,4vw,40px);font-size:14px;background:linear-gradient(#000a,#0000)}
-.bar a:hover{color:var(--c)}.bar span{color:#B9B6AE;font-size:12px}
-.hero{position:relative;height:min(92vh,900px);min-height:480px;overflow:hidden;background:#0B0B0A}
-.hero video,.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--b) 0,color-mix(in srgb,var(--b) 55%,transparent) 28%,transparent 60%)}
-.hero div{position:absolute;z-index:1;left:0;right:0;bottom:0;max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px) 44px}
-.k{margin:0 0 12px;font-size:13px;color:var(--c)}
-h1{margin:0;font:300 clamp(44px,8vw,120px)/.95 'Inter Tight',Inter,sans-serif;letter-spacing:-.045em}
-.w{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
-.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px clamp(40px,7vw,110px);padding-top:64px;padding-bottom:88px}
-.l{margin:0 0 24px;font:300 clamp(24px,2.8vw,38px)/1.2 'Inter Tight',Inter,sans-serif;letter-spacing:-.02em}
-.intro p{margin:0 0 16px;max-width:620px;font-size:17px;color:#C4C1B9}
-dl{margin:0;border-top:1px solid #ffffff1f}dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid #ffffff1f;font-size:14px}dt{color:#8F8C85}dd{margin:0}
-h2{margin:0 0 20px;font:400 13px/1 Inter,sans-serif;color:#8F8C85}
-.teaser{margin:0 0 72px}.slot{display:flex;align-items:center;gap:12px;padding:18px 20px;border:1px solid #ffffff1f;border-radius:10px;color:#8F8C85;font-size:14px}.slot::before{content:"";width:0;height:0;border-left:9px solid var(--c);border-top:6px solid transparent;border-bottom:6px solid transparent}
-.teaser video{display:block;width:100%;border-radius:10px;background:#111}.teaser.tall video{max-width:460px;aspect-ratio:4/5;height:auto;object-fit:contain}
-.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding-bottom:96px}
-.g figure{margin:0;position:relative;overflow:hidden;border-radius:10px;background:#111;cursor:zoom-in}.g figure:nth-child(3n+1){grid-column:1/-1}
-.g img{display:block;width:100%;height:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.g figure:nth-child(3n+1) img{aspect-ratio:16/8}
-.g figure:hover img{transform:scale(1.03)}
+.bar{position:fixed;z-index:20;left:0;right:0;top:0;background-image:linear-gradient(rgba(0,0,0,.5),transparent);text-shadow:0 1px 10px rgba(0,0,0,.6);display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px var(--pad);font-size:15px;transition:background-color .4s,border-color .4s;border-bottom:1px solid transparent}
+.bar.stuck{background-image:none;text-shadow:none;background-color:color-mix(in srgb,var(--b) 78%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom-color:var(--hair)}
+.brand{display:inline-flex;align-items:center;gap:11px;font-weight:500}.mk{height:21px;width:auto;display:block}
+.bar nav{display:flex;gap:clamp(14px,2.4vw,30px);color:var(--soft)}.bar nav a{padding:8px 0}.bar nav a:hover{color:var(--ink)}
+.w{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.kick{margin:0 0 14px;font-size:15px;color:var(--c)}
+h1{margin:0;font:300 clamp(46px,9vw,136px)/.92 Jost,sans-serif;letter-spacing:-.03em}h1 b{font-weight:600}
+h2{margin:0 0 18px;font:300 clamp(30px,4.2vw,58px)/1.02 Jost,sans-serif;letter-spacing:-.02em}h2 b{font-weight:600}
+h3{margin:0 0 8px;font:500 19px/1.3 Jost,sans-serif}
+.lead{margin:0 0 22px;font:300 clamp(22px,2.5vw,34px)/1.25 Jost,sans-serif;letter-spacing:-.01em}
+p{margin:0 0 16px}.t{color:var(--soft);max-width:640px}.sm{font-size:14.5px;color:var(--mute)}
+.sec{padding-top:clamp(64px,10vw,130px)}
+.two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px clamp(36px,7vw,110px);align-items:start}
+dl.f{margin:0;border-top:1px solid var(--hair)}dl.f div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--hair);font-size:15.5px}dl.f dt{color:var(--mute)}dl.f dd{margin:0}
+.chip{padding:9px 16px;border:1px solid var(--hair);border-radius:999px;background:none;font-size:15px;color:var(--soft);transition:background-color .25s,color .25s,border-color .25s}
+.chip:hover{color:var(--ink);border-color:var(--mute)}.chip[aria-pressed=true],.chip.on{background:var(--ink);color:var(--b);border-color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:none;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:var(--hair)}
+input[type=range]::-moz-range-track{height:2px;background:var(--hair)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-10px;border-radius:50%;background:var(--c);border:0}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--c);border:0}
+.film{position:relative;border-radius:12px;overflow:hidden;background:#000}.film video{display:block;width:100%}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.g figure{margin:0;position:relative;overflow:hidden;border-radius:10px;background:#111;cursor:zoom-in}.g .wide{grid-column:1/-1}
+.g img{display:block;width:100%;height:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.g figure:hover img{transform:scale(1.03)}
 .g .d{background:#F4F2EC}.g .d img{object-fit:contain}.g .d figcaption{background:none;color:#333}
-.g figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;font-size:13px;background:linear-gradient(0deg,#000b,#0000)}
-.next{position:relative;display:block;height:min(60vh,520px);overflow:hidden;background:#0B0B0A}
-.next img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;transition:opacity .5s,transform 1.2s cubic-bezier(.2,.7,.2,1)}.next:hover img{opacity:.8;transform:scale(1.03)}
-.next div{position:absolute;left:0;right:0;bottom:0;max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px) 40px}
-.next small{display:block;margin-bottom:8px;font-size:13px;color:#C4C1B9}.next b{font:300 clamp(36px,6vw,84px)/1 'Inter Tight',Inter,sans-serif;letter-spacing:-.04em}
-.lb{position:fixed;inset:0;z-index:9;display:none;align-items:center;justify-content:center;padding:3vmin;background:#000e;cursor:zoom-out}.lb.on{display:flex}.lb img{max-width:100%;max-height:100%;border-radius:6px}
-@media (max-width:820px){.intro{grid-template-columns:1fr;padding-top:40px;padding-bottom:56px}.g{grid-template-columns:1fr}.g img,.g figure:nth-child(3n+1) img{aspect-ratio:3/2}.bar span{display:none}}</style></head><body>
-<nav class="bar"><a href="../">← Berkay Kars</a><span>Preview · not yet public</span><a href="makina.html">Next: Makina →</a></nav>
-<header class="hero"><img src="m/symbiotic-vessel-1.jpg" alt=""><div><p class="k">Research</p><h1>The Symbiotic Vessel</h1></div></header>
-<main class="w">
-<section class="intro"><div><p class="l">A paper on what happens when intelligence moves into the home.</p><p>Don Ihde sorts our relations with technology into four bands: embodiment, hermeneutic, alterity and background. The AI house can settle into any of them, and Langdon Winner’s point holds: whichever it settles into, that arrangement has politics.</p></div><dl><div><dt>Author</dt><dd>Berkay Kars</dd></div><div><dt>Type</dt><dd>Paper</dd></div><div><dt>Status</dt><dd>Under review</dd></div><div><dt>Film</dt><dd>In production</dd></div></dl></section>
-<section class="teaser" id="teaser"><h2>The Vessel · short film · 5 min</h2><video src="m/symbiotic-vessel-film.mp4" poster="m/symbiotic-vessel-film.jpg" controls playsinline preload="none"></video></section>
-<section><h2>Images</h2><div class="g"><figure class=d><img src="m/symbiotic-vessel-2.jpg" alt="The Symbiotic Vessel: Figure 1" loading="lazy"><figcaption>Figure 1</figcaption></figure><figure class=d><img src="m/symbiotic-vessel-3.jpg" alt="The Symbiotic Vessel: Figure 2" loading="lazy"><figcaption>Figure 2</figcaption></figure><figure class=d><img src="m/symbiotic-vessel-4.jpg" alt="The Symbiotic Vessel: Figure 3" loading="lazy"><figcaption>Figure 3</figcaption></figure><figure class=d><img src="m/symbiotic-vessel-5.jpg" alt="The Symbiotic Vessel: Figure 4" loading="lazy"><figcaption>Figure 4</figcaption></figure></div></section>
+.g figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;font-size:14px;background:linear-gradient(0deg,#000b,#0000)}
+.lb{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;padding:3vmin;background:#000e;cursor:zoom-out}.lb.on{display:flex}.lb img{max-width:100%;max-height:100%;border-radius:6px}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.foot{margin-top:clamp(80px,12vw,150px);border-top:1px solid var(--hair)}
+.foot .w{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.foot a{display:block;padding:34px 0 40px;transition:color .25s}.foot a+a{text-align:right;border-left:1px solid var(--hair);padding-left:24px}
+.foot small{display:block;font-size:14px;color:var(--mute);margin-bottom:6px}.foot b{font:300 clamp(24px,3.6vw,48px)/1.05 Jost,sans-serif;letter-spacing:-.02em}
+.foot a:hover b{color:var(--c)}
+.end{padding:18px var(--pad) 28px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute);border-top:1px solid var(--hair)}.end a:hover{color:var(--ink)}
+@media (max-width:820px){body{font-size:16px}.two{grid-template-columns:1fr}.g{grid-template-columns:1fr}.bar nav .hide{display:none}.foot b{font-size:22px}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.hero{position:relative;min-height:min(92vh,880px);display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;right:0;top:0;width:min(58vw,880px);height:100%;object-fit:cover;opacity:.5;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--b) 2%,transparent 45%)}
+.hero .w{position:relative;z-index:1;width:100%;padding-top:140px;padding-bottom:56px}
+.hero h1{max-width:11ch}
+.tam{margin-top:30px;border-top:1px solid var(--hair)}
+.row{display:grid;grid-template-columns:150px 200px minmax(0,1fr);gap:20px;align-items:center;padding:14px 0;border-bottom:1px solid var(--hair)}
+.row h3{margin:0;font:400 22px/1 Jost,sans-serif}.row.ai h3{color:var(--c)}
+.row svg{display:block;width:200px;height:84px}
+.row p{margin:0;color:var(--soft);font-size:18px;transition:opacity .3s}
+.row .dot{transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .5s}
+.row .inw{transition:opacity .6s .25s}.row .glow{transition:opacity .8s}
+.stg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}.stg .chip{border-radius:10px;padding:14px 12px;text-align:left}.stg small{display:block;font-size:13px;opacity:.6}
+.evo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px clamp(28px,6vw,90px);margin-top:28px;align-items:start}
+.steps{display:flex;flex-direction:column;border-top:1px solid var(--hair)}
+.steps button{display:flex;gap:16px;align-items:baseline;padding:16px 0;background:none;border:0;border-bottom:1px solid var(--hair);text-align:left;font:300 clamp(22px,2.6vw,32px)/1.1 Jost,sans-serif;color:var(--mute);transition:color .3s,padding .3s}
+.steps button span{font-size:15px;width:18px;color:var(--mute)}
+.steps button:hover{color:var(--soft)}.steps button[aria-pressed=true]{color:var(--ink);padding-left:10px}
+.fac{display:grid;grid-template-columns:100px 1fr;gap:12px 16px;align-items:center;margin:0 0 22px}
+.fac span{color:var(--soft)}
+.sw{position:relative;display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--hair);border-radius:999px;font-size:14.5px;overflow:hidden}
+.sw i{position:relative;z-index:1;font-style:normal;text-align:center;padding:8px 6px;color:var(--mute);transition:color .4s}
+.sw::before{content:"";position:absolute;top:3px;bottom:3px;left:3px;width:calc(50% - 3px);border-radius:999px;background:var(--ink);transition:transform .55s cubic-bezier(.2,.7,.2,1),background-color .5s}
+.sw:not(.obj) i:first-child,.sw.obj i:last-child{color:var(--b)}
+.sw.obj::before{transform:translateX(100%);background:var(--c)}
+#evt{min-height:150px}#evt p{color:var(--soft)}#evt b{color:var(--ink);font-weight:500}
+.ihde{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:26px}
+.ihde button{padding:18px 16px 20px;border:1px solid var(--hair);border-radius:12px;background:none;text-align:left;transition:border-color .3s,background-color .3s}
+.ihde button b{display:block;font:400 22px/1.1 Jost,sans-serif;margin-bottom:10px}.ihde button span{display:block;font-size:15px;color:var(--mute);line-height:1.45}
+.ihde button:hover,.ihde button[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 9%,transparent)}.ihde button[aria-pressed=true] span{color:var(--soft)}
+@media (max-width:820px){.hero img{width:100%;opacity:.28}.row{grid-template-columns:1fr 150px;gap:6px 12px}.row svg{width:150px;height:63px;grid-row:1/3;grid-column:2}.row p{font-size:16px}.evo{grid-template-columns:1fr}.ihde{grid-template-columns:1fr 1fr}.stg .chip{padding:10px 8px;font-size:14px}}
+</style></head><body>
+<header class="bar" id="bar"><a class="brand" href="../" aria-label="Berkay Kars, home"><svg class="mk" viewBox="0 0 92 100" aria-hidden="true"><defs><clipPath id="mkc"><rect x="30.3" y="0" width="100" height="100"/></clipPath></defs><g fill="none" stroke="currentColor" stroke-width="9"><path d="M4.5 0V100"/><path d="M4.5 4.5H24A21.25 21.25 0 0 1 24 47H4.5"/><path d="M4.5 47H27A24.25 24.25 0 0 1 27 95.5H4.5"/><path clip-path="url(#mkc)" d="M89.3 -8L39.3 47L93.3 108"/></g></svg><span>Berkay Kars</span></a><nav aria-label="Pages"><a class="hide" href="../#work">All work</a><a href="the-third-house.html">Next: The Third House →</a></nav></header>
+<main>
+<section class="hero"><img src="m/symbiotic-vessel-1.jpg" alt="">
+<div class="w"><p class="kick">Research · paper under review</p><h1>Intelligence is the <b>fourth utility.</b></h1></div></section>
+
+<section class="w sec"><div class="two">
+<div><p class="lead">The Symbiotic Vessel is a postphenomenological analysis of what happens when artificial intelligence moves into the home.</p>
+<p class="t">Every house built today is designed as if intelligence did not exist. Architects draw passive enclosures and hand them to the technology industry to fill with sensors, cameras and automation afterwards. Water, electricity and data each changed architectural practice when they became building systems. Intelligence is next.</p></div>
+<dl class="f"><div><dt>Author</dt><dd>Berkay Kars</dd></div><div><dt>Type</dt><dd>Paper</dd></div><div><dt>Status</dt><dd>Under review</dd></div><div><dt>Built case</dt><dd><a href="the-third-house.html" style="border-bottom:1px solid var(--hair)">The Third House →</a></dd></div></dl>
+</div></section>
+
+<section class="w sec rv" aria-labelledby="t4"><h2 id="t4">The four <b>tamings</b></h2>
+<p class="t">Each new utility entered the house the same way: first as a novelty in the middle of the room, then in a place of its own, then out of sight in the walls. Step through the three stages.</p>
+<div class="stg" role="group" aria-label="Stage"><button class="chip" type="button" data-s="0" aria-pressed="true"><small>Stage 1</small>Visible novelty</button><button class="chip" type="button" data-s="1" aria-pressed="false"><small>Stage 2</small>Dedicated zone</button><button class="chip" type="button" data-s="2" aria-pressed="false"><small>Stage 3</small>Hidden infrastructure</button></div>
+<div class="tam" id="tam"></div>
+</section>
+
+<section class="w sec rv" aria-labelledby="ev"><h2 id="ev">From tools to <b>systems agency</b></h2>
+<p class="t">What each generation of technology takes off human hands. The last step is different in kind: it takes the deciding.</p>
+<div class="evo"><div class="steps" id="steps"></div>
+<div><div class="fac"><span>Energy</span><div class="sw" id="f0"><i>Human</i><i>Objectified</i></div><span>Intellect</span><div class="sw" id="f1"><i>Human</i><i>Objectified</i></div><span>Judgment</span><div class="sw" id="f2"><i>Human</i><i>Objectified</i></div></div>
+<div id="evt" aria-live="polite"></div></div></div>
+</section>
+
+<section class="w sec rv" aria-labelledby="ih"><h2 id="ih">Four ways to <b>live with it</b></h2>
+<p class="t">Don Ihde sorts our relations with technology into four kinds. The AI house can settle into any of them, and Langdon Winner’s point holds: whichever it settles into, that arrangement has politics.</p>
+<div class="ihde" id="ihde">
+<button type="button" aria-pressed="true"><b>Embodiment</b><span>Technology you act through until you stop noticing it. Ihde’s example: a pair of glasses.</span></button>
+<button type="button" aria-pressed="false"><b>Hermeneutic</b><span>Technology you read in order to know the world. Ihde’s example: a thermometer.</span></button>
+<button type="button" aria-pressed="false"><b>Alterity</b><span>Technology you address as if it were someone. A voice that answers back.</span></button>
+<button type="button" aria-pressed="false"><b>Background</b><span>Technology that shapes the room without asking for attention. The heating, once it works.</span></button>
+</div></section>
+
+<section class="w sec rv"><h2>The <b>film</b></h2>
+<p class="t">The Vessel, a five-minute short set in The Third House.</p>
+<div class="film"><video src="m/symbiotic-vessel-film.mp4" poster="m/symbiotic-vessel-film.jpg" controls playsinline preload="none"></video></div></section>
+
+<section class="w sec rv"><h2>Figures from <b>the paper</b></h2>
+<div class="g">
+<figure class="d wide"><img src="m/symbiotic-vessel-5.jpg" alt="The four tamings: the spatial trajectory of domestic technology" loading="lazy" style="aspect-ratio:2/1"></figure>
+<figure class="d wide"><img src="m/symbiotic-vessel-4.jpg" alt="The evolution of technical relief: from tools to systems agency" loading="lazy" style="aspect-ratio:16/9"></figure>
+<figure class="d"><img src="m/symbiotic-vessel-3.jpg" alt="The dissolution of the domestic triad" loading="lazy"></figure>
+<figure class="d"><img src="m/symbiotic-vessel-2.jpg" alt="The new domestic reality in 2026" loading="lazy"></figure>
+</div></section>
 </main>
-<a class="next" href="makina.html"><img src="m/makina-1.jpg" alt="" loading="lazy"><div><small>Next · Concepts</small><b>Makina →</b></div></a>
+<footer class="foot"><div class="w"><a href="yuva.html"><small>← Professional</small><b>Yuva</b></a><a href="the-third-house.html"><small>Research →</small><b>The Third House</b></a></div>
+<div class="end"><span>© 2026 Berkay Kars</span><span><a href="mailto:design@berkaykars.com?subject=The%20Symbiotic%20Vessel">design@berkaykars.com</a></span></div></footer>
 <div class="lb" id="lb"><img alt=""></div>
-<script>(function(){var lb=document.getElementById('lb'),im=lb.firstChild;[].forEach.call(document.querySelectorAll('.g figure'),function(f){f.addEventListener('click',function(){var s=f.querySelector('img');im.src=s.src;im.alt=s.alt;lb.classList.add('on')})});lb.addEventListener('click',function(){lb.classList.remove('on')});addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight')location.href='makina.html';if(e.key==='ArrowLeft')location.href='growing-shield.html'})})();</script>
+<script>(function(){var b=document.getElementById("bar");function f(){b.classList.toggle("stuck",scrollY>24)}addEventListener("scroll",f,{passive:true});f();
+var lb=document.getElementById("lb"),li=lb.firstChild;document.querySelectorAll(".g figure").forEach(function(x){x.addEventListener("click",function(){var s=x.querySelector("img");li.src=s.getAttribute("data-full")||s.src;li.alt=s.alt;lb.classList.add("on")})});
+lb.addEventListener("click",function(){lb.classList.remove("on")});
+addEventListener("keydown",function(e){if(e.target.matches("input,textarea,select"))return;if(e.key==="Escape")lb.classList.remove("on")});
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});document.querySelectorAll(".rv").forEach(function(x){io.observe(x)})}else{document.querySelectorAll(".rv").forEach(function(x){x.classList.add("in")})}
+})();</script>
+<script>
+(function(){
+var T=[["Water",["Communal well","Hand pump in the kitchen","Pipes hidden in the wall cavity"]],["Power",["Naked bulb on a table","Standing lamp fixture","Wiring grid behind the drywall"]],["Information",["Radio console, as furniture","Television as the focal wall","Wi-Fi, dissolved into the air"]],["Intelligence",["Smart speaker on the counter","Sensor panel on the wall","The system dissolves into the architectural envelope"]]];
+var tam=document.getElementById("tam"),rows=[];
+T.forEach(function(t,i){var ai=i===3,c=ai?"var(--c)":"#F1ECE3";
+ var d=document.createElement("div");d.className="row"+(ai?" ai":"");
+ d.innerHTML='<h3>'+t[0]+'</h3><svg viewBox="0 0 200 84" aria-hidden="true"><path d="M8 76V10H150" fill="none" stroke="'+c+'" stroke-width="1.2" opacity=".5"/><path d="M4 76H196" stroke="'+c+'" stroke-width="1.2" opacity=".5"/><rect x="150" y="10" width="26" height="66" fill="'+c+'" opacity=".13"/><path d="M150 10V76M176 10V76" stroke="'+c+'" stroke-width="1.2" opacity=".5"/><rect class="glow" x="8" y="10" width="168" height="66" fill="none" stroke="'+c+'" stroke-width="2" stroke-dasharray="2 5" opacity="0"/><path class="inw" d="M163 14V72" stroke="'+c+'" stroke-width="3" opacity="0"/><circle class="dot" cx="70" cy="56" r="9" fill="'+c+'"/></svg><p></p>';
+ tam.appendChild(d);rows.push(d)});
+var sb=document.querySelectorAll(".stg .chip");
+function stage(s){sb.forEach(function(b,i){b.setAttribute("aria-pressed",i===s)});
+ rows.forEach(function(r,i){var dot=r.querySelector(".dot"),p=r.querySelector("p");
+  dot.style.transform=s===0?"none":s===1?"translate(66px,0)":"translate(93px,-14px) scale(.3)";dot.style.opacity=s===2?0:1;
+  r.querySelector(".inw").style.opacity=s===2?.9:0;r.querySelector(".glow").style.opacity=(s===2&&i===3)?.8:0;
+  p.style.opacity=0;setTimeout(function(){p.textContent=T[i][1][s];p.style.opacity=1},180)})}
+sb.forEach(function(b){b.addEventListener("click",function(){stage(+b.getAttribute("data-s"))})});stage(0);
+
+var E=[["The tool",[0,0,0],"<b>Energy and intellect are human.</b> The person provides both the physical power and the direction. A hammer does nothing on its own."],["The machine",[1,0,0],"<b>Energy is handed over.</b> Physical effort is replaced by engineered force, plumbing and grids, but people still direct the process."],["The automaton",[1,1,0],"<b>Energy and intellect are handed over.</b> Thermostats and timers need no ongoing thought. They execute rules someone set in advance."],["Systems agency",[1,1,1],"<b>Judgment itself is handed over.</b> AI-driven systems decide the goals and rules of action. Technology stops relieving people of execution and starts relieving them of decision-making."]];
+var st=document.getElementById("steps"),ev=document.getElementById("evt"),bs=[];
+E.forEach(function(e,i){var b=document.createElement("button");b.type="button";b.innerHTML="<span>"+(i+1)+"</span>"+e[0];b.addEventListener("click",function(){go(i)});b.addEventListener("mouseenter",function(){go(i)});st.appendChild(b);bs.push(b)});
+function go(i){bs.forEach(function(b,k){b.setAttribute("aria-pressed",k===i)});E[i][1].forEach(function(v,k){document.getElementById("f"+k).classList.toggle("obj",!!v)});ev.innerHTML="<p>"+E[i][2]+"</p>"}
+go(0);
+var ib=document.querySelectorAll("#ihde button");ib.forEach(function(b){b.addEventListener("click",function(){ib.forEach(function(x){x.setAttribute("aria-pressed",x===b)})})});
+})();
+</script>
 </body></html>

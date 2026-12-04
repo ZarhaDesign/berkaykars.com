@@ -1,43 +1,154 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
-<title>ZARHA Design — Berkay Kars</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<style>:root{--c:#C9A15A;--b:#1d190f}*{box-sizing:border-box}html{background:var(--b);scroll-behavior:smooth}body{margin:0;background:var(--b);color:#F1EFE9;font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}
+<title>ZARHA Design · Berkay Kars</title><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>:root{--c:#C9A15A;--b:#1d190f}
+*{box-sizing:border-box}
+html{background:var(--b);scroll-behavior:smooth}
+body{margin:0;background:var(--b);color:var(--ink);font:400 17px/1.6 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+:root{--ink:#F1ECE3;--soft:rgba(241,236,227,.74);--mute:rgba(241,236,227,.5);--hair:rgba(241,236,227,.15);--pad:clamp(18px,5vw,72px)}
+a{color:inherit;text-decoration:none}img,video,canvas,svg{max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px solid var(--c);outline-offset:3px}
-.bar{position:fixed;z-index:5;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(18px,4vw,40px);font-size:14px;background:linear-gradient(#000a,#0000)}
-.bar a:hover{color:var(--c)}.bar span{color:#B9B6AE;font-size:12px}
-.hero{position:relative;height:min(92vh,900px);min-height:480px;overflow:hidden;background:#0B0B0A}
-.hero video,.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--b) 0,color-mix(in srgb,var(--b) 55%,transparent) 28%,transparent 60%)}
-.hero div{position:absolute;z-index:1;left:0;right:0;bottom:0;max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px) 44px}
-.k{margin:0 0 12px;font-size:13px;color:var(--c)}
-h1{margin:0;font:300 clamp(44px,8vw,120px)/.95 'Inter Tight',Inter,sans-serif;letter-spacing:-.045em}
-.w{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
-.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px clamp(40px,7vw,110px);padding-top:64px;padding-bottom:88px}
-.l{margin:0 0 24px;font:300 clamp(24px,2.8vw,38px)/1.2 'Inter Tight',Inter,sans-serif;letter-spacing:-.02em}
-.intro p{margin:0 0 16px;max-width:620px;font-size:17px;color:#C4C1B9}
-dl{margin:0;border-top:1px solid #ffffff1f}dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid #ffffff1f;font-size:14px}dt{color:#8F8C85}dd{margin:0}
-h2{margin:0 0 20px;font:400 13px/1 Inter,sans-serif;color:#8F8C85}
-.teaser{margin:0 0 72px}.slot{display:flex;align-items:center;gap:12px;padding:18px 20px;border:1px solid #ffffff1f;border-radius:10px;color:#8F8C85;font-size:14px}.slot::before{content:"";width:0;height:0;border-left:9px solid var(--c);border-top:6px solid transparent;border-bottom:6px solid transparent}
-.teaser video{display:block;width:100%;border-radius:10px;background:#111}.teaser.tall video{max-width:460px;aspect-ratio:4/5;height:auto;object-fit:contain}
-.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding-bottom:96px}
-.g figure{margin:0;position:relative;overflow:hidden;border-radius:10px;background:#111;cursor:zoom-in}.g figure:nth-child(3n+1){grid-column:1/-1}
-.g img{display:block;width:100%;height:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.g figure:nth-child(3n+1) img{aspect-ratio:16/8}
-.g figure:hover img{transform:scale(1.03)}
+.bar{position:fixed;z-index:20;left:0;right:0;top:0;background-image:linear-gradient(rgba(0,0,0,.5),transparent);text-shadow:0 1px 10px rgba(0,0,0,.6);display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px var(--pad);font-size:15px;transition:background-color .4s,border-color .4s;border-bottom:1px solid transparent}
+.bar.stuck{background-image:none;text-shadow:none;background-color:color-mix(in srgb,var(--b) 78%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom-color:var(--hair)}
+.brand{display:inline-flex;align-items:center;gap:11px;font-weight:500}.mk{height:21px;width:auto;display:block}
+.bar nav{display:flex;gap:clamp(14px,2.4vw,30px);color:var(--soft)}.bar nav a{padding:8px 0}.bar nav a:hover{color:var(--ink)}
+.w{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.kick{margin:0 0 14px;font-size:15px;color:var(--c)}
+h1{margin:0;font:300 clamp(46px,9vw,136px)/.92 Jost,sans-serif;letter-spacing:-.03em}h1 b{font-weight:600}
+h2{margin:0 0 18px;font:300 clamp(30px,4.2vw,58px)/1.02 Jost,sans-serif;letter-spacing:-.02em}h2 b{font-weight:600}
+h3{margin:0 0 8px;font:500 19px/1.3 Jost,sans-serif}
+.lead{margin:0 0 22px;font:300 clamp(22px,2.5vw,34px)/1.25 Jost,sans-serif;letter-spacing:-.01em}
+p{margin:0 0 16px}.t{color:var(--soft);max-width:640px}.sm{font-size:14.5px;color:var(--mute)}
+.sec{padding-top:clamp(64px,10vw,130px)}
+.two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px clamp(36px,7vw,110px);align-items:start}
+dl.f{margin:0;border-top:1px solid var(--hair)}dl.f div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--hair);font-size:15.5px}dl.f dt{color:var(--mute)}dl.f dd{margin:0}
+.chip{padding:9px 16px;border:1px solid var(--hair);border-radius:999px;background:none;font-size:15px;color:var(--soft);transition:background-color .25s,color .25s,border-color .25s}
+.chip:hover{color:var(--ink);border-color:var(--mute)}.chip[aria-pressed=true],.chip.on{background:var(--ink);color:var(--b);border-color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:none;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:var(--hair)}
+input[type=range]::-moz-range-track{height:2px;background:var(--hair)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-10px;border-radius:50%;background:var(--c);border:0}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--c);border:0}
+.film{position:relative;border-radius:12px;overflow:hidden;background:#000}.film video{display:block;width:100%}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.g figure{margin:0;position:relative;overflow:hidden;border-radius:10px;background:#111;cursor:zoom-in}.g .wide{grid-column:1/-1}
+.g img{display:block;width:100%;height:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.g figure:hover img{transform:scale(1.03)}
 .g .d{background:#F4F2EC}.g .d img{object-fit:contain}.g .d figcaption{background:none;color:#333}
-.g figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;font-size:13px;background:linear-gradient(0deg,#000b,#0000)}
-.next{position:relative;display:block;height:min(60vh,520px);overflow:hidden;background:#0B0B0A}
-.next img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;transition:opacity .5s,transform 1.2s cubic-bezier(.2,.7,.2,1)}.next:hover img{opacity:.8;transform:scale(1.03)}
-.next div{position:absolute;left:0;right:0;bottom:0;max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px) 40px}
-.next small{display:block;margin-bottom:8px;font-size:13px;color:#C4C1B9}.next b{font:300 clamp(36px,6vw,84px)/1 'Inter Tight',Inter,sans-serif;letter-spacing:-.04em}
-.lb{position:fixed;inset:0;z-index:9;display:none;align-items:center;justify-content:center;padding:3vmin;background:#000e;cursor:zoom-out}.lb.on{display:flex}.lb img{max-width:100%;max-height:100%;border-radius:6px}
-@media (max-width:820px){.intro{grid-template-columns:1fr;padding-top:40px;padding-bottom:56px}.g{grid-template-columns:1fr}.g img,.g figure:nth-child(3n+1) img{aspect-ratio:3/2}.bar span{display:none}}</style></head><body>
-<nav class="bar"><a href="../">← Berkay Kars</a><span>Preview · not yet public</span><a href="yuva.html">Next: Yuva →</a></nav>
-<header class="hero"><video src="m/zarha-design.mp4" poster="m/zarha-design-poster.jpg" autoplay muted loop playsinline></video><div><p class="k">Professional</p><h1>ZARHA Design</h1></div></header>
-<main class="w">
-<section class="intro"><div><p class="l">An architectural design and procurement studio.</p><p>Drawings are made in Los Angeles; furniture, stone, lighting and millwork are sourced and made through a manufacturing network in Turkey.</p><p>The studio works for owners and alongside other architecture and interior firms: visualization, design production and a supply chain under one roof.</p></div><dl><div><dt>Role</dt><dd>Co-founder, design</dd></div><div><dt>Founded</dt><dd>2017</dd></div><div><dt>Offices</dt><dd>Los Angeles, Istanbul</dd></div><div><dt>Press</dt><dd>AD India, ELLE Decor India, The Hindu</dd></div></dl></section>
-<section class="teaser tall" id="teaser"><h2>Project Hub reel · 33 s</h2><video src="m/zarha-design-teaser.mp4" poster="m/zarha-design-teaser.jpg" controls playsinline preload="none"></video></section>
-<section><h2>Images</h2><div class="g"><figure><img src="m/zarha-design-1.jpg" alt="ZARHA Design: Hürrem’s, Mumbai" loading="lazy"><figcaption>Hürrem’s, Mumbai</figcaption></figure></div></section>
+.g figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;font-size:14px;background:linear-gradient(0deg,#000b,#0000)}
+.lb{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;padding:3vmin;background:#000e;cursor:zoom-out}.lb.on{display:flex}.lb img{max-width:100%;max-height:100%;border-radius:6px}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.foot{margin-top:clamp(80px,12vw,150px);border-top:1px solid var(--hair)}
+.foot .w{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.foot a{display:block;padding:34px 0 40px;transition:color .25s}.foot a+a{text-align:right;border-left:1px solid var(--hair);padding-left:24px}
+.foot small{display:block;font-size:14px;color:var(--mute);margin-bottom:6px}.foot b{font:300 clamp(24px,3.6vw,48px)/1.05 Jost,sans-serif;letter-spacing:-.02em}
+.foot a:hover b{color:var(--c)}
+.end{padding:18px var(--pad) 28px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute);border-top:1px solid var(--hair)}.end a:hover{color:var(--ink)}
+@media (max-width:820px){body{font-size:16px}.two{grid-template-columns:1fr}.g{grid-template-columns:1fr}.bar nav .hide{display:none}.foot b{font-size:22px}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.hero{position:relative;height:min(94vh,920px);min-height:520px;overflow:hidden;background:#0b0905}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--b) 0,rgba(29,25,15,.4) 34%,transparent 62%)}
+.hero .w{position:absolute;z-index:1;left:0;right:0;bottom:0;padding-bottom:46px}
+.hero .tag{margin:18px 0 0;font:300 clamp(20px,2.4vw,30px)/1.2 Jost,sans-serif;color:var(--soft)}
+#dots{position:relative;margin-top:26px}
+#dots i{position:absolute;left:0;top:0;width:9px;height:9px;border-radius:50%;background:var(--ink);transition:transform .9s cubic-bezier(.2,.7,.2,1),background-color .6s}
+#dots span{position:absolute;left:0;font-size:15.5px;color:var(--soft);white-space:nowrap;transition:opacity .4s}#dots span b{font-weight:400;color:var(--mute);margin-left:8px}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:30px;border-top:1px solid var(--hair);position:relative}
+.flow::before{content:"";position:absolute;top:-1px;left:0;height:2px;width:calc(var(--p,0) * 100% / 6 + 100% / 6);background:var(--c);transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.flow button{padding:16px 10px 16px 0;background:none;border:0;text-align:left;color:var(--mute);transition:color .3s}
+.flow button small{display:block;font-size:14px;margin-bottom:4px}.flow button b{font:400 17px/1.2 Jost,sans-serif}
+.flow button:hover{color:var(--soft)}.flow button[aria-pressed=true]{color:var(--ink)}
+#ft{min-height:96px;margin-top:10px;font:300 clamp(22px,2.6vw,32px)/1.25 Jost,sans-serif;max-width:900px}
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 18px;margin-top:26px}
+.work figure{margin:0;transition:opacity .45s,transform .45s}.work figure.off{opacity:.14;transform:scale(.97)}
+.work img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;cursor:zoom-in}
+.work figcaption{padding-top:10px;font-size:16.5px}.work figcaption span{display:block;font-size:14.5px;color:var(--mute)}
+.press{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.press a{display:block;padding:22px 20px 24px;border:1px solid var(--hair);border-radius:12px;transition:border-color .3s,background-color .3s}
+.press a:hover{border-color:var(--c);background:color-mix(in srgb,var(--c) 8%,transparent)}
+.press b{display:block;font:400 24px/1.1 Jost,sans-serif;margin-bottom:10px}.press span{display:block;color:var(--soft);font-size:15.5px}.press small{display:block;margin-top:12px;color:var(--mute);font-size:14px}
+.reel{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:28px clamp(28px,6vw,90px);align-items:center}
+.reel video{display:block;width:100%;aspect-ratio:4/5;border-radius:12px;background:#000}
+@media (max-width:820px){.flow{grid-template-columns:repeat(3,1fr)}.flow::before{display:none}.flow button{border-bottom:1px solid var(--hair);padding:12px 8px 12px 0}.work{grid-template-columns:1fr 1fr;gap:22px 12px}.press{grid-template-columns:1fr}.reel{grid-template-columns:1fr}}
+</style></head><body>
+<header class="bar" id="bar"><a class="brand" href="../" aria-label="Berkay Kars, home"><svg class="mk" viewBox="0 0 92 100" aria-hidden="true"><defs><clipPath id="mkc"><rect x="30.3" y="0" width="100" height="100"/></clipPath></defs><g fill="none" stroke="currentColor" stroke-width="9"><path d="M4.5 0V100"/><path d="M4.5 4.5H24A21.25 21.25 0 0 1 24 47H4.5"/><path d="M4.5 47H27A24.25 24.25 0 0 1 27 95.5H4.5"/><path clip-path="url(#mkc)" d="M89.3 -8L39.3 47L93.3 108"/></g></svg><span>Berkay Kars</span></a><nav aria-label="Pages"><a class="hide" href="../#work">All work</a><a href="yuva.html">Next: Yuva →</a></nav></header>
+<main>
+<section class="hero"><video src="m/zarha-design.mp4" poster="m/zarha-design-poster.jpg" autoplay muted loop playsinline></video>
+<div class="w"><p class="kick">Professional · since 2017</p><h1>ZARHA <b>Design</b></h1><p class="tag">Design it. Source it. Build it.</p></div></section>
+
+<section class="w sec"><div class="two">
+<div><p class="lead">An architectural design and procurement studio, working between Los Angeles and Istanbul.</p>
+<p class="t">Drawings are made in Los Angeles. Furniture, stone, lighting and millwork are sourced and made through a manufacturing network in Turkey.</p>
+<p class="t">The studio works for owners and alongside other architecture and interior firms: visualization, design production and a supply chain under one roof.</p></div>
+<dl class="f"><div><dt>Role</dt><dd>Co-founder, design</dd></div><div><dt>Founded</dt><dd>2017</dd></div><div><dt>Offices</dt><dd>Los Angeles, Istanbul</dd></div><div><dt>Site</dt><dd><a href="https://zarhadesign.com" rel="noopener" style="border-bottom:1px solid var(--hair)">zarhadesign.com ↗</a></dd></div></dl>
+</div></section>
+
+<section class="w sec rv" aria-labelledby="dh"><h2 id="dh">Seventy-three <b>projects</b></h2>
+<p class="t">One dot each. Sort them three ways.</p>
+<div class="chips" role="group" aria-label="Sort projects" style="margin-top:8px"><button class="chip" type="button" data-v="0" aria-pressed="true">By sector</button><button class="chip" type="button" data-v="1" aria-pressed="false">By country</button><button class="chip" type="button" data-v="2" aria-pressed="false">By service</button></div>
+<div id="dots" role="img" aria-label="Seventy-three projects grouped by the chosen category"></div>
+</section>
+
+<section class="w sec rv" aria-labelledby="fh"><h2 id="fh">From site scan to <b>site walk</b></h2>
+<p class="t">One workflow, six steps. The same model carries a project from the first survey to the last revision on site.</p>
+<div class="flow" id="flow"></div><p id="ft" aria-live="polite"></p>
+</section>
+
+<section class="w sec rv" aria-labelledby="wh"><h2 id="wh">Selected <b>work</b></h2>
+<div class="chips" id="wf" role="group" aria-label="Filter work" style="margin-top:8px"></div>
+<div class="work" id="work"></div>
+</section>
+
+<section class="w sec rv" aria-labelledby="ph"><h2 id="ph">In the <b>press</b></h2>
+<p class="t">Hürrem’s, a Turkish café and baklava shop in Mumbai’s Fort district, designed by Özlem Kulaç and Berkay Kars.</p>
+<div class="press">
+<a href="https://www.architecturaldigest.in/content/15-varieties-baklava-beckon-newly-designed-turkish-store-mumbai/" rel="noopener"><b>Architectural Digest India</b><span>Feature on the newly designed store</span><small>December 2019 ↗</small></a>
+<a href="https://elledecor.in/indulge-in-a-melting-pot-of-flavours-ingredients-and-sugary-goodness-at-the-new-turkish-boutique-cafe-hurrems/" rel="noopener"><b>ELLE Decor India</b><span>The new Turkish boutique café</span><small>December 2019 ↗</small></a>
+<a href="https://www.inkl.com/news/turkish-delights-fe89966f-1051-4e3d-a9e7-12f41fc49eec" rel="noopener"><b>The Hindu</b><span>“Turkish delights”</span><small>2019 ↗</small></a>
+</div></section>
+
+<section class="w sec rv"><div class="reel">
+<video src="m/zarha-design-teaser.mp4" poster="m/zarha-design-teaser.jpg" controls playsinline preload="none"></video>
+<div><h2>Project <b>Hub</b></h2><p class="t">A project gets its own site: the latest drawings, the model and the walkthrough, opened from a QR code on the job. This 33-second reel shows one for a house under construction in Los Angeles.</p></div>
+</div></section>
 </main>
-<a class="next" href="yuva.html"><img src="m/yuva-1.jpg" alt="" loading="lazy"><div><small>Next · Professional</small><b>Yuva →</b></div></a>
+<footer class="foot"><div class="w"><a href="bernies-dome.html"><small>← Publication</small><b>Bernie’s Dome</b></a><a href="yuva.html"><small>Professional →</small><b>Yuva</b></a></div>
+<div class="end"><span>© 2026 Berkay Kars</span><span><a href="mailto:design@berkaykars.com?subject=ZARHA%20Design">design@berkaykars.com</a></span></div></footer>
 <div class="lb" id="lb"><img alt=""></div>
-<script>(function(){var lb=document.getElementById('lb'),im=lb.firstChild;[].forEach.call(document.querySelectorAll('.g figure'),function(f){f.addEventListener('click',function(){var s=f.querySelector('img');im.src=s.src;im.alt=s.alt;lb.classList.add('on')})});lb.addEventListener('click',function(){lb.classList.remove('on')});addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight')location.href='yuva.html';if(e.key==='ArrowLeft')location.href='bernies-dome.html'})})();</script>
+<script>(function(){var b=document.getElementById("bar");function f(){b.classList.toggle("stuck",scrollY>24)}addEventListener("scroll",f,{passive:true});f();
+var lb=document.getElementById("lb"),li=lb.firstChild;document.querySelectorAll(".g figure").forEach(function(x){x.addEventListener("click",function(){var s=x.querySelector("img");li.src=s.getAttribute("data-full")||s.src;li.alt=s.alt;lb.classList.add("on")})});
+lb.addEventListener("click",function(){lb.classList.remove("on")});
+addEventListener("keydown",function(e){if(e.target.matches("input,textarea,select"))return;if(e.key==="Escape")lb.classList.remove("on")});
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});document.querySelectorAll(".rv").forEach(function(x){io.observe(x)})}else{document.querySelectorAll(".rv").forEach(function(x){x.classList.add("in")})}
+})();</script>
+<script>
+(function(){
+var G=[[["Residential",37],["Hospitality",18],["Commercial and retail",4],["Education and healthcare",4],["Civic and cultural",3],["Restaurant",3],["Competition",3],["Recreation",1]],
+[["United States",52],["Turkey",11],["Libya",5],["India",1],["Croatia",1],["Competitions abroad",3]],
+[["Design",53],["Source",9],["Design and procure",5],["Visualize",3],["Document",2],["Procure",1]]];
+var box=document.getElementById("dots"),ds=[],labs=[],view=0;
+for(var i=0;i<73;i++){var d=document.createElement("i");box.appendChild(d);ds.push(d)}
+for(i=0;i<8;i++){var s=document.createElement("span");box.appendChild(s);labs.push(s)}
+function lay(){var W=box.clientWidth,small=W<560,lw=small?0:230,step=small?13:15,per=Math.max(8,Math.floor((W-lw-10)/step)),y=0,n=0,g=G[view];
+ labs.forEach(function(l,k){if(g[k]){l.innerHTML=g[k][0]+"<b>"+g[k][1]+"</b>";l.style.top=y+"px";l.style.opacity=1}else l.style.opacity=0;
+  if(g[k]){if(small)y+=24;var c=g[k][1];for(var j=0;j<c;j++){var d=ds[n++];d.style.transform="translate("+(lw+(j%per)*step)+"px,"+(y+6+Math.floor(j/per)*step)+"px)";d.style.backgroundColor=k===0?"var(--c)":"var(--ink)"}y+=Math.ceil(c/per)*step+(small?12:16)}});
+ box.style.height=y+"px"}
+document.querySelectorAll("[data-v]").forEach(function(b){b.addEventListener("click",function(){view=+b.getAttribute("data-v");document.querySelectorAll("[data-v]").forEach(function(x){x.setAttribute("aria-pressed",x===b)});lay()})});
+addEventListener("resize",lay);lay();
+
+var F=[["Field capture","LiDAR, drone and photogrammetry record the site as it is."],["As-built model","The scan becomes a precise 3D model in SketchUp and Revit."],["Design development","Design moves forward in the model, with consultants coordinated against it."],["Construction documents","Permit set, Title 24, specifications and a bill of quantities."],["Client visualization","Real-time photoreal renders, VR and AR, so clients see decisions before they are built."],["Contract administration","Site walk-throughs, RFIs and live revisions, with structure and services checked against the model."]];
+var fl=document.getElementById("flow"),ft=document.getElementById("ft"),fb=[];
+F.forEach(function(f,i){var b=document.createElement("button");b.type="button";b.innerHTML="<small>0"+(i+1)+"</small><b>"+f[0]+"</b>";b.addEventListener("click",function(){go(i)});b.addEventListener("mouseenter",function(){go(i)});fl.appendChild(b);fb.push(b)});
+function go(i){fb.forEach(function(b,k){b.setAttribute("aria-pressed",k===i)});fl.style.setProperty("--p",i);ft.textContent=F[i][1]}go(0);
+
+var WK=[["hyatt","Hyatt Hotel","Tucson, Arizona","Hospitality","An arched lounge with deep seating and timber vaults"],["kenter","Kenter Residence","Santa Monica","Residential","A bright white living room with a staircase"],["joes","Joe’s Jeans","Beverly Hills","Retail","A cream storefront on a shopping street"],["library","Peninsula Center Library","Palos Verdes","Civic","A pergola entrance court in late sun"],["plymouth","Plymouth Residence","Windsor Square, Los Angeles","Residential","A kitchen with an arched range hood and checkered floor"],["miramonte","Miramonte Resort & Spa","Indian Wells, California","Hospitality","A courtyard of olive trees and a long stone bench"],["woodley","Woodley Residence","Encino","Residential","Aerial view of a large house with gardens and a pool"],["cityhall","Redondo Beach City Hall","Redondo Beach","Civic","Aerial view of a civic campus with a round plaza"],["adriatic","Adriatic Hotel","Pula, Croatia","Hospitality","A dark hotel corridor with light slots"],["hiltonank","Hilton Ankara","Ankara, Turkey","Hospitality","A hotel lobby in timber and brass"],["almarj","Al-Marj University, medical campus","Benghazi, Libya","Education","A lecture hall with blue seats and timber walls"],["hurrem","Hürrem’s","Mumbai, India","Restaurant","Diners in red banquettes around a low table"],["zeiss","ZEISS Customer Center","Ankara, Turkey","Retail","A bright office kitchen with people at work"]];
+var wk=document.getElementById("work"),wf=document.getElementById("wf"),figs=[];
+WK.forEach(function(w){var f=document.createElement("figure");f.setAttribute("data-s",w[3]);f.innerHTML='<img src="m/zarha-'+w[0]+'.jpg" alt="'+w[1]+': '+w[4]+'" loading="lazy"><figcaption>'+w[1]+'<span>'+w[2]+' · '+w[3]+'</span></figcaption>';wk.appendChild(f);figs.push(f);
+ f.querySelector("img").addEventListener("click",function(){var lb=document.getElementById("lb");lb.firstChild.src=this.src;lb.firstChild.alt=this.alt;lb.classList.add("on")})});
+["All","Hospitality","Residential","Civic","Retail","Restaurant","Education"].forEach(function(s,i){var b=document.createElement("button");b.className="chip";b.type="button";b.textContent=s;b.setAttribute("aria-pressed",i===0);b.addEventListener("click",function(){wf.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});figs.forEach(function(f){f.classList.toggle("off",s!=="All"&&f.getAttribute("data-s")!==s)})});wf.appendChild(b)});
+})();
+</script>
 </body></html>
