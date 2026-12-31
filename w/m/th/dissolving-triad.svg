@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3400 1180" font-family="Inter, Arial, sans-serif">
+  <defs><marker id="ah" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#a9603f"/></marker>
+  <marker id="ahd" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#6f5230"/></marker></defs>
+  <rect x="0" y="0" width="3400" height="1180" fill="#f3ead9"/>
+  <rect x="0" y="0" width="3400" height="56" fill="#2c2a25"/>
+  <text x="36" y="39" font-size="28" font-weight="800" letter-spacing="1" fill="#f5f0ea">FROM SHELTER TO PARTNER · THE DOMESTIC BOUNDARY DISSOLVES</text>
+  <!-- stable -->
+  <text x="36" y="120" font-size="24" font-weight="800" letter-spacing="1" fill="#2c2a25">YESTERDAY · STABLE CONTAINER</text>
+  <g stroke="#6f5230" fill="none" stroke-width="3"><rect x="36" y="146" width="1240" height="560"/><rect x="106" y="216" width="1100" height="420"/><rect x="186" y="296" width="940" height="260"/></g>
+  <text x="52" y="184" font-size="21" font-weight="700" fill="#8a6b45">DOMESTICITY</text>
+  <text x="122" y="254" font-size="21" font-weight="700" fill="#8a6b45">DOMICILE</text>
+  <text x="202" y="334" font-size="21" font-weight="700" fill="#8a6b45">DOMESTIC</text>
+  <g fill="#6f5230" transform="translate(656,460)"><circle cx="0" cy="-26" r="17"/><path d="M-24,30 Q-24,-4 0,-4 Q24,-4 24,30 Z"/></g>
+  <line x1="-60" y1="430" x2="32" y2="430" stroke="#6f5230" stroke-width="4" marker-end="url(#ahd)"/>
+  <text x="40" y="406" font-size="19" font-weight="600" fill="#6f5230" text-anchor="start"> </text>
+  <text x="36" y="770" font-size="23" font-weight="400" fill="#3a362f">Boundaries solid. A shelter you live safely inside.</text>
+  <!-- permeable -->
+  <text x="1636" y="120" font-size="24" font-weight="800" letter-spacing="1" fill="#a9603f">TOMORROW · PERMEABLE ASSEMBLAGE</text>
+  <g stroke="#a9603f" fill="none" stroke-width="3" stroke-dasharray="12 10"><rect x="1636" y="146" width="1240" height="560"/><rect x="1706" y="216" width="1100" height="420"/><rect x="1786" y="296" width="940" height="260"/></g>
+  <text x="1652" y="184" font-size="21" font-weight="700" fill="#c08a4e">DOMESTICITY</text>
+  <text x="1722" y="254" font-size="21" font-weight="700" fill="#c08a4e">DOMICILE</text>
+  <text x="1802" y="334" font-size="21" font-weight="700" fill="#c08a4e">DOMESTIC</text>
+  <g fill="#a9603f" transform="translate(2096,460)"><circle cx="0" cy="-26" r="17"/><path d="M-24,30 Q-24,-4 0,-4 Q24,-4 24,30 Z"/></g>
+  <g fill="#d8c8a6"><ellipse cx="2740" cy="406" rx="74" ry="44"/><ellipse cx="2680" cy="424" rx="48" ry="30"/><ellipse cx="2796" cy="430" rx="50" ry="28"/></g>
+  <text x="2740" y="412" font-size="18" font-weight="700" fill="#6f5230" text-anchor="middle">CLOUD</text>
+  <line x1="2130" y1="430" x2="2660" y2="424" stroke="#a9603f" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="2158" y="408" font-size="19" font-weight="600" fill="#a9603f">biometric data out</text>
+  <line x1="2660" y1="480" x2="2130" y2="496" stroke="#a9603f" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="2158" y="538" font-size="19" font-weight="600" fill="#a9603f">algorithmic updates in</text>
+  <text x="1636" y="770" font-size="23" font-weight="400" fill="#3a362f">Boundaries dissolve. It reads you and acts — you become one system.</text>
+  <line x1="36" y1="840" x2="3364" y2="840" stroke="#d8cdbd" stroke-width="2"/>
+  <text x="36" y="910" font-size="30" font-weight="800" fill="#a9603f">We choose the partnership — with a wall it cannot cross.</text>
+  <text x="36" y="966" font-size="24" font-weight="400" fill="#3a362f">The exchange of data and care is real. But one room, the primary bedroom, is held outside it</text>
+  <text x="36" y="1000" font-size="24" font-weight="400" fill="#3a362f">entirely — unsensed, unnetworked, the family's own.</text>
+  <text x="36" y="1078" font-size="22" font-weight="400" font-style="italic" fill="#6f6557">Diagram redrawn at board scale from The Symbiotic Vessel (Kars 2026).</text>
+</svg>

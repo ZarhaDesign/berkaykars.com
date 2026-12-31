@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1400" viewBox="0 0 2000 1400">
+<rect x="0.0" y="0.0" width="2000.0" height="1400.0" fill="#f7f6f3" stroke="none" stroke-width="0" opacity="1"/>
+<text x="140.0" y="86.0" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="700" fill="#1a1a1a" text-anchor="start" letter-spacing="0.4">ONE L, ONE SIGHTLINE - THE COURTYARD HOLDS THE FAMILY IN VIEW</text>
+<text x="140.0" y="132.0" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="400" fill="#6b6862" text-anchor="start">The folding glass wall opens the living core to a 480 SF open-sky court in the crook of the L. From the kitchen - and the</text>
+<text x="140.0" y="160.0" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="400" fill="#6b6862" text-anchor="start">mezzanine perch above it - one parent on a call keeps the courtyard and the far wing on a single continuous sightline.</text>
+<line x1="140.0" y1="180.0" x2="1860.0" y2="180.0" stroke="#cfccc4" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<defs><pattern id="sky" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="22" stroke="#c9d2cd" stroke-width="1"/></pattern></defs>
+<path d="M 140.0,1172.0 L 680.0,1172.0 L 680.0,200.0 L 428.0,200.0 L 428.0,848.0 L 140.0,848.0 Z M 167.0,1145.0 L 653.0,1145.0 L 653.0,227.0 L 455.0,227.0 L 455.0,821.0 L 167.0,821.0 Z" fill="#cdbfa8" fill-rule="evenodd" stroke="#1a1a1a" stroke-width="2"/>
+<path d="M 167.0,1145.0 L 653.0,1145.0 L 653.0,227.0 L 455.0,227.0 L 455.0,821.0 L 167.0,821.0 Z" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+<rect x="140.0" y="308.0" width="288.0" height="540.0" fill="#e7ebe9" stroke="none" stroke-width="0" opacity="1"/>
+<rect x="140.0" y="308.0" width="288.0" height="540.0" fill="url(#sky)" stroke="none" stroke-width="0" opacity="0.7"/>
+<rect x="140.0" y="308.0" width="288.0" height="540.0" fill="none" stroke="#6b6862" stroke-width="1" stroke-dasharray="5 4" opacity="1"/>
+<line x1="140.0" y1="848.0" x2="140.0" y2="308.0" stroke="#a9603f" stroke-width="6" stroke-linecap="round" opacity="1"/>
+<line x1="135.0" y1="848.0" x2="145.0" y2="848.0" stroke="#a9603f" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<line x1="135.0" y1="803.0" x2="145.0" y2="803.0" stroke="#a9603f" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<line x1="135.0" y1="758.0" x2="145.0" y2="758.0" stroke="#a9603f" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<line x1="135.0" y1="713.0" x2="145.0" y2="713.0" stroke="#a9603f" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<line x1="135.0" y1="668.0" x2="145.0" y2="668.0" stroke="#a9603f" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<line x1="135.0" y1="623.0" x2="145.0" y2="623.0" stroke="#a9603f" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<line x1="135.0" y1="578.0" x2="145.0" y2="578.0" stroke="#a9603f" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<line x1="135.0" y1="533.0" x2="145.0" y2="533.0" stroke="#a9603f" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<line x1="135.0" y1="488.0" x2="145.0" y2="488.0" stroke="#a9603f" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<line x1="135.0" y1="443.0" x2="145.0" y2="443.0" stroke="#a9603f" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<line x1="135.0" y1="398.0" x2="145.0" y2="398.0" stroke="#a9603f" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<line x1="135.0" y1="353.0" x2="145.0" y2="353.0" stroke="#a9603f" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<line x1="135.0" y1="308.0" x2="145.0" y2="308.0" stroke="#a9603f" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<rect x="140.0" y="1172.0" width="540.0" height="108.0" fill="none" stroke="#6b6862" stroke-width="1" stroke-dasharray="3 4" opacity="1"/>
+<rect x="135.0" y="1280.0" width="10" height="10" fill="#1a1a1a"/>
+<rect x="315.0" y="1280.0" width="10" height="10" fill="#1a1a1a"/>
+<rect x="495.0" y="1280.0" width="10" height="10" fill="#1a1a1a"/>
+<rect x="675.0" y="1280.0" width="10" height="10" fill="#1a1a1a"/>
+<text x="410.0" y="1310.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#6b6862" text-anchor="middle" letter-spacing="0.5">COVERED PORCH  30 X 6</text>
+<line x1="176.0" y1="848.0" x2="392.0" y2="848.0" stroke="#7fa9c9" stroke-width="7" stroke-linecap="round" opacity="1"/>
+<text x="284.0" y="840.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#4f7491" text-anchor="middle" letter-spacing="0.4">12' FOLDING GLASS WALL</text>
+<line x1="428.0" y1="632.0" x2="428.0" y2="524.0" stroke="#7fa9c9" stroke-width="6" stroke-linecap="round" opacity="1"/>
+<text x="320.0" y="1006.4" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a" text-anchor="middle" letter-spacing="0.3">LIVING / KITCHEN</text>
+<text x="320.0" y="1028.4" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b6862" text-anchor="middle">101 - double-height</text>
+<text x="572.0" y="1010.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#1a1a1a" text-anchor="middle" letter-spacing="0.3">ENTRY / STAIR</text>
+<text x="572.0" y="1030.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#6b6862" text-anchor="middle">102-104 - LULA</text>
+<text x="554.0" y="380.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1a1a1a" text-anchor="middle" letter-spacing="0.3">PRIMARY SUITE</text>
+<text x="554.0" y="400.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#6b6862" text-anchor="middle">108-110 - aging-in-place</text>
+<text x="554.0" y="668.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1a1a1a" text-anchor="middle" letter-spacing="0.3">FLEX / SERVICE</text>
+<text x="554.0" y="688.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#6b6862" text-anchor="middle">106-107 - reversible</text>
+<text x="284.0" y="452.0" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#a9603f" text-anchor="middle" letter-spacing="0.6">COURTYARD</text>
+<text x="284.0" y="476.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#6b6862" text-anchor="middle" letter-spacing="0.5">OPEN SKY - 480 SF</text>
+<polygon points="329.0,965.0 284.0,578.0 420.8,578.0" fill="#cfccc4" stroke="none" stroke-width="0" opacity="0.13"/>
+<line x1="329.0" y1="965.0" x2="284.0" y2="578.0" stroke="#cfccc4" stroke-width="2.2" stroke-dasharray="2 6" stroke-linecap="round" opacity="1"/>
+<line x1="329.0" y1="965.0" x2="420.8" y2="578.0" stroke="#cfccc4" stroke-width="2.2" stroke-dasharray="2 6" stroke-linecap="round" opacity="1"/>
+<circle cx="329.0" cy="965.0" r="9.0" fill="#1a1a1a" stroke="none" stroke-width="0"/>
+<circle cx="329.0" cy="965.0" r="15.0" fill="none" stroke="#1a1a1a" stroke-width="1.4"/>
+<text x="329.0" y="941.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="middle" letter-spacing="0.4">PARENT</text>
+<text x="351.0" y="969.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#6b6862" text-anchor="start">kitchen island</text>
+<circle cx="383.0" cy="929.0" r="6.0" fill="none" stroke="#cfccc4" stroke-width="2.2"/>
+<line x1="383.0" y1="929.0" x2="413.0" y2="911.0" stroke="#cfccc4" stroke-width="1" stroke-dasharray="2 3" stroke-linecap="butt" opacity="1"/>
+<text x="417.0" y="913.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#a9603f" text-anchor="start" letter-spacing="0.3">+ PERCH (MEZZANINE, +9')</text>
+<circle cx="284.0" cy="578.0" r="7.0" fill="#7d8b6a" stroke="none" stroke-width="0"/>
+<circle cx="284.0" cy="578.0" r="11.0" fill="none" stroke="#7d8b6a" stroke-width="1.3"/>
+<circle cx="420.8" cy="578.0" r="7.0" fill="#7d8b6a" stroke="none" stroke-width="0"/>
+<circle cx="420.8" cy="578.0" r="11.0" fill="none" stroke="#7d8b6a" stroke-width="1.3"/>
+<text x="284.0" y="608.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#7d8b6a" text-anchor="middle" letter-spacing="0.3">CHILD - IN THE COURT</text>
+<text x="434.8" y="608.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#7d8b6a" text-anchor="start" letter-spacing="0.3">CHILD - FAR WING</text>
+<line x1="185.0" y1="297.0" x2="185.0" y2="257.0" stroke="#1a1a1a" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<polygon points="185.0,247.0 179.0,261.0 191.0,261.0" fill="#1a1a1a" stroke="none" stroke-width="0" opacity="1"/>
+<text x="185.0" y="315.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#1a1a1a" text-anchor="middle">N</text>
+<line x1="140.0" y1="1350.0" x2="320.0" y2="1350.0" stroke="#1a1a1a" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<line x1="140.0" y1="1345.0" x2="140.0" y2="1355.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="butt" opacity="1"/>
+<line x1="230.0" y1="1345.0" x2="230.0" y2="1355.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="butt" opacity="1"/>
+<line x1="320.0" y1="1345.0" x2="320.0" y2="1355.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="butt" opacity="1"/>
+<text x="140.0" y="1372.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#1a1a1a" text-anchor="middle">0</text>
+<text x="320.0" y="1372.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#1a1a1a" text-anchor="middle">10'</text>
+<text x="230.0" y="1372.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" fill="#6b6862" text-anchor="middle" letter-spacing="0.6">SCALE</text>
+<text x="820.0" y="250.0" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#1a1a1a" text-anchor="start" letter-spacing="0.5">READING THE PLAN</text>
+<line x1="820.0" y1="264.0" x2="1380.0" y2="264.0" stroke="#cfccc4" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<rect x="820.0" y="294.0" width="38.0" height="28.0" fill="#cdbfa8" stroke="#1a1a1a" stroke-width="1.5" opacity="1"/>
+<text x="878.0" y="298.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1a1a1a" text-anchor="start" letter-spacing="0.3">18" RAMMED-EARTH WALL</text>
+<text x="878.0" y="320.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#6b6862" text-anchor="start">the load-bearing thermal mass - the L itself</text>
+<line x1="839.0" y1="352.0" x2="839.0" y2="380.0" stroke="#a9603f" stroke-width="6" stroke-linecap="round" opacity="1"/>
+<text x="878.0" y="356.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1a1a1a" text-anchor="start" letter-spacing="0.3">CERAMIC EVAP. SCREEN</text>
+<text x="878.0" y="378.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#6b6862" text-anchor="start">Helmholtz wall closes the court's west edge</text>
+<rect x="820.0" y="410.0" width="38.0" height="28.0" fill="#e7ebe9" stroke="#6b6862" stroke-width="1" stroke-dasharray="4 3" opacity="1"/>
+<text x="878.0" y="414.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1a1a1a" text-anchor="start" letter-spacing="0.3">OPEN-SKY COURTYARD</text>
+<text x="878.0" y="436.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#6b6862" text-anchor="start">16 x 30 = 480 SF outdoor room in the crook</text>
+<line x1="820.0" y1="482.0" x2="858.0" y2="482.0" stroke="#7fa9c9" stroke-width="7" stroke-linecap="round" opacity="1"/>
+<text x="878.0" y="472.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1a1a1a" text-anchor="start" letter-spacing="0.3">GLASS APERTURE</text>
+<text x="878.0" y="494.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#6b6862" text-anchor="start">12' folding wall + far-wing court windows</text>
+<line x1="820.0" y1="540.0" x2="858.0" y2="540.0" stroke="#cfccc4" stroke-width="2.2" stroke-dasharray="2 6" stroke-linecap="round" opacity="1"/>
+<text x="878.0" y="530.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1a1a1a" text-anchor="start" letter-spacing="0.3">SUPERVISION SIGHTLINE</text>
+<text x="878.0" y="552.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#6b6862" text-anchor="start">an unbroken line of sight, parent to child</text>
+<circle cx="839.0" cy="598.0" r="8.0" fill="#1a1a1a" stroke="none" stroke-width="0"/>
+<text x="878.0" y="588.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1a1a1a" text-anchor="start" letter-spacing="0.3">PARENT VANTAGE</text>
+<text x="878.0" y="610.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#6b6862" text-anchor="start">kitchen island - and the mezzanine perch above</text>
+<circle cx="839.0" cy="656.0" r="8.0" fill="#7d8b6a" stroke="none" stroke-width="0"/>
+<text x="878.0" y="646.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#1a1a1a" text-anchor="start" letter-spacing="0.3">CHILD POSITIONS</text>
+<text x="878.0" y="668.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#6b6862" text-anchor="start">in the court - and across the L in the far wing</text>
+<text x="820.0" y="734.0" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#a9603f" text-anchor="start" letter-spacing="0.6">WHY THE L</text>
+<text x="820.0" y="772.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a1a" text-anchor="start">A bar house puts the child out of sight around a</text>
+<text x="820.0" y="800.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a1a" text-anchor="start">corner. The L wraps the courtyard so the living</text>
+<text x="820.0" y="828.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a1a" text-anchor="start">core, the outdoor room, and the far bedroom wing</text>
+<text x="820.0" y="856.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a1a" text-anchor="start">all share one sightline. The parent works at the</text>
+<text x="820.0" y="884.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a1a" text-anchor="start">island - or takes the call from the perch - and the</text>
+<text x="820.0" y="912.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#1a1a1a" text-anchor="start">courtyard stays held in view, no monitor required.</text>
+<text x="1055.0" y="962.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#6b6862" text-anchor="middle" letter-spacing="0.5">THE SECOND WORD, DRAWN</text>
+<rect x="820.0" y="972.0" width="470.0" height="52.0" fill="#1a1a1a" stroke="none" stroke-width="0" opacity="1" rx="4"/>
+<text x="1055.0" y="1006.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#f7f6f3" text-anchor="middle" letter-spacing="0.4">MASS - COURTYARD - DEPLOYABLE</text>
+<text x="820.0" y="1066.0" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#1a1a1a" text-anchor="start" letter-spacing="0.5">BY THE NUMBERS</text>
+<line x1="820.0" y1="1080.0" x2="1380.0" y2="1080.0" stroke="#cfccc4" stroke-width="2" stroke-linecap="butt" opacity="1"/>
+<rect x="820.0" y="1112.0" width="178.0" height="150.0" fill="#efe7dc" stroke="#6b6862" stroke-width="1" opacity="1" rx="4"/>
+<text x="836.0" y="1174.0" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="800" fill="#a9603f" text-anchor="start">480</text>
+<text x="938.0" y="1174.0" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#6b6862" text-anchor="start">SF</text>
+<text x="836.0" y="1208.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="start" letter-spacing="0.2">OPEN-SKY COURT</text>
+<text x="836.0" y="1234.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6b6862" text-anchor="start">16 x 30 in the L crook</text>
+<rect x="1010.0" y="1112.0" width="178.0" height="150.0" fill="#efe7dc" stroke="#6b6862" stroke-width="1" opacity="1" rx="4"/>
+<text x="1026.0" y="1174.0" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="800" fill="#a9603f" text-anchor="start">12'</text>
+<text x="1026.0" y="1208.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="start" letter-spacing="0.2">FOLDING GLASS</text>
+<text x="1026.0" y="1234.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6b6862" text-anchor="start">living core -&gt; courtyard</text>
+<rect x="1200.0" y="1112.0" width="178.0" height="150.0" fill="#efe7dc" stroke="#6b6862" stroke-width="1" opacity="1" rx="4"/>
+<text x="1216.0" y="1174.0" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="800" fill="#a9603f" text-anchor="start">1</text>
+<text x="1216.0" y="1208.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="start" letter-spacing="0.2">CONTINUOUS SIGHT</text>
+<text x="1216.0" y="1234.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#6b6862" text-anchor="start">kitchen + perch -&gt; far wing</text>
+<line x1="140.0" y1="1318.0" x2="1860.0" y2="1318.0" stroke="#6b6862" stroke-width="1" stroke-linecap="butt" opacity="1"/>
+<text x="140.0" y="1346.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#6b6862" text-anchor="start">The plan is an L: a two-storey south wing and a single-storey east wing wrap a 16 by 30 ft</text>
+<text x="140.0" y="1370.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#6b6862" text-anchor="start">open courtyard. The lines show how the kitchen and living keep the courtyard and rooms in view.</text>
+</svg>

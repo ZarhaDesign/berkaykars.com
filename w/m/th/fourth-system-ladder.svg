@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3400 480" font-family="Inter, Arial, sans-serif">
+  <rect x="0" y="0" width="3400" height="480" fill="#f3ead9"/>
+  <rect x="0" y="0" width="3400" height="50" fill="#2c2a25"/>
+  <text x="32" y="36" font-size="26" font-weight="800" letter-spacing="1" fill="#f5f0ea">FOUR KINDS OF HOUSE-FORCE · THE FOURTH IS NEW</text>
+  <g>
+    <rect x="32" y="78" width="800" height="360" fill="#e7dcc6"/>
+    <text x="68" y="146" font-size="36" font-weight="800" fill="#9c7e4f">01</text><text x="68" y="190" font-size="28" font-weight="800" fill="#2c2a25">TOOL</text>
+    <g font-size="23" fill="#3a362f"><text x="68" y="248">the hearth, the</text><text x="68" y="280">hand-pump. You</text><text x="68" y="312">give the energy</text><text x="68" y="344">and the judgment.</text></g>
+    <rect x="864" y="78" width="800" height="360" fill="#e7dcc6"/>
+    <text x="900" y="146" font-size="36" font-weight="800" fill="#9c7e4f">02</text><text x="900" y="190" font-size="28" font-weight="800" fill="#2c2a25">MACHINE</text>
+    <g font-size="23" fill="#3a362f"><text x="900" y="248">the grid, the</text><text x="900" y="280">furnace. The</text><text x="900" y="312">muscle is</text><text x="900" y="344">engineered away.</text></g>
+    <rect x="1696" y="78" width="800" height="360" fill="#e7dcc6"/>
+    <text x="1732" y="146" font-size="36" font-weight="800" fill="#9c7e4f">03</text><text x="1732" y="190" font-size="28" font-weight="800" fill="#2c2a25">AUTOMATON</text>
+    <g font-size="23" fill="#3a362f"><text x="1732" y="248">the thermostat,</text><text x="1732" y="280">the timer. It runs</text><text x="1732" y="312">a rule that you</text><text x="1732" y="344">have set for it.</text></g>
+    <rect x="2528" y="78" width="840" height="360" fill="#a9603f"/>
+    <text x="2564" y="146" font-size="36" font-weight="800" fill="#f0d3ad">04</text><text x="2564" y="190" font-size="28" font-weight="800" fill="#f5f0ea">SYSTEMS AGENCY</text>
+    <g font-size="23" fill="#f5ecda"><text x="2564" y="248">the house senses,</text><text x="2564" y="280">builds a model,</text><text x="2564" y="312">decides and acts —</text><text x="2564" y="344">the first that can.</text></g>
+  </g>
+</svg>

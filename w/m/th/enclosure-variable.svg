@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1320" font-family="Inter, Arial, sans-serif">
+  <!-- ============================================================
+       THE THIRD HOUSE  ·  Board 04 (THE SYSTEM)  ·  Element B04-V (D3)
+       ENCLOSURE-VARIABLE DIAGRAM  —  render-independent drawable
+       Copy locked per BOARD_CAPTION_SHEET §V; palette/type per BOARD_04_LAYOUT_SPEC §5.
+       City axis DEN/SPI/ORL/PHX top->bottom to align with the 30% cost strip (D4) below.
+       Outer layers drawn to TRUE relative thickness over a constant 18" earth core
+       (scale = 30 px / inch: core 540px; 4"=120 / 3"=90 / 2"=60 / 0"=face).
+       NO title block / studio credit — competition board (DQ rule).
+       ============================================================ -->
+
+  <!-- Board-04 Light Ground (seamless with the board; set transparent if preferred) -->
+  <rect x="0" y="0" width="2400" height="1320" fill="#f5f0ea"/>
+
+  <!-- HEADER -->
+  <text x="40" y="92" font-size="92" font-weight="800" letter-spacing="2" fill="#2c2a25">ONE VARIABLE — THE OUTER LAYER</text>
+  <text x="40" y="168" font-size="54" font-weight="400" letter-spacing="1" fill="#8c7f6d">18&#8243; EARTH CORE IS CONSTANT; ONLY THE OUTER LAYER CHANGES.</text>
+  <line x1="40" y1="206" x2="2360" y2="206" stroke="#c4b5a4" stroke-width="2"/>
+
+  <!-- orientation cues -->
+  <text x="560" y="262" font-size="34" font-weight="700" letter-spacing="3" fill="#8c7f6d">INTERIOR</text>
+  <text x="1130" y="262" font-size="34" font-weight="700" letter-spacing="3" fill="#8c7f6d">OUTSIDE &#8594;</text>
+
+  <!-- constant-core marker: dashed line at the core's outer face (x=1100), spanning all four bars -->
+  <line x1="1100" y1="292" x2="1100" y2="1248" stroke="#c4a76c" stroke-width="3" stroke-dasharray="10 9"/>
+  <text x="1085" y="1300" font-size="30" font-weight="500" letter-spacing="1" fill="#8c7f6d" text-anchor="middle">constant 18&#8243; rammed-earth core</text>
+
+  <!-- ======================= BAR TEMPLATE ======================= -->
+  <!-- Each row: site label (left) | earth core 560..1100 | outer layer appended at 1100 | Gold value + material tag (right) -->
+
+  <!-- ===== ROW 1 — DENVER · 4" ===== -->
+  <g>
+    <!-- label -->
+    <text x="40" y="368" font-size="62" font-weight="700" letter-spacing="1" fill="#2c2a25">DENVER</text>
+    <text x="40" y="412" font-size="38" font-weight="400" letter-spacing="2" fill="#8c7f6d">ZONE 5B</text>
+    <!-- earth core -->
+    <rect x="560" y="305" width="540" height="150" fill="#cdb89a" stroke="#2c2a25" stroke-width="2"/>
+    <line x1="560" y1="335" x2="1100" y2="335" stroke="#b09d80" stroke-width="2"/>
+    <line x1="560" y1="365" x2="1100" y2="365" stroke="#b09d80" stroke-width="2"/>
+    <line x1="560" y1="395" x2="1100" y2="395" stroke="#b09d80" stroke-width="2"/>
+    <line x1="560" y1="425" x2="1100" y2="425" stroke="#b09d80" stroke-width="2"/>
+    <!-- outer layer 4" = 120px (insulated: mineral wool + larch) -->
+    <rect x="1100" y="305" width="120" height="150" fill="#d8c79a" stroke="#2c2a25" stroke-width="2"/>
+    <line x1="1130" y1="305" x2="1130" y2="455" stroke="#b89f6e" stroke-width="1.5"/>
+    <line x1="1160" y1="305" x2="1160" y2="455" stroke="#b89f6e" stroke-width="1.5"/>
+    <line x1="1190" y1="305" x2="1190" y2="455" stroke="#b89f6e" stroke-width="1.5"/>
+    <!-- value + material tag -->
+    <text x="1300" y="392" font-size="90" font-weight="700" fill="#c4a76c">4&#8243;</text>
+    <text x="1480" y="392" font-size="40" font-weight="400" letter-spacing="1" fill="#8c7f6d">MINERAL WOOL + LARCH RAIN SCREEN</text>
+  </g>
+
+  <!-- ===== ROW 2 — SPRINGFIELD · 3" ===== -->
+  <g>
+    <text x="40" y="628" font-size="62" font-weight="700" letter-spacing="1" fill="#2c2a25">SPRINGFIELD</text>
+    <text x="40" y="672" font-size="38" font-weight="400" letter-spacing="2" fill="#8c7f6d">ZONE 5A</text>
+    <rect x="560" y="565" width="540" height="150" fill="#cdb89a" stroke="#2c2a25" stroke-width="2"/>
+    <line x1="560" y1="595" x2="1100" y2="595" stroke="#b09d80" stroke-width="2"/>
+    <line x1="560" y1="625" x2="1100" y2="625" stroke="#b09d80" stroke-width="2"/>
+    <line x1="560" y1="655" x2="1100" y2="655" stroke="#b09d80" stroke-width="2"/>
+    <line x1="560" y1="685" x2="1100" y2="685" stroke="#b09d80" stroke-width="2"/>
+    <!-- outer layer 3" = 90px -->
+    <rect x="1100" y="565" width="90" height="150" fill="#d8c79a" stroke="#2c2a25" stroke-width="2"/>
+    <line x1="1130" y1="565" x2="1130" y2="715" stroke="#b89f6e" stroke-width="1.5"/>
+    <line x1="1160" y1="565" x2="1160" y2="715" stroke="#b89f6e" stroke-width="1.5"/>
+    <text x="1300" y="652" font-size="90" font-weight="700" fill="#c4a76c">3&#8243;</text>
+    <text x="1480" y="652" font-size="40" font-weight="400" letter-spacing="1" fill="#8c7f6d">MINERAL WOOL + LARCH RAIN SCREEN</text>
+  </g>
+
+  <!-- ===== ROW 3 — ORLANDO · 2" (LIME RENDER) ===== -->
+  <g>
+    <text x="40" y="888" font-size="62" font-weight="700" letter-spacing="1" fill="#2c2a25">ORLANDO</text>
+    <text x="40" y="932" font-size="38" font-weight="400" letter-spacing="2" fill="#8c7f6d">ZONE 2A</text>
+    <rect x="560" y="825" width="540" height="150" fill="#cdb89a" stroke="#2c2a25" stroke-width="2"/>
+    <line x1="560" y1="855" x2="1100" y2="855" stroke="#b09d80" stroke-width="2"/>
+    <line x1="560" y1="885" x2="1100" y2="885" stroke="#b09d80" stroke-width="2"/>
+    <line x1="560" y1="915" x2="1100" y2="915" stroke="#b09d80" stroke-width="2"/>
+    <line x1="560" y1="945" x2="1100" y2="945" stroke="#b09d80" stroke-width="2"/>
+    <!-- outer layer 2" = 60px (lime render, lighter fill, no battens) -->
+    <rect x="1100" y="825" width="60" height="150" fill="#ece3d2" stroke="#2c2a25" stroke-width="2"/>
+    <text x="1300" y="912" font-size="90" font-weight="700" fill="#c4a76c">2&#8243;</text>
+    <text x="1480" y="912" font-size="40" font-weight="400" letter-spacing="1" fill="#8c7f6d">LIME RENDER</text>
+  </g>
+
+  <!-- ===== ROW 4 — PHOENIX · 0" (BARE) ===== -->
+  <g>
+    <text x="40" y="1148" font-size="62" font-weight="700" letter-spacing="1" fill="#2c2a25">PHOENIX</text>
+    <text x="40" y="1192" font-size="38" font-weight="400" letter-spacing="2" fill="#8c7f6d">ZONE 2B</text>
+    <rect x="560" y="1085" width="540" height="150" fill="#cdb89a" stroke="#2c2a25" stroke-width="2"/>
+    <line x1="560" y1="1115" x2="1100" y2="1115" stroke="#b09d80" stroke-width="2"/>
+    <line x1="560" y1="1145" x2="1100" y2="1145" stroke="#b09d80" stroke-width="2"/>
+    <line x1="560" y1="1175" x2="1100" y2="1175" stroke="#b09d80" stroke-width="2"/>
+    <line x1="560" y1="1205" x2="1100" y2="1205" stroke="#b09d80" stroke-width="2"/>
+    <!-- 0" = zero-thickness condition: emphasize the bare exposed earth FACE (not a missing bar) -->
+    <line x1="1100" y1="1085" x2="1100" y2="1235" stroke="#2c2a25" stroke-width="6"/>
+    <path d="M1100 1095 l18 8 M1100 1115 l18 8 M1100 1135 l18 8 M1100 1155 l18 8 M1100 1175 l18 8 M1100 1195 l18 8 M1100 1215 l18 8" stroke="#8c7f6d" stroke-width="2" fill="none"/>
+    <text x="1300" y="1172" font-size="90" font-weight="700" fill="#c4a76c">0&#8243;</text>
+    <text x="1480" y="1172" font-size="40" font-weight="400" letter-spacing="1" fill="#8c7f6d">BARE SEALED EARTH FACE</text>
+  </g>
+
+</svg>

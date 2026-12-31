@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1500" font-family="Inter, Arial, sans-serif">
+  <!-- THE THIRD HOUSE — BIOCLIMATIC PASSIVE SECTION (B02-P). Render-independent board diagram. NO title block / studio credit (DQ rule). -->
+  <defs>
+    <marker id="arW" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#5f8196"/></marker>
+    <marker id="arSun" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#c07a52"/></marker>
+    <marker id="arWin" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#c79a3f"/></marker>
+    <marker id="arL" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1a1a1a"/></marker>
+    <pattern id="soil" width="26" height="26" patternUnits="userSpaceOnUse"><rect width="26" height="26" fill="#e3d8c5"/><circle cx="6" cy="8" r="1.6" fill="#b6a888"/><circle cx="18" cy="16" r="1.6" fill="#b6a888"/><circle cx="13" cy="3" r="1.2" fill="#b6a888"/></pattern>
+  </defs>
+
+  <rect x="0" y="0" width="2000" height="1500" fill="#f7f6f3"/>
+
+  <!-- ===== TITLE ===== -->
+  <text x="120" y="96" font-size="46" font-weight="700" fill="#1a1a1a" letter-spacing="1">PASSIVE SECTION — HOW THE HOUSE STAYS COMFORTABLE</text>
+  <text x="122" y="142" font-size="26" font-style="italic" fill="#6b6862">The earth wall stores the day; the deep reveal shades summer and admits winter; courtyard and clerestory move the air.</text>
+  <line x1="120" y1="172" x2="1880" y2="172" stroke="#cfccc4" stroke-width="3"/>
+
+  <!-- ===== SKY / SUN PATHS ===== -->
+  <!-- Summer sun: steep, blocked by overhang -->
+  <line x1="150" y1="260" x2="392" y2="486" stroke="#c07a52" stroke-width="5" stroke-dasharray="2 0" marker-end="url(#arSun)"/>
+  <line x1="230" y1="232" x2="470" y2="455" stroke="#c07a52" stroke-width="5" marker-end="url(#arSun)"/>
+  <circle cx="150" cy="230" r="34" fill="#c07a52"/>
+  <text x="200" y="225" font-size="27" font-weight="700" fill="#c07a52">SUMMER SUN ~72°</text>
+  <text x="200" y="258" font-size="22" fill="#9a7e4f">high — blocked by the overhang</text>
+  <!-- shade marker on south glass -->
+  <rect x="392" y="560" width="80" height="150" fill="#1a1a1a" opacity="0.16"/>
+  <text x="356" y="545" font-size="20" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90 356 545)">SHADED</text>
+
+  <!-- Winter sun wedge: shallow, enters deep-reveal window, lands on slab + far mass -->
+  <polygon points="150,690 392,792 980,1158 1140,1158 392,648" fill="#d8b86a" opacity="0.30"/>
+  <line x1="150" y1="700" x2="1090" y2="1150" stroke="#c79a3f" stroke-width="4" marker-end="url(#arWin)"/>
+  <circle cx="150" cy="690" r="30" fill="#d8b86a"/>
+  <text x="172" y="640" font-size="27" font-weight="700" fill="#b7892f">WINTER SUN ~28°</text>
+  <text x="172" y="672" font-size="22" fill="#9a7e4f">low — admitted deep</text>
+
+  <!-- ===== ROOF (two shed planes + clerestory gap) ===== -->
+  <!-- left plane with deep south overhang -->
+  <polygon points="250,520 392,470 824,470 824,500 392,500 270,548" fill="#4f463a"/>
+  <!-- right plane, overhang over courtyard -->
+  <polygon points="900,540 1240,612 1336,628 1336,658 1240,642 900,570" fill="#4f463a"/>
+  <!-- clerestory glazed gap between the two planes -->
+  <rect x="824" y="470" width="76" height="100" fill="#cdd6d6" opacity="0.85" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="862" y1="470" x2="862" y2="570" stroke="#6b6862" stroke-width="1.5"/>
+
+  <!-- ===== EARTH WALLS (18" = 90px) ===== -->
+  <!-- LEFT (south) wall -->
+  <g>
+    <rect x="380" y="500" width="92" height="680" fill="#c9b291" stroke="#1a1a1a" stroke-width="2.5"/>
+    <!-- lift / strata lines -->
+    <g stroke="#a98c63" stroke-width="1.4">
+      <line x1="380" y1="560" x2="472" y2="560"/><line x1="380" y1="620" x2="472" y2="620"/><line x1="380" y1="680" x2="472" y2="680"/><line x1="380" y1="740" x2="472" y2="740"/><line x1="380" y1="980" x2="472" y2="980"/><line x1="380" y1="1040" x2="472" y2="1040"/><line x1="380" y1="1100" x2="472" y2="1100"/>
+    </g>
+    <!-- deep-reveal window (splayed) -->
+    <polygon points="380,720 472,748 472,892 380,920" fill="#cdd6d6" opacity="0.9" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="380" y1="720" x2="472" y2="748" stroke="#6b6862" stroke-width="1.5"/>
+    <line x1="380" y1="920" x2="472" y2="892" stroke="#6b6862" stroke-width="1.5"/>
+  </g>
+  <!-- RIGHT (courtyard) wall -->
+  <g>
+    <rect x="1150" y="580" width="92" height="600" fill="#c9b291" stroke="#1a1a1a" stroke-width="2.5"/>
+    <g stroke="#a98c63" stroke-width="1.4">
+      <line x1="1150" y1="640" x2="1242" y2="640"/><line x1="1150" y1="700" x2="1242" y2="700"/><line x1="1150" y1="1040" x2="1242" y2="1040"/><line x1="1150" y1="1100" x2="1242" y2="1100"/>
+    </g>
+    <!-- large low opening to courtyard (cool-air intake + sliding glass) -->
+    <rect x="1150" y="760" width="92" height="400" fill="#cdd6d6" opacity="0.55" stroke="#1a1a1a" stroke-width="2"/>
+    <line x1="1196" y1="760" x2="1196" y2="1160" stroke="#6b6862" stroke-width="1.5"/>
+  </g>
+
+  <!-- ===== SLAB + GROUND ===== -->
+  <rect x="120" y="1300" width="1760" height="0"/>
+  <rect x="120" y="1180" width="1760" height="160" fill="url(#soil)"/>
+  <line x1="120" y1="1180" x2="1880" y2="1180" stroke="#1a1a1a" stroke-width="2"/>
+  <!-- interior radiant slab -->
+  <rect x="472" y="1150" width="678" height="34" fill="#b8a98f" stroke="#1a1a1a" stroke-width="2"/>
+  <g fill="#a9603f"><circle cx="540" cy="1167" r="6"/><circle cx="640" cy="1167" r="6"/><circle cx="740" cy="1167" r="6"/><circle cx="840" cy="1167" r="6"/><circle cx="940" cy="1167" r="6"/><circle cx="1040" cy="1167" r="6"/></g>
+  <!-- courtyard paving -->
+  <rect x="1242" y="1162" width="518" height="22" fill="#cdb89a" stroke="#1a1a1a" stroke-width="1.5"/>
+  <!-- courtyard tree -->
+  <rect x="1470" y="1090" width="14" height="74" fill="#6b5d4a"/>
+  <circle cx="1477" cy="1064" r="48" fill="#7d8f5c" opacity="0.85"/>
+
+  <!-- ===== AIR MOVEMENT (cool in low, warm out high) ===== -->
+  <!-- cool air from courtyard, low intake -->
+  <path d="M1700,1120 Q1420,1120 1250,1080" fill="none" stroke="#5f8196" stroke-width="6" marker-end="url(#arW)"/>
+  <path d="M1150,1060 Q900,1040 720,1000" fill="none" stroke="#5f8196" stroke-width="6" marker-end="url(#arW)"/>
+  <text x="1500" y="1158" font-size="24" font-weight="700" fill="#41697f">COOL AIR IN ↓</text>
+  <!-- warm air rises and exits clerestory -->
+  <path d="M700,980 Q740,720 820,560" fill="none" stroke="#a9603f" stroke-width="6" stroke-dasharray="14 8" marker-end="url(#arSun)"/>
+  <text x="486" y="952" font-size="24" font-weight="700" fill="#a9603f">WARM AIR RISES</text>
+  <text x="700" y="452" font-size="23" font-weight="700" fill="#1a1a1a" text-anchor="middle">CLERESTORY — STACK EXHAUST</text>
+
+  <!-- room label -->
+  <text x="810" y="1100" font-size="26" fill="#6b6862" text-anchor="middle" opacity="0.8">LIVING / INTERIOR</text>
+  <text x="1500" y="1050" font-size="26" fill="#6b6862" text-anchor="middle" opacity="0.85">COURTYARD</text>
+
+  <!-- ===== ANNOTATION LEADERS ===== -->
+  <!-- 18in earth thermal mass -->
+  <line x1="378" y1="1006" x2="350" y2="1006" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#arL)"/>
+  <text x="130" y="1000" font-size="25" font-weight="700" fill="#1a1a1a">18" RAMMED EARTH</text>
+  <text x="130" y="1028" font-size="21" fill="#6b6862">thermal mass — stores heat / coolth</text>
+
+  <!-- deep reveal -->
+  <line x1="426" y1="820" x2="640" y2="780" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#arL)"/>
+  <text x="654" y="775" font-size="24" font-weight="700" fill="#1a1a1a">DEEP REVEAL</text>
+  <text x="654" y="803" font-size="21" fill="#6b6862">shades summer · admits winter</text>
+
+  <!-- radiant slab -->
+  <line x1="900" y1="1167" x2="900" y2="1280" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#arL)"/>
+  <text x="900" y="1312" font-size="24" font-weight="700" fill="#1a1a1a" text-anchor="middle">RADIANT SLAB · GROUND-COUPLED</text>
+
+  <!-- courtyard reservoir -->
+  <line x1="1430" y1="1120" x2="1430" y2="1248" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#arL)"/>
+  <text x="1430" y="1280" font-size="24" font-weight="700" fill="#1a1a1a" text-anchor="middle">COURTYARD — COOL-AIR RESERVOIR</text>
+
+  <!-- ===== CAPTION ===== -->
+  <line x1="120" y1="1392" x2="1880" y2="1392" stroke="#cfccc4" stroke-width="2.5"/>
+  <text x="120" y="1438" font-size="30" font-weight="700" fill="#1a1a1a">PASSIVE SECTION — THE WALL STORES THE DAY; THE COURTYARD AND CLERESTORY MOVE THE AIR.</text>
+  <text x="120" y="1474" font-size="23" fill="#6b6862">No mechanical cooling does the first job here: mass, orientation, shading, and stack ventilation carry the comfort; the ERV and radiant slab only trim the edges.</text>
+</svg>
