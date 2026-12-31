@@ -60,7 +60,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .pv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s}
 .pv .no{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:var(--mute);font-size:16px}
 .pv h3{margin:16px 0 4px;font:300 clamp(26px,3vw,38px)/1.1 Jost,sans-serif}.pv p{margin:0;color:var(--soft);font-size:16px}
-#dim{display:none;width:100%;max-width:460px;height:auto;margin-top:14px}
+#dim{display:none;width:100%;max-width:460px;height:auto;margin-top:14px}#pdr{position:absolute;inset:0;width:100%;height:100%}#pdr[hidden]{display:none}.lu{margin-top:26px;overflow-x:auto;cursor:grab;scrollbar-width:thin;scrollbar-color:var(--hair) transparent;padding:0 var(--pad) 10px}.lu svg{display:block;max-width:none;flex:none}.lu *{vector-effect:non-scaling-stroke}.lu .hit{fill:transparent;cursor:pointer}.lu g.pc:hover .hit,.lu g.pc:focus-visible .hit{fill:rgba(241,236,227,.06)}.lu g.pc{outline:0}
 .pv .fam{color:var(--c);font-size:15px;margin-bottom:2px}
 #list{margin:14px 0 0;padding:0;list-style:none;border-top:1px solid var(--hair)}
 #list li{border-bottom:1px solid var(--hair)}
@@ -90,11 +90,15 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 </div></section>
 
 <section class="w sec rv" aria-labelledby="ch"><h2 id="ch">The whole <b>range</b></h2>
-<p class="t">Pick a family, then run down the list. Pieces with a dot have been photographed.</p>
+<p class="t">Pick a family, then run down the list. Every piece is drawn in front elevation from its dimensions, beside a cat or a dog at the same scale. Pieces with a dot also have a picture.</p>
 <div class="chips" id="fams" role="group" aria-label="Family" style="margin-top:8px"></div>
-<div class="ex"><div class="pv" aria-live="polite"><div class="im"><img id="pim" alt="" hidden><div class="no" id="pno"></div></div><div><p class="fam" id="pf"></p><h3 id="pn"></h3><p id="pi"></p><svg id="dim" viewBox="0 0 340 170" role="img" aria-label="The piece drawn to scale beside a cat"></svg></div></div>
+<div class="ex"><div class="pv" aria-live="polite"><div class="im"><img id="pim" alt="" hidden><svg id="pdr" viewBox="0 0 400 300" role="img" aria-label="Front elevation of the piece, drawn to scale beside a cat or a dog" hidden></svg><div class="no" id="pno"></div></div><div><p class="fam" id="pf"></p><h3 id="pn"></h3><p id="pi"></p><svg id="dim" viewBox="0 0 400 300" role="img" aria-label="Front elevation of the piece, drawn to scale beside a cat or a dog"></svg></div></div>
 <div><ul id="list"></ul><p id="cnt"></p></div></div>
 </section>
+
+<section class="sec rv" aria-labelledby="luh"><div class="w"><h2 id="luh">All 44, at <b>one scale</b></h2>
+<p class="t">The range in a single row, every piece at the same scale, from a 36 mm bowl tray to a floor-to-ceiling pole. Drag sideways. Select a piece to open it above.</p></div>
+<div class="lu" id="lu" tabindex="0" role="group" aria-label="The whole range drawn at one scale"></div></section>
 
 <section class="sec rv"><div class="w"><h2>At <b>home</b></h2></div>
 <div class="strip" id="strip" tabindex="0" aria-label="Photographs; scroll or drag sideways">
@@ -103,6 +107,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 <footer class="foot"><div class="w"><a href="zarha-design.html"><small>← Professional</small><b>ZARHA Design</b></a><a href="symbiotic-vessel.html"><small>Research →</small><b>The Symbiotic Vessel</b></a></div>
 <div class="end"><span>© 2026 Berkay Kars</span><span><a href="../cv.html">CV</a> &nbsp;·&nbsp; <a href="../#contact">Contact</a> &nbsp;·&nbsp; <a href="mailto:design@berkaykars.com?subject=Yuva">design@berkaykars.com</a></span></div></footer>
 <div class="lb" id="lb"><img alt=""></div>
+<script src="m/yuva-drawings.js?v=1"></script>
 <script>(function(){var b=document.getElementById("bar");var pl=document.createElement("i");pl.className="pgl";b.appendChild(pl);function f(){b.classList.toggle("stuck",scrollY>24);var h=document.documentElement.scrollHeight-innerHeight;pl.style.transform="scaleX("+(h>0?Math.min(1,scrollY/h):0)+")"}addEventListener("resize",f);addEventListener("scroll",f,{passive:true});f();
 var lb=document.getElementById("lb"),li=lb.firstChild;document.querySelectorAll(".g figure").forEach(function(x){x.addEventListener("click",function(){var s=x.querySelector("img");li.src=s.getAttribute("data-full")||s.src;li.alt=s.alt;lb.classList.add("on")})});
 lb.addEventListener("click",function(){lb.classList.remove("on")});
@@ -117,14 +122,10 @@ var FN={Litter:"Litter",Climb:"Climbing",Feed:"Feeding",Dog:"Dog beds and dens",
 var fams=["All"];D.forEach(function(d){if(fams.indexOf(d[1])<0)fams.push(d[1])});
 var fb=document.getElementById("fams"),ul=document.getElementById("list"),cnt=document.getElementById("cnt"),pim=document.getElementById("pim"),pno=document.getElementById("pno"),pf=document.getElementById("pf"),pn=document.getElementById("pn"),pi=document.getElementById("pi"),rows=[],cur="All";
 function show(d,b){rows.forEach(function(r){r.setAttribute("aria-pressed",r===b)});pf.textContent=FN[d[1]];pn.textContent=d[2];pi.textContent=d[3].split(" · ").slice(1).join(" · ");
- var dm=document.getElementById("dim"),mm=d[3].match(/(\d+)\s*×\s*(\d+)\s*×\s*(\d+)\s*mm/),rd=d[3].match(/Ø(\d+)\s*×\s*(\d+)\s*mm/),Wm=mm?+mm[1]:rd?+rd[1]:0,Hm=mm?+mm[3]:rd?+rd[2]:0;
- if(Wm&&Hm&&innerWidth>820){var k=Math.min(.16,215/Wm,122/Hm),w=Wm*k,h=Hm*k,gy=140,x0=20,cx=x0+w+34,cl=460*k,ch=250*k;
-  dm.innerHTML='<path d="M0 '+gy+'H340" stroke="#F1ECE3" stroke-opacity=".25"/><rect x="'+x0+'" y="'+(gy-h)+'" width="'+w+'" height="'+h+'" fill="rgba(217,138,95,.16)" stroke="#D98A5F" stroke-width="1.4"/>'
-  +'<text x="'+(x0+w/2)+'" y="'+(gy+17)+'" text-anchor="middle" fill="#F1ECE3" opacity=".7" font-size="12" font-family="Jost,sans-serif">'+Wm+' mm</text><text x="'+(x0+w+6)+'" y="'+(gy-h+11)+'" fill="#F1ECE3" opacity=".7" font-size="12" font-family="Jost,sans-serif">'+Hm+'</text>'
-  +'<g fill="#F1ECE3" opacity=".8"><ellipse cx="'+(cx+cl*.42)+'" cy="'+(gy-ch*.36)+'" rx="'+(cl*.42)+'" ry="'+(ch*.36)+'"/><circle cx="'+(cx+cl*.86)+'" cy="'+(gy-ch*.74)+'" r="'+(ch*.24)+'"/><path d="M'+(cx+cl*.74)+' '+(gy-ch*.9)+'l'+(ch*.06)+' '+(-ch*.2)+'l'+(ch*.12)+' '+(ch*.14)+'zM'+(cx+cl*.9)+' '+(gy-ch*.94)+'l'+(ch*.1)+' '+(-ch*.18)+'l'+(ch*.08)+' '+(ch*.2)+'z"/></g>'
-  +'<text x="'+(cx+cl*.45)+'" y="'+(gy+17)+'" text-anchor="middle" fill="#F1ECE3" opacity=".5" font-size="12" font-family="Jost,sans-serif">a cat, to scale</text>';dm.style.display="block"}else dm.style.display="none";
- if(d[4]){pim.style.opacity=0;pim.onload=function(){pim.style.opacity=1};pim.src="m/yv-"+d[4]+".jpg";pim.alt=d[2];pim.hidden=false;pno.hidden=true}else{pim.hidden=true;pno.hidden=false;pno.textContent="Modelled and dimensioned. Not yet photographed."}}
-function list(){ul.innerHTML="";rows=[];var n=0,first;D.forEach(function(d){if(cur!=="All"&&d[1]!==cur)return;n++;var li=document.createElement("li"),b=document.createElement("button");b.type="button";b.innerHTML="<span"+(d[4]?' class="ph"':"")+">"+d[2]+"</span><small>"+FN[d[1]]+"</small>";
+ var dm=document.getElementById("dim"),pd=document.getElementById("pdr"),g=window.YG&&YG[d[0]],dr=g?g[1]+g[0]:"";
+ dm.innerHTML=pd.innerHTML="";dm.style.display=g&&d[4]&&innerWidth>820?"block":"none";if(g&&d[4])dm.innerHTML=dr;
+ if(d[4]){pd.setAttribute("hidden","");pim.style.opacity=0;pim.onload=function(){pim.style.opacity=1};pim.src="m/yv-"+d[4]+".jpg";pim.alt=d[2];pim.hidden=false;pno.hidden=true}else{pim.hidden=true;if(g){pd.innerHTML=dr;pd.removeAttribute("hidden");pno.hidden=true}else{pno.hidden=false;pno.textContent="Modelled and dimensioned. Not yet pictured."}}}
+function list(){ul.innerHTML="";rows=[];var n=0,first;D.forEach(function(d){if(cur!=="All"&&d[1]!==cur)return;n++;var li=document.createElement("li"),b=document.createElement("button");b.type="button";b.dataset.c=d[0];b.innerHTML="<span"+(d[4]?' class="ph"':"")+">"+d[2]+"</span><small>"+FN[d[1]]+"</small>";
   b.addEventListener("click",function(){show(d,b)});b.addEventListener("mouseenter",function(){if(matchMedia("(hover:hover)").matches)show(d,b)});li.appendChild(b);ul.appendChild(li);rows.push(b);if(!first&&d[4])first=[d,b]});
  if(!first){first=[D.filter(function(d){return cur==="All"||d[1]===cur})[0],rows[0]]}show(first[0],first[1]);cnt.textContent=n+(n===1?" piece":" pieces")+(cur==="All"?" in nine families":"")}
 fams.forEach(function(f){var b=document.createElement("button");b.className="chip";b.type="button";b.textContent=f==="All"?"All 44":FN[f];b.setAttribute("aria-pressed",f==="All");b.addEventListener("click",function(){cur=f;fb.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});list()});fb.appendChild(b)});
@@ -133,6 +134,21 @@ var p=document.getElementById("strip"),dn=false,sx0,sl;
 p.addEventListener("pointerdown",function(e){if(e.pointerType==="touch")return;dn=true;sx0=e.clientX;sl=p.scrollLeft;p.classList.add("drag");p.setPointerCapture(e.pointerId)});
 p.addEventListener("pointermove",function(e){if(dn)p.scrollLeft=sl-(e.clientX-sx0)});
 ["pointerup","pointercancel"].forEach(function(n){p.addEventListener(n,function(){dn=false;p.classList.remove("drag")})});
+(function(){var el=document.getElementById("lu");if(!el||!window.YG)return;var K=.085,GY=250,x=60,o="",NS="http://www.w3.org/2000/svg",lastF="";
+ o+='<path d="M0 '+GY+'H99999" stroke="#F1ECE3" stroke-opacity=".28"/><path d="M12 '+(GY+16)+'h'+(1000*K)+'m0 -4v8M12 '+(GY+12)+'v8" stroke="#F1ECE3" stroke-opacity=".6" fill="none"/><text x="12" y="'+(GY+38)+'" fill="#F1ECE3" fill-opacity=".7" font-size="12" font-family="Jost,sans-serif">1 m</text>';x=12+1000*K+50;
+ var ord=D.slice().sort(function(a,b){return fams.indexOf(a[1])-fams.indexOf(b[1])});
+ ord.forEach(function(d){var g=YG[d[0]];if(!g)return;var s=K/g[2],w=(g[5]+g[6])*K;
+  if(d[1]!==lastF){if(lastF)x+=34;o+='<text x="'+x+'" y="18" fill="#D98A5F" font-size="13" font-family="Jost,sans-serif">'+FN[d[1]]+'</text>';lastF=d[1]}
+  o+='<g class="pc" tabindex="0" role="button" aria-label="'+d[2].replace(/"/g,"")+'" data-c="'+d[0]+'"><rect class="hit" x="'+(x-8)+'" y="26" width="'+(w+16)+'" height="'+(GY+22)+'" rx="6"/><g transform="translate('+(x+g[5]*K-g[3]*s)+' '+(GY-g[4]*s)+') scale('+s+')">'+g[0]+'</g><text x="'+(x+w/2)+'" y="'+(GY+18)+'" text-anchor="middle" fill="#F1ECE3" fill-opacity=".6" font-size="11" font-family="Jost,sans-serif">'+d[0]+'</text></g>';x+=w+30});
+ var W=Math.ceil(x+10),H=GY+48;el.innerHTML='<svg xmlns="'+NS+'" viewBox="0 0 '+W+' '+H+'" width="'+W+'" height="'+H+'">'+o.replace("H99999","H"+W)+'</svg>';
+ function pick(c){var d=D.filter(function(q){return q[0]===c})[0];if(!d)return;if(cur!=="All"&&cur!==d[1]){cur="All";[].forEach.call(fb.children,function(b){b.setAttribute("aria-pressed",b.textContent.indexOf("All")===0)});list()}var b=rows.filter(function(r){return r.dataset.c===c})[0];show(d,b);document.getElementById("ch").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})}
+ var moved=0,sx=0,sl=0,dn=false;
+ el.addEventListener("pointerdown",function(e){dn=true;moved=0;sx=e.clientX;sl=el.scrollLeft});
+ el.addEventListener("pointermove",function(e){if(!dn||e.pointerType!=="mouse")return;moved=Math.abs(e.clientX-sx);el.scrollLeft=sl-(e.clientX-sx)});
+ addEventListener("pointerup",function(){dn=false});
+ el.addEventListener("click",function(e){var g=e.target.closest&&e.target.closest("g.pc");if(g&&moved<6)pick(g.dataset.c)});
+ el.addEventListener("keydown",function(e){var g=e.target.closest&&e.target.closest("g.pc");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pick(g.dataset.c)}});
+})();
 })();
 </script>
 <script data-goatcounter="https://berkaykars.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
