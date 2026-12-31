@@ -18,7 +18,7 @@ html{background:var(--b);scroll-behavior:smooth}
 body{margin:0;background:var(--b);color:var(--ink);font:400 16.5px/1.55 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:2px solid var(--k);outline-offset:3px;border-radius:4px}
-.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px var(--pad);background:color-mix(in srgb,var(--b) 80%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid var(--hair);font-size:14.5px}
+.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:11px var(--pad);background:color-mix(in srgb,var(--b) 80%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid var(--hair);font-size:14.5px}
 .brand{display:inline-flex;align-items:center;gap:11px;font-weight:500;font-size:16px}.mk{height:21px;width:auto;display:block}
 .bar nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px);color:var(--soft)}.bar nav a:hover{color:var(--ink)}
 .btn{padding:9px 18px;border:0;border-radius:99px;background:var(--ink);color:#000;font:inherit;font-size:14.5px;cursor:pointer}.btn:hover{background:#fff}
@@ -50,10 +50,12 @@ footer{max-width:1060px;margin:0 auto;padding:26px var(--pad) 44px;font-size:14p
  li{grid-template-columns:20mm minmax(0,1fr);padding:2.5pt 0}li+li{border:0}li span,time{font-size:9.5pt}
  a{border:0!important}
 }
+@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+.sig,.brand .sig{display:block!important;height:46px;aspect-ratio:2296/1008;background:currentColor;-webkit-mask:url(img/signature.svg) center/contain no-repeat;mask:url(img/signature.svg) center/contain no-repeat}@media (max-width:700px){.sig,.brand .sig{height:36px}}
 </style>
 </head>
 <body>
-<header class="bar"><a class="brand" href="./" aria-label="Berkay Kars, home"><svg class="mk" viewBox="0 0 104 100" aria-hidden="true"><defs><clipPath id="mkc"><rect x="0" y="0" width="50" height="100"/></clipPath></defs><g fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="miter"><path d="M50 0V100"/><path d="M50 4.5H70A20.75 20.75 0 0 1 70 46H50"/><path d="M50 46H73A24.75 24.75 0 0 1 73 95.5H50"/><path clip-path="url(#mkc)" d="M3 -5L50 48L3 101"/></g></svg><span>Berkay Kars</span></a><nav aria-label="Pages"><a class="hide" href="./#work">Work</a><a class="hide" href="./#ideas">Ideas</a><a href="./#contact">Contact</a><button class="btn" type="button" onclick="print()">Save as PDF</button></nav></header>
+<header class="bar"><a class="brand" href="./" aria-label="Berkay Kars, home"><span class="sig" role="img" aria-label="Berkay Kars"></span></a><nav aria-label="Pages"><a class="hide" href="./#work">Work</a><a class="hide" href="./#ideas">Ideas</a><a class="hide" href="./#about">About</a><a href="./#contact">Contact</a><button class="btn" type="button" onclick="print()">Save as PDF</button></nav></header>
 <main>
 <h1>Berkay <b>Kars</b></h1>
 <p class="sub">Architectural designer, researcher, author. Assoc. AIA, LEED Green Associate.</p>
