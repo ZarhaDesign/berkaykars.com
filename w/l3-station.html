@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="L3 Station: a 2019 concept for a lunar landing, refuelling and launch station, developed with Firehawk. Films and papers."><link rel="canonical" href="https://berkaykars.com/w/l3-station.html"><meta property="og:url" content="https://berkaykars.com/w/l3-station.html"><meta property="og:description" content="L3 Station: a 2019 concept for a lunar landing, refuelling and launch station, developed with Firehawk. Films and papers.">
-<title>L3 Station · Berkay Kars</title><meta property="og:title" content="L3 Station · Berkay Kars"><meta property="og:type" content="article"><meta property="og:image" content="https://berkaykars.com/img/l3.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=8">
+<title>L3 Station · Berkay Kars</title><meta property="og:title" content="L3 Station · Berkay Kars"><meta property="og:type" content="article"><meta property="og:image" content="https://berkaykars.com/img/l3.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=9">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>:root{--c:#9DB4D6;--b:#0c0e12}
 *{box-sizing:border-box}
@@ -76,7 +76,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .thread i{font-style:normal;color:var(--mute);font-size:22px}
 @media (max-width:820px){.hero .im{right:50%;transform:translate(50%,-70%);width:min(70vw,360px);opacity:.85}.cine{grid-template-columns:1fr}.pap li{grid-template-columns:52px 1fr}.pap span{grid-column:2}.thread{grid-template-columns:1fr}.thread i{justify-self:center;transform:rotate(90deg)}}
 </style></head><body>
-<header class="bar" id="bar"><a class="brand" href="../" aria-label="Berkay Kars, home"><svg class="mk" viewBox="0 0 92 100" aria-hidden="true"><defs><clipPath id="mkc"><rect x="30.3" y="0" width="100" height="100"/></clipPath></defs><g fill="none" stroke="currentColor" stroke-width="9"><path d="M4.5 0V100"/><path d="M4.5 4.5H24A21.25 21.25 0 0 1 24 47H4.5"/><path d="M4.5 47H27A24.25 24.25 0 0 1 27 95.5H4.5"/><path clip-path="url(#mkc)" d="M89.3 -8L39.3 47L93.3 108"/></g></svg><span>Berkay Kars</span></a><nav aria-label="Pages"><a class="hide" href="../#work">All work</a><a href="makina.html">Next: Makina →</a></nav></header>
+<header class="bar" id="bar"><a class="brand" href="../" aria-label="Berkay Kars, home"><svg class="mk" viewBox="0 0 104 100" aria-hidden="true"><defs><clipPath id="mkc"><rect x="0" y="0" width="50" height="100"/></clipPath></defs><g fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="miter"><path d="M50 0V100"/><path d="M50 4.5H70A20.75 20.75 0 0 1 70 46H50"/><path d="M50 46H73A24.75 24.75 0 0 1 73 95.5H50"/><path clip-path="url(#mkc)" d="M3 -5L50 48L3 101"/></g></svg><span>Berkay Kars</span></a><nav aria-label="Pages"><a class="hide" href="../#work">All work</a><a href="makina.html">Next: Makina →</a></nav></header>
 <main>
 <section class="hero"><canvas id="stars" aria-hidden="true"></canvas>
 <div class="im"><img src="https://i.ytimg.com/vi/jn3qTgBNihs/maxresdefault.jpg" onerror="this.onerror=null;this.src='m/l3-station-1.jpg'" alt="Still from the animation: a lander descending onto a pad on the lunar surface"></div>
@@ -112,7 +112,7 @@ el("rect",{x:-17,y:-64,width:34,height:54,rx:9,fill:"#14161b",stroke:I,"stroke-w
 el("rect",{x:-4,y:-36,width:8,height:22,fill:"none",stroke:C,"stroke-width":1},ld);var gauge=el("rect",{x:-3,width:6,fill:C},ld);
 /* labels */
 var LB=[["Land","on a prepared pad",150],["Refuel","with propellant made from lunar resources",450],["Launch","back to orbit",750]],lt=[];
-LB.forEach(function(q){var g=el("g",{"text-anchor":"middle","font-family":"Jost,sans-serif",fill:I,style:"transition:opacity .5s"});var a=el("text",{x:q[2],y:G+44,"font-size":22},g);a.textContent=q[0];var b=el("text",{x:q[2],y:G+64,"font-size":13,opacity:.6},g);b.textContent=q[1];lt.push(g)});
+LB.forEach(function(q){var g=el("g",{"text-anchor":"middle","font-family":"Jost,sans-serif",fill:I,style:"transition:opacity .5s"});var sm=innerWidth<700,a=el("text",{x:q[2],y:G+(sm?52:44),"font-size":sm?38:22},g);a.textContent=q[0];if(!sm){var b=el("text",{x:q[2],y:G+64,"font-size":13,opacity:.6},g);b.textContent=q[1]}lt.push(g)});
 function ease(k){return 1-Math.pow(1-k,3)}
 function frame(e){var T=15,t=e%T,y,th=0,ph,tank,fuel,sway=0;
  if(t<4.5){var k=t/4.5;y=-70+(G-14+70)*ease(k);th=.9-.5*k;ph=0;fuel=.12;sway=(1-k)*Math.sin(t*2.2)*10}

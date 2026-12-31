@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
-<title>The Third House · Berkay Kars</title><meta property="og:title" content="The Third House · Berkay Kars"><meta property="og:type" content="article"><meta property="og:image" content="https://berkaykars.com/img/thirdhouse.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=8">
+<title>The Third House · Berkay Kars</title><meta property="og:title" content="The Third House · Berkay Kars"><meta property="og:type" content="article"><meta property="og:image" content="https://berkaykars.com/img/thirdhouse.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="../favicon.svg?v=9">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>:root{--c:#E0A458;--b:#271a08}
 *{box-sizing:border-box}
@@ -74,7 +74,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .g .d{display:flex;flex-direction:column}.g .d img{height:auto;aspect-ratio:auto!important;object-fit:contain}.g .d figcaption{position:static;padding:10px 16px 12px;background:none;color:#444;border-top:1px solid #ddd9cf}
 #slab{display:block;width:100%;height:auto}.sxr{margin-top:10px;padding:0;border:0;background:none;color:var(--mute);font-size:14px;border-bottom:1px solid var(--hair)}.sxr:hover{color:var(--ink)}#sx .p.b0{opacity:0;transform:translateY(-14px)}#sx .p{transition:opacity .6s,transform .7s cubic-bezier(.2,.7,.2,1)}@media (prefers-reduced-motion:reduce){#sx .p.b0{opacity:1;transform:none}}
 </style></head><body>
-<header class="bar" id="bar"><a class="brand" href="../" aria-label="Berkay Kars, home"><svg class="mk" viewBox="0 0 92 100" aria-hidden="true"><defs><clipPath id="mkc"><rect x="30.3" y="0" width="100" height="100"/></clipPath></defs><g fill="none" stroke="currentColor" stroke-width="9"><path d="M4.5 0V100"/><path d="M4.5 4.5H24A21.25 21.25 0 0 1 24 47H4.5"/><path d="M4.5 47H27A24.25 24.25 0 0 1 27 95.5H4.5"/><path clip-path="url(#mkc)" d="M89.3 -8L39.3 47L93.3 108"/></g></svg><span>Berkay Kars</span></a><nav aria-label="Pages"><a class="hide" href="../#work">All work</a><a href="growing-shield.html">Next: Growing Shield →</a></nav></header>
+<header class="bar" id="bar"><a class="brand" href="../" aria-label="Berkay Kars, home"><svg class="mk" viewBox="0 0 104 100" aria-hidden="true"><defs><clipPath id="mkc"><rect x="0" y="0" width="50" height="100"/></clipPath></defs><g fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="miter"><path d="M50 0V100"/><path d="M50 4.5H70A20.75 20.75 0 0 1 70 46H50"/><path d="M50 46H73A24.75 24.75 0 0 1 73 95.5H50"/><path clip-path="url(#mkc)" d="M3 -5L50 48L3 101"/></g></svg><span>Berkay Kars</span></a><nav aria-label="Pages"><a class="hide" href="../#work">All work</a><a href="growing-shield.html">Next: Growing Shield →</a></nav></header>
 <main>
 <section class="hero"><img src="m/the-third-house-1.jpg" alt="The Third House at dusk: a low rammed-earth house under a deep timber roof, lights on inside">
 <div class="w"><p class="kick">Research · housing prototype</p><h1>The Third <b>House</b></h1></div></section>
@@ -154,13 +154,13 @@ function clock(h){var hh=Math.floor(h)%24,m=Math.round((h%1)*60),ap=hh<12?"am":"
 function note(h){if(h>=13&&h<=17)return"The wall keeps the afternoon heat out.";if(h>=0&&h<=4||h>=23)return"The afternoon’s heat reaches the room during the coldest hours.";if(h>4&&h<9)return"The wall has released its heat and is cool again.";if(h>17&&h<23)return"After sunset, the heat is still moving through the wall.";return"The wall is absorbing the morning sun."}
 var sb=document.getElementById("slab"),sx2=sb.getContext("2d");
 function tcol(t){var k=Math.max(0,Math.min(1,(t-51)/40)),a=[58,104,160],m=[196,170,128],b=[226,104,48],c=k<.5?mix(a,m,k*2):mix(m,b,(k-.5)*2);return "rgb("+c+")"}
-function slab(h){var w=1280,H=200,x0=250,x1=1030,top=54,bt=150,n=78,f=sm?26:19;sx2.clearRect(0,0,w,H);sx2.fillStyle="rgba(20,13,6,.55)";sx2.fillRect(0,0,w,H);
+if(sm)sb.height=300;function slab(h){var w=1280,H=sm?300:200,x0=250,x1=1030,top=sm?76:54,bt=sm?206:150,n=78,f=sm?44:19;sx2.clearRect(0,0,w,H);sx2.fillStyle="rgba(20,13,6,.55)";sx2.fillRect(0,0,w,H);
  sx2.fillStyle=tcol(out(h));sx2.fillRect(40,top,x0-40,bt-top);sx2.fillStyle=tcol(71);sx2.fillRect(x1,top,w-40-x1,bt-top);
  for(var i=0;i<n;i++){var d=(i+.5)/n,t=71+20*Math.exp(-1.05*d)*Math.cos(2*Math.PI*(h-15-11*d)/24);sx2.fillStyle=tcol(t);sx2.fillRect(x0+(x1-x0)*i/n,top,(x1-x0)/n+1,bt-top)}
  sx2.strokeStyle="rgba(39,26,8,.35)";sx2.lineWidth=1;for(var y=top+12;y<bt;y+=12){sx2.beginPath();sx2.moveTo(x0,y);sx2.lineTo(x1,y);sx2.stroke()}
  sx2.strokeStyle="#F1ECE3";sx2.lineWidth=2;sx2.strokeRect(x0,top,x1-x0,bt-top);
- sx2.font=f+"px Jost,sans-serif";sx2.fillStyle="rgba(241,236,227,.85)";sx2.textAlign="left";sx2.fillText("Outside air "+Math.round(out(h))+"°",40,top-16);sx2.textAlign="center";sx2.fillText("18 in of rammed earth",(x0+x1)/2,top-16);sx2.textAlign="right";sx2.fillText("Room 71°",w-40,top-16);
- sx2.textAlign="center";sx2.fillStyle="rgba(241,236,227,.55)";sx2.fillText("heat takes about eleven hours to cross",(x0+x1)/2,bt+32)}
+ sx2.font=f+"px Jost,sans-serif";sx2.fillStyle="rgba(241,236,227,.85)";sx2.textAlign="left";sx2.fillText((sm?"Outside ":"Outside air ")+Math.round(out(h))+"°",40,top-16);sx2.textAlign="center";sx2.fillText(sm?"18 in of earth":"18 in of rammed earth",(x0+x1)/2,top-16);sx2.textAlign="right";sx2.fillText("Room 71°",w-40,top-16);
+ sx2.textAlign="center";sx2.fillStyle="rgba(241,236,227,.55)";sx2.fillText("heat takes about eleven hours to cross",(x0+x1)/2,bt+(sm?58:32))}
 function set(h){h=+h;draw(h);slab(h);say.innerHTML="<b>"+clock(h)+"</b> · outside <i>"+Math.round(out(h))+"°F</i> · inside <i>71°F</i>. "+note(h)}
 inp.addEventListener("input",function(){stop();set(inp.value)});
 var raf=0,t0;function stop(){if(raf){cancelAnimationFrame(raf);raf=0;pb.textContent="Play a day"}}
