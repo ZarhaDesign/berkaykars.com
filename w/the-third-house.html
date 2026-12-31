@@ -79,13 +79,13 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 
 <section class="w sec"><div class="two">
 <div><p class="lead">1,484 square feet of rammed earth and mass timber, for a family earning about $70,000.</p>
-<p class="t">The body stays the same everywhere: eighteen inches of rammed earth under a timber roof. Only the skin adapts, with cladding, insulation and shading tuned to each climate. It was tested against four: Springfield, Denver, Orlando and Phoenix.</p>
-<p class="t">It is also the built case for <a href="symbiotic-vessel.html" style="border-bottom:1px solid var(--hair)">The Symbiotic Vessel</a>: a house designed with intelligence as one of its systems.</p></div>
+<p class="t">The structure is the same on every site: 18-inch rammed-earth walls under a timber roof. Cladding, insulation and shading change with the climate. The design was tested against four: Springfield, Denver, Orlando and Phoenix.</p>
+<p class="t">It is also the case study for <a href="symbiotic-vessel.html" style="border-bottom:1px solid var(--hair)">The Symbiotic Vessel</a>, a paper on houses with artificial intelligence as a building system.</p></div>
 <dl class="f"><div><dt>Role</dt><dd>Designer</dd></div><div><dt>Size</dt><dd>1,484 sq ft</dd></div><div><dt>Walls</dt><dd>18 in rammed earth</dd></div><div><dt>Roof</dt><dd>Mass timber</dd></div></dl>
 </div></section>
 
-<section class="w sec rv" aria-labelledby="dh"><h2 id="dh">A day in <b>the wall</b></h2>
-<p class="t">The air outside swings forty degrees between night and afternoon. The wall soaks up the heat and releases it eleven hours late, so the rooms hold steady. Comfort comes from depth, not equipment. Drag through a day.</p>
+<section class="w sec rv" aria-labelledby="dh"><h2 id="dh">The wall over <b>24 hours</b></h2>
+<p class="t">Outdoor temperature swings 40°F between night and afternoon. The wall absorbs that heat and releases it about eleven hours later, so the room stays near 71°F. Drag to move through the day.</p>
 <div class="day"><canvas id="sky" width="1280" height="560" role="img" aria-label="Chart of outdoor temperature, heat arriving through the wall, and room temperature over 24 hours"></canvas>
 <div class="dayui"><button type="button" id="play">Play a day</button><input type="range" id="hr" min="0" max="24" step="0.25" value="15" aria-label="Time of day">
 <p id="say" aria-live="polite"></p></div></div>
@@ -99,7 +99,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 </section>
 
 <section class="w sec rv" aria-labelledby="ch"><h2 id="ch">One body, <b>four climates</b></h2>
-<p class="t">The earth walls and timber roof stay the same. What changes is what the skin has to deal with.</p>
+<p class="t">The earth walls and timber roof stay the same. The outer layers change with the site.</p>
 <div class="cl" id="cl"></div>
 </section>
 
@@ -148,7 +148,7 @@ function draw(h){var s=sky(h),g=x.createLinearGradient(0,0,0,H);g.addColorStop(0
  [[out(h),"#F1ECE3"],[wall(h),"#E0A458"],[71,"#fff"]].forEach(function(p){x.fillStyle=p[1];x.beginPath();x.arc(X(h),Y(p[0]),9,0,7);x.fill();x.strokeStyle="rgba(0,0,0,.5)";x.lineWidth=2;x.stroke()});
  x.textAlign="left";x.font=fs+"px Jost,sans-serif";var lg=[["Outside air","rgba(241,236,227,.92)"],["Heat through the wall","#E0A458"],["The room","#fff"]],lx=L+6;lg.forEach(function(g,i){x.fillStyle=g[1];if(sm){x.fillText(g[0],L+6,34+i*36)}else{x.fillText(g[0],lx,T-22);lx+=x.measureText(g[0]).width+34}})}
 function clock(h){var hh=Math.floor(h)%24,m=Math.round((h%1)*60),ap=hh<12?"am":"pm",h12=hh%12||12;return h12+":"+(m<10?"0":"")+m+" "+ap}
-function note(h){if(h>=13&&h<=17)return"The hottest part of the day stays outside.";if(h>=0&&h<=4||h>=23)return"Now the afternoon’s heat arrives, when the night is coldest.";if(h>4&&h<9)return"The wall has given up its heat and starts the day cool.";if(h>17&&h<23)return"The sun is gone; its heat is still travelling through the earth.";return"The wall is soaking up the morning."}
+function note(h){if(h>=13&&h<=17)return"The wall keeps the afternoon heat out.";if(h>=0&&h<=4||h>=23)return"The afternoon’s heat reaches the room during the coldest hours.";if(h>4&&h<9)return"The wall has released its heat and is cool again.";if(h>17&&h<23)return"After sunset, the heat is still moving through the wall.";return"The wall is absorbing the morning sun."}
 function set(h){h=+h;draw(h);say.innerHTML="<b>"+clock(h)+"</b> · outside <i>"+Math.round(out(h))+"°F</i> · inside <i>71°F</i>. "+note(h)}
 inp.addEventListener("input",function(){stop();set(inp.value)});
 var raf=0,t0;function stop(){if(raf){cancelAnimationFrame(raf);raf=0;pb.textContent="Play a day"}}
@@ -158,7 +158,7 @@ var NS="http://www.w3.org/2000/svg",sv=document.getElementById("sx"),sxt=documen
 function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);(p||sv).appendChild(e);return e}
 var PT=[["Rammed-earth walls","Eighteen inches of compacted earth. The walls carry the roof and hold the day's heat.",function(g){el("rect",{x:110,y:150,width:34,height:170,fill:E},g);el("rect",{x:496,y:150,width:34,height:170,fill:E},g);for(var y=162;y<320;y+=12){el("path",{d:"M110 "+y+"h34M496 "+y+"h34",stroke:"#271a08","stroke-width":1,opacity:.45},g)}},127,235],
 ["Bond beam","A concrete beam ties the top of the earth walls together and takes the roof's load.",function(g){el("rect",{x:106,y:138,width:42,height:12,fill:"#b9b2a6"},g);el("rect",{x:492,y:138,width:42,height:12,fill:"#b9b2a6"},g)},513,144],
-["Clerestory band","A strip of glass between wall and roof. The roof appears to float, and daylight reaches deep into the plan.",function(g){el("rect",{x:112,y:112,width:30,height:26,fill:"rgba(180,215,235,.35)",stroke:I,"stroke-width":1},g);el("rect",{x:498,y:112,width:30,height:26,fill:"rgba(180,215,235,.35)",stroke:I,"stroke-width":1},g)},127,125],
+["Clerestory band","A strip of glass between wall and roof brings daylight into the middle of the plan.",function(g){el("rect",{x:112,y:112,width:30,height:26,fill:"rgba(180,215,235,.35)",stroke:I,"stroke-width":1},g);el("rect",{x:498,y:112,width:30,height:26,fill:"rgba(180,215,235,.35)",stroke:I,"stroke-width":1},g)},127,125],
 ["Mass-timber roof","Timber panels on glulam beams, left exposed as the ceiling.",function(g){el("path",{d:"M40 112L320 62L600 112V100L320 50L40 100Z",fill:T},g);el("path",{d:"M150 106L320 76L490 106",fill:"none",stroke:T,"stroke-width":7},g)},320,62],
 ["Deep overhang","The roof reaches well past the walls, shading the glass in summer and keeping rain off the earth.",function(g){el("path",{d:"M40 100L106 88V100L40 112Z",fill:"#F1ECE3",opacity:.85},g);el("path",{d:"M600 100L534 88V100L600 112Z",fill:"#F1ECE3",opacity:.85},g)},70,100],
 ["Concrete floor","A polished slab with heating tubes cast in. It works with the walls as thermal mass.",function(g){el("rect",{x:144,y:310,width:352,height:12,fill:"#8f8a82"},g);for(var x=160;x<490;x+=22){el("circle",{cx:x,cy:316,r:2.2,fill:"#E0A458"},g)}},320,316],
@@ -166,7 +166,7 @@ var PT=[["Rammed-earth walls","Eighteen inches of compacted earth. The walls car
 el("path",{d:"M0 322H640",stroke:I,"stroke-opacity":.3});el("rect",{x:0,y:322,width:640,height:58,fill:"rgba(0,0,0,.25)"});
 var gs=[];PT.forEach(function(p,i){var g=el("g",{"class":"p",tabindex:0,role:"button","aria-label":p[0]});p[2](g);var n=el("g",{"class":"n"},g);el("circle",{cx:p[3],cy:p[4],r:11,fill:"#271a08",stroke:I,"stroke-width":1.2},n);var t=el("text",{x:p[3],y:p[4]+4.5,"text-anchor":"middle",fill:I,"font-size":12,"font-family":"Jost,sans-serif"},n);t.textContent=i+1;
  function go(){gs.forEach(function(x){x.classList.toggle("off",x!==g)});sxt.innerHTML="<h3>"+(i+1)+". "+p[0]+"</h3><p>"+p[1]+"</p>"}g.addEventListener("click",go);g.addEventListener("mouseenter",go);g.addEventListener("focus",go);gs.push(g);if(i===0)setTimeout(go,0)});
-var CL=[["Springfield","Illinois","Cold winters, humid summers","The skin has to hold heat in for months, then cope with damp air."],["Denver","Colorado","Cold, dry, high altitude","Strong sun and big daily swings: the wall's lag does the most work here."],["Orlando","Florida","Hot and humid","Shade, rain and hurricane winds. The skin is mostly about keeping water out."],["Phoenix","Arizona","Hot and dry","Shade everything, then let the mass ride out the heat of the day."]],clb=document.getElementById("cl");
+var CL=[["Springfield","Illinois","Cold winters, humid summers","The envelope has to hold heat in for months, then handle humid air."],["Denver","Colorado","Cold, dry, high altitude","Strong sun and large daily swings. The wall's thermal lag is most useful here."],["Orlando","Florida","Hot and humid","Heavy rain and hurricane winds. The envelope is designed mainly to keep water out."],["Phoenix","Arizona","Hot and dry","Everything is shaded, and the thermal mass absorbs the daytime heat."]],clb=document.getElementById("cl");
 CL.forEach(function(c,i){var b=document.createElement("button");b.type="button";b.setAttribute("aria-pressed",i===0);b.innerHTML="<b>"+c[0]+"</b><small>"+c[1]+" · "+c[2]+"</small><span>"+c[3]+"</span>";b.addEventListener("click",function(){clb.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)})});clb.appendChild(b)});
 var p=document.getElementById("pano"),dn=false,sx0,sl;
 p.addEventListener("pointerdown",function(e){if(e.pointerType==="touch")return;dn=true;sx0=e.clientX;sl=p.scrollLeft;p.classList.add("drag");p.setPointerCapture(e.pointerId)});

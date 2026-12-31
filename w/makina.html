@@ -75,8 +75,8 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 <div class="sites" role="group" aria-label="Put the house somewhere"><span>Put it</span><button class="chip" type="button" aria-pressed="true">in a flood</button><button class="chip" type="button" aria-pressed="false">on a street</button><button class="chip" type="button" aria-pressed="false">on a dune</button></div></div></section>
 
 <section class="w sec"><div class="two">
-<div><p class="lead">A compact, self-sustaining house that stands above the flood.</p>
-<p class="t">Makina is a closed-loop micro-dwelling. It makes its own energy, collects its own water and handles its own waste, so the same 25 m² works on a street that floods, an ordinary suburban lot, or a dune with no services at all.</p></div>
+<div><p class="lead">A 25 m² off-grid house, raised above floodwater.</p>
+<p class="t">Makina is a closed-loop micro-dwelling. It generates its own energy, collects rainwater and composts its waste, so the same house works on a street that floods, a suburban lot, or a dune with no services.</p></div>
 <dl class="f"><div><dt>Role</dt><dd>Lead designer, systems integration</dd></div><div><dt>Type</dt><dd>Micro-housing</dd></div><div><dt>Size</dt><dd>25 m²</dd></div></dl>
 </div></section>
 
@@ -94,7 +94,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 <section class="w sec rv"><h2>Overview <b>film</b></h2>
 <div class="film"><video src="m/makina-teaser.mp4" poster="m/makina-teaser.jpg" controls playsinline preload="none"></video></div></section>
 
-<section class="w sec rv"><h2>Inside, and <b>inside the walls</b></h2>
+<section class="w sec rv"><h2>Interior and <b>services</b></h2>
 <div class="g">
 <figure><img src="m/makina-4.jpg" alt="Compact kitchen in pale timber with a dark counter" loading="lazy" style="aspect-ratio:1/1"><figcaption>Kitchen</figcaption></figure>
 <figure><img src="m/makina-5.jpg" alt="Bathroom with a glass shower" loading="lazy" style="aspect-ratio:1/1"><figcaption>Bath</figcaption></figure>
@@ -120,7 +120,7 @@ auto=setInterval(function(){site((cur+1)%3)},6000);
 
 var NS="http://www.w3.org/2000/svg",r=document.getElementById("ring"),lt=document.getElementById("lt");
 function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);(p||r).appendChild(e);return e}
-var D=[["Energy","An envelope that generates more energy than the house consumes."],["Air","Passive ventilation moves air through the house without fans doing the work."],["Water","Rain is harvested from the roof and stored on board."],["Waste","A composting toilet closes the last loop, with no sewer connection."]];
+var D=[["Energy","An envelope that generates more energy than the house consumes."],["Air","Passive ventilation moves air through the house without fans."],["Water","Rain is harvested from the roof and stored on board."],["Waste","A composting toilet, so the house needs no sewer connection."]];
 var C=200,R=140,segs=[],nodes=[];
 for(var i=0;i<4;i++){var a0=-Math.PI/2+i*Math.PI/2+.22,a1=-Math.PI/2+(i+1)*Math.PI/2-.22;
  segs.push(el("path",{"class":"seg",d:"M"+(C+R*Math.cos(a0))+" "+(C+R*Math.sin(a0))+"A"+R+" "+R+" 0 0 1 "+(C+R*Math.cos(a1))+" "+(C+R*Math.sin(a1)),fill:"none",stroke:"#F1ECE3","stroke-width":1.5,opacity:.3}));
@@ -143,7 +143,7 @@ var lab=fe("text",{x:o+5*S/2,y:o+5*S+22,"text-anchor":"middle",fill:"#F1ECE3","f
 var g1=fe("g",{opacity:0,fill:"none",stroke:"#F1ECE3","stroke-width":1.4,"stroke-dasharray":"6 5"});fe("path",{d:"M"+(o+2.5*S)+" "+o+"V"+(o+5*S)},g1);
 [0,1].forEach(function(k){var x=o+k*2.5*S+2.5*S/2-0.9*S,y=o+0.35*S;fe("rect",{x:x,y:y,width:1.8*S,height:4.3*S,rx:16,"stroke-dasharray":"none",opacity:.7},g1)});
 var g2=fe("g",{opacity:0});fe("rect",{x:o+.3*S,y:o+.3*S,width:1.4*S,height:1.9*S,rx:5,fill:"rgba(241,236,227,.18)",stroke:"#F1ECE3","stroke-width":1.4},g2);fe("rect",{x:o+.42*S,y:o+.4*S,width:.5*S,height:.34*S,rx:4,fill:"none",stroke:"#F1ECE3","stroke-width":1},g2);fe("rect",{x:o+1.08*S,y:o+.4*S,width:.5*S,height:.34*S,rx:4,fill:"none",stroke:"#F1ECE3","stroke-width":1},g2);
-var FT=["Five metres by five.","The same ground as two parked cars.","A double bed takes about a tenth of it."],fb=document.querySelectorAll(".fp .chip"),fpt=document.getElementById("fpt");
+var FT=["Five metres by five.","The same area as two parking bays.","A double bed takes about a tenth of it."],fb=document.querySelectorAll(".fp .chip"),fpt=document.getElementById("fpt");
 fb.forEach(function(b){b.addEventListener("click",function(){var k=+b.getAttribute("data-k");fb.forEach(function(x){x.setAttribute("aria-pressed",x===b)});g1.setAttribute("opacity",k===1?1:0);g2.setAttribute("opacity",k===2?1:0);fpt.textContent=FT[k]})});
 })();
 </script>
