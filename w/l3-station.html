@@ -91,10 +91,46 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 
 <section class="w sec rv"><h2>Land, refuel, <b>launch</b></h2>
 <p class="t">A vehicle arrives, takes on propellant made from lunar resources, and leaves again.</p>
-<svg class="lp" viewBox="0 0 900 190" role="img" aria-label="Three steps in a loop: land, refuel, launch">
-<g fill="none" stroke="#9DB4D6" stroke-width="1.4"><circle cx="130" cy="90" r="62"/><circle cx="450" cy="90" r="62"/><circle cx="770" cy="90" r="62"/><path d="M200 90H380M520 90H700" stroke-dasharray="4 7"/><path d="M370 83l10 7-10 7M690 83l10 7-10 7"/><path d="M770 160C770 190 130 190 130 160" stroke-dasharray="4 7" opacity=".5"/><path d="M137 170l-7-10-7 10" opacity=".5"/></g>
-<g fill="#F1ECE3" font-family="Jost,sans-serif" text-anchor="middle"><text x="130" y="86" font-size="24">Land</text><text x="450" y="86" font-size="24">Refuel</text><text x="770" y="86" font-size="24">Launch</text>
-<g font-size="13" opacity=".6"><text x="130" y="108">on a prepared pad</text><text x="450" y="108">from local resources</text><text x="770" y="108">back to orbit</text></g></g></svg>
+<svg class="lp" id="l3" viewBox="0 0 900 330" role="img" aria-label="Animation: a lander descends onto the pad, takes on propellant from a tank filled from lunar resources, and launches again"></svg>
+<script>(function(){var NS="http://www.w3.org/2000/svg",sv=document.getElementById("l3"),C="#9DB4D6",I="#F1ECE3",G=250;
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);(p||sv).appendChild(e);return e}
+for(var i=0;i<60;i++)el("circle",{cx:(i*151.3)%900,cy:(i*47.9)%190,r:i%6?0.7:1.2,fill:"#fff",opacity:.2+(i%4)*.1});
+el("rect",{x:0,y:G,width:900,height:80,fill:"#1b1d22"});el("path",{d:"M0 "+G+"H900",stroke:"#5d6068","stroke-width":1});
+[[70,6],[250,4],[640,5],[820,7],[720,3]].forEach(function(q){el("ellipse",{cx:q[0],cy:G+18+q[1]*3,rx:q[1]*5,ry:q[1],fill:"none",stroke:"#5d6068","stroke-width":1,opacity:.5})});
+/* propellant plant: excavator pile, processor, tank */
+var pl=el("g",{fill:"none",stroke:C,"stroke-width":1.4});
+el("path",{d:"M96 "+G+"l34-26l38 26",fill:"#2a2d33"},pl);el("rect",{x:186,y:G-34,width:46,height:34},pl);el("path",{d:"M168 "+(G-8)+"h18M232 "+(G-22)+"h26"},pl);
+el("rect",{x:258,y:G-92,width:46,height:92,rx:10},pl);var lvl=el("rect",{x:261,width:40,rx:7,fill:C,stroke:"none",opacity:.55},pl);
+var hose=el("path",{d:"M304 "+(G-14)+"H400V"+(G-6)+"H452",stroke:C,"stroke-width":1.6,"stroke-dasharray":"5 6",fill:"none",opacity:.35});
+/* pad */
+el("rect",{x:430,y:G-8,width:180,height:8,fill:"#6d7078"});el("path",{d:"M440 "+G+"v-8M600 "+G+"v-8M520 "+G+"v-8",stroke:"#3b3d44","stroke-width":3});
+/* lander */
+var ld=el("g",{}),plume=el("path",{d:"M-10 0L0 64L10 0Z",fill:"#dfe9f7",opacity:0},ld);
+el("path",{d:"M-18 -12L-34 6M18 -12L34 6M-38 6h10M28 6h10",stroke:I,"stroke-width":1.6,fill:"none"},ld);
+el("path",{d:"M-9 -10L-13 0H13L9 -10Z",fill:"#8b9099"},ld);
+el("rect",{x:-17,y:-64,width:34,height:54,rx:9,fill:"#14161b",stroke:I,"stroke-width":1.5},ld);el("path",{d:"M-17 -44h34",stroke:"#D0694A","stroke-width":5},ld);
+el("rect",{x:-4,y:-36,width:8,height:22,fill:"none",stroke:C,"stroke-width":1},ld);var gauge=el("rect",{x:-3,width:6,fill:C},ld);
+/* labels */
+var LB=[["Land","on a prepared pad",150],["Refuel","with propellant made from lunar resources",450],["Launch","back to orbit",750]],lt=[];
+LB.forEach(function(q){var g=el("g",{"text-anchor":"middle","font-family":"Jost,sans-serif",fill:I,style:"transition:opacity .5s"});var a=el("text",{x:q[2],y:G+44,"font-size":22},g);a.textContent=q[0];var b=el("text",{x:q[2],y:G+64,"font-size":13,opacity:.6},g);b.textContent=q[1];lt.push(g)});
+function ease(k){return 1-Math.pow(1-k,3)}
+function frame(e){var T=15,t=e%T,y,th=0,ph,tank,fuel,sway=0;
+ if(t<4.5){var k=t/4.5;y=-70+(G-14+70)*ease(k);th=.9-.5*k;ph=0;fuel=.12;sway=(1-k)*Math.sin(t*2.2)*10}
+ else if(t<5.3){y=G-14;ph=0;fuel=.12}
+ else if(t<10){var k=(t-5.3)/4.7;y=G-14;ph=1;fuel=.12+.83*k}
+ else if(t<10.8){y=G-14;ph=1;fuel=.95}
+ else{var k=(t-10.8)/4.2;y=G-14-(G+90)*k*k;th=1;ph=2;fuel=.95-.15*k}
+ /* the tank is topped up continuously by the plant and drawn down while refuelling */
+ tank=t<5.3?.55+.4*(t/5.3):t<10?.95-.6*((t-5.3)/4.7):.35+.2*((t-10)/5);
+ ld.setAttribute("transform","translate("+(520+sway).toFixed(1)+" "+y.toFixed(1)+")");plume.setAttribute("opacity",th?(.55+.3*Math.sin(e*40))*th:0);plume.setAttribute("transform","scale(1 "+(.6+th*.6)+")");
+ var h=86*tank;lvl.setAttribute("y",G-3-h);lvl.setAttribute("height",h);gauge.setAttribute("y",-15-20*fuel);gauge.setAttribute("height",20*fuel);
+ hose.setAttribute("opacity",ph===1&&t<10?1:.3);hose.setAttribute("stroke-dashoffset",ph===1?-e*30:0);
+ lt.forEach(function(g,i){g.style.opacity=i===ph?1:.35})}
+var still=matchMedia("(prefers-reduced-motion:reduce)").matches,on=false,t0=0,off=0;
+function loop(now){if(!on)return;frame((now-t0)/1000+off);requestAnimationFrame(loop)}
+frame(7.5);
+if(!still&&"IntersectionObserver" in window){new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!on){on=true;t0=performance.now();requestAnimationFrame(loop)}else if(!v&&on){off+=(performance.now()-t0)/1000;on=false}},{threshold:.25}).observe(sv)}
+})();</script>
 </section>
 
 <section class="w sec rv" aria-labelledby="fh"><h2 id="fh">The <b>films</b></h2>
